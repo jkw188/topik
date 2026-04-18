@@ -1,0 +1,522 @@
+[
+  {
+    "id": "v-001",
+    "word": "강아지",
+    "ipa": "gang-a-ji",
+    "type": "Noun",
+    "meaning": "chó con, cún con",
+    "example": "강아지가 너무 귀여워요."
+  },
+  {
+    "id": "v-002",
+    "word": "결혼식",
+    "ipa": "gyeol-hon-sik",
+    "type": "Noun",
+    "meaning": "lễ cưới",
+    "example": "주말에 친구 결혼식에 가요."
+  },
+  {
+    "id": "v-003",
+    "word": "계시다",
+    "ipa": "gye-si-da",
+    "type": "Verb",
+    "meaning": "có, ở (kính ngữ)",
+    "example": "할아버지께서 거실에 계십니다."
+  },
+  {
+    "id": "v-004",
+    "word": "고모",
+    "ipa": "go-mo",
+    "type": "Noun",
+    "meaning": "cô",
+    "example": "우리 고모는 미국에 살아요."
+  },
+  {
+    "id": "v-005",
+    "word": "고모부",
+    "ipa": "go-mo-bu",
+    "type": "Noun",
+    "meaning": "dượng (chồng của cô)",
+    "example": "고모부는 의사이십니다."
+  },
+  {
+    "id": "v-006",
+    "word": "고양이",
+    "ipa": "go-yang-i",
+    "type": "Noun",
+    "meaning": "con mèo",
+    "example": "고양이가 방에서 자고 있어요."
+  },
+  {
+    "id": "v-007",
+    "word": "공항",
+    "ipa": "gong-hang",
+    "type": "Noun",
+    "meaning": "sân bay",
+    "example": "공항에 사람이 아주 많아요."
+  },
+  {
+    "id": "v-008",
+    "word": "근무",
+    "ipa": "geun-mu",
+    "type": "Noun",
+    "meaning": "làm việc",
+    "example": "내일은 야간 근무가 있어요."
+  },
+  {
+    "id": "v-009",
+    "word": "근처",
+    "ipa": "geun-cheo",
+    "type": "Noun",
+    "meaning": "gần",
+    "example": "집 근처에 공원이 있습니다."
+  },
+  {
+    "id": "v-010",
+    "word": "나중에",
+    "ipa": "na-jung-e",
+    "type": "Adverb",
+    "meaning": "sau này",
+    "example": "나중에 다시 전화할게요."
+  },
+  {
+    "id": "v-011",
+    "word": "대가족",
+    "ipa": "dae-ga-jok",
+    "type": "Noun",
+    "meaning": "đại gia đình",
+    "example": "우리는 일곱 명인 대가족입니다."
+  },
+  {
+    "id": "v-012",
+    "word": "댁",
+    "ipa": "daek",
+    "type": "Noun",
+    "meaning": "nhà (kính ngữ)",
+    "example": "선생님 댁이 어디입니까?"
+  },
+  {
+    "id": "v-013",
+    "word": "돌아가시다",
+    "ipa": "dol-a-ga-si-da",
+    "type": "Verb",
+    "meaning": "quay lại, trở về, qua đời",
+    "example": "할아버지께서 작년에 돌아가셨습니다."
+  },
+  {
+    "id": "v-014",
+    "word": "되다",
+    "ipa": "doe-da",
+    "type": "Verb",
+    "meaning": "trở thành",
+    "example": "저는 한국어 선생님이 되고 싶어요."
+  },
+  {
+    "id": "v-015",
+    "word": "드시다",
+    "ipa": "deu-si-da",
+    "type": "Verb",
+    "meaning": "dùng, ăn (kính ngữ)",
+    "example": "음식을 맛있게 드세요."
+  },
+  {
+    "id": "v-016",
+    "word": "딸",
+    "ipa": "ttal",
+    "type": "Noun",
+    "meaning": "con gái",
+    "example": "우리 딸은 피아노를 잘 쳐요."
+  },
+  {
+    "id": "v-017",
+    "word": "말씀",
+    "ipa": "mal-sseum",
+    "type": "Noun",
+    "meaning": "lời nói",
+    "example": "부모님 말씀을 잘 들어야 합니다."
+  },
+  {
+    "id": "v-018",
+    "word": "말씀하시다",
+    "ipa": "mal-sseum-ha-si-da",
+    "type": "Verb",
+    "meaning": "nói (kính ngữ)",
+    "example": "선생님께서 말씀하십니다."
+  },
+  {
+    "id": "v-019",
+    "word": "분",
+    "ipa": "bun",
+    "type": "Noun",
+    "meaning": "vị, người (kính ngữ)",
+    "example": "저 분이 우리 사장님이십니다."
+  },
+  {
+    "id": "v-020",
+    "word": "사촌",
+    "ipa": "sa-chon",
+    "type": "Noun",
+    "meaning": "anh chị em họ",
+    "example": "주말에 사촌 동생을 만났어요."
+  },
+  {
+    "id": "v-021",
+    "word": "삼촌",
+    "ipa": "sam-chon",
+    "type": "Noun",
+    "meaning": "chú, cậu",
+    "example": "삼촌이 제 생일 선물을 사 주셨어요."
+  },
+  {
+    "id": "v-022",
+    "word": "생신",
+    "ipa": "saeng-sin",
+    "type": "Noun",
+    "meaning": "sinh nhật (kính ngữ)",
+    "example": "내일은 어머니 생신입니다."
+  },
+  {
+    "id": "v-023",
+    "word": "성함",
+    "ipa": "seong-ham",
+    "type": "Noun",
+    "meaning": "tên, danh tánh (kính ngữ)",
+    "example": "성함이 어떻게 되십니까?"
+  },
+  {
+    "id": "v-024",
+    "word": "술",
+    "ipa": "sul",
+    "type": "Noun",
+    "meaning": "rượu",
+    "example": "술을 너무 많이 마시지 마세요."
+  },
+  {
+    "id": "v-025",
+    "word": "아내",
+    "ipa": "a-nae",
+    "type": "Noun",
+    "meaning": "vợ",
+    "example": "제 아내는 요리를 정말 잘합니다."
+  },
+  {
+    "id": "v-026",
+    "word": "아들",
+    "ipa": "a-deul",
+    "type": "Noun",
+    "meaning": "con trai",
+    "example": "아들이 축구를 좋아해요."
+  },
+  {
+    "id": "v-027",
+    "word": "연세",
+    "ipa": "yeon-se",
+    "type": "Noun",
+    "meaning": "tuổi (kính ngữ)",
+    "example": "할머니, 연세가 어떻게 되세요?"
+  },
+  {
+    "id": "v-028",
+    "word": "열심히",
+    "ipa": "yeol-sim-hi",
+    "type": "Adverb",
+    "meaning": "một cách chăm chỉ",
+    "example": "한국어를 열심히 공부합니다."
+  },
+  {
+    "id": "v-029",
+    "word": "올해",
+    "ipa": "ol-hae",
+    "type": "Noun",
+    "meaning": "năm nay",
+    "example": "올해는 꼭 한국에 가고 싶어요."
+  },
+  {
+    "id": "v-030",
+    "word": "외동딸",
+    "ipa": "oe-dong-ttal",
+    "type": "Noun",
+    "meaning": "con gái duy nhất",
+    "example": "저는 외동딸입니다."
+  },
+  {
+    "id": "v-031",
+    "word": "외아들",
+    "ipa": "oe-a-deul",
+    "type": "Noun",
+    "meaning": "con trai duy nhất",
+    "example": "제 친구는 외아들이에요."
+  },
+  {
+    "id": "v-032",
+    "word": "유치원생",
+    "ipa": "yu-chi-won-saeng",
+    "type": "Noun",
+    "meaning": "trẻ mẫu giáo",
+    "example": "막내 동생은 유치원생입니다."
+  },
+  {
+    "id": "v-033",
+    "word": "잡수시다",
+    "ipa": "jap-su-si-da",
+    "type": "Verb",
+    "meaning": "ăn, dùng (kính ngữ)",
+    "example": "할아버지, 진지 잡수세요."
+  },
+  {
+    "id": "v-034",
+    "word": "전공하다",
+    "ipa": "jeon-gong-ha-da",
+    "type": "Verb",
+    "meaning": "học chuyên ngành",
+    "example": "저는 대학교에서 경제학을 전공합니다."
+  },
+  {
+    "id": "v-035",
+    "word": "주무시다",
+    "ipa": "ju-mu-si-da",
+    "type": "Verb",
+    "meaning": "ngủ (kính ngữ)",
+    "example": "아버지는 지금 주무십니다."
+  },
+  {
+    "id": "v-036",
+    "word": "진지",
+    "ipa": "jin-ji",
+    "type": "Noun",
+    "meaning": "cơm (kính ngữ)",
+    "example": "할머니께 진지를 차려 드렸어요."
+  },
+  {
+    "id": "v-037",
+    "word": "초등학생",
+    "ipa": "cho-deung-hak-saeng",
+    "type": "Noun",
+    "meaning": "học sinh tiểu học",
+    "example": "조카가 벌써 초등학생이 되었어요."
+  },
+  {
+    "id": "v-038",
+    "word": "큰아버지",
+    "ipa": "keun-a-beo-ji",
+    "type": "Noun",
+    "meaning": "bác trai",
+    "example": "큰아버지는 부산에 사십니다."
+  },
+  {
+    "id": "v-039",
+    "word": "큰어머니",
+    "ipa": "keun-eo-meo-ni",
+    "type": "Noun",
+    "meaning": "bác gái",
+    "example": "명절에 큰어머니께서 맛있는 음식을 해주셨어요."
+  },
+  {
+    "id": "v-040",
+    "word": "가족",
+    "ipa": "ga-jok",
+    "type": "Noun",
+    "meaning": "Gia đình",
+    "example": "우리 가족은 모두 네 명입니다."
+  },
+  {
+    "id": "v-041",
+    "word": "할아버지",
+    "ipa": "hal-a-beo-ji",
+    "type": "Noun",
+    "meaning": "ông nội",
+    "example": "할아버지께서 텔레비전을 보십니다."
+  },
+  {
+    "id": "v-042",
+    "word": "할머니",
+    "ipa": "hal-meo-ni",
+    "type": "Noun",
+    "meaning": "bà nội",
+    "example": "할머니 사랑해요."
+  },
+  {
+    "id": "v-043",
+    "word": "외할아버지",
+    "ipa": "oe-hal-a-beo-ji",
+    "type": "Noun",
+    "meaning": "ông ngoại",
+    "example": "주말에 외할아버지 댁에 방문할 거예요."
+  },
+  {
+    "id": "v-044",
+    "word": "외할머니",
+    "ipa": "oe-hal-meo-ni",
+    "type": "Noun",
+    "meaning": "bà ngoại",
+    "example": "외할머니께서 용돈을 주셨어요."
+  },
+  {
+    "id": "v-045",
+    "word": "아버지",
+    "ipa": "a-beo-ji",
+    "type": "Noun",
+    "meaning": "bố",
+    "example": "아버지는 회사에 다니십니다."
+  },
+  {
+    "id": "v-046",
+    "word": "어머니",
+    "ipa": "eo-meo-ni",
+    "type": "Noun",
+    "meaning": "mẹ",
+    "example": "어머니는 항상 다정하세요."
+  },
+  {
+    "id": "v-047",
+    "word": "오빠",
+    "ipa": "o-ppa",
+    "type": "Noun",
+    "meaning": "anh trai",
+    "example": "제 오빠는 대학생입니다."
+  },
+  {
+    "id": "v-048",
+    "word": "언니",
+    "ipa": "eon-ni",
+    "type": "Noun",
+    "meaning": "chị gái",
+    "example": "언니와 함께 쇼핑을 했어요."
+  },
+  {
+    "id": "v-049",
+    "word": "나",
+    "ipa": "na",
+    "type": "Pronoun",
+    "meaning": "tôi",
+    "example": "나는 학생입니다."
+  },
+  {
+    "id": "v-050",
+    "word": "남동생",
+    "ipa": "nam-dong-saeng",
+    "type": "Noun",
+    "meaning": "em trai",
+    "example": "남동생은 게임을 좋아합니다."
+  },
+  {
+    "id": "v-051",
+    "word": "누나",
+    "ipa": "nu-na",
+    "type": "Noun",
+    "meaning": "chị gái",
+    "example": "누나가 밥을 사 주었어요."
+  },
+  {
+    "id": "v-052",
+    "word": "형",
+    "ipa": "hyeong",
+    "type": "Noun",
+    "meaning": "anh trai",
+    "example": "형은 키가 큽니다."
+  },
+  {
+    "id": "v-053",
+    "word": "여동생",
+    "ipa": "yeo-dong-saeng",
+    "type": "Noun",
+    "meaning": "em gái",
+    "example": "제 여동생은 정말 귀엽습니다."
+  },
+  {
+    "id": "v-054",
+    "word": "직업",
+    "ipa": "jik-eop",
+    "type": "Noun",
+    "meaning": "Nghề nghiệp",
+    "example": "직업이 무엇입니까?"
+  },
+  {
+    "id": "v-055",
+    "word": "교수",
+    "ipa": "gyo-su",
+    "type": "Noun",
+    "meaning": "giáo sư",
+    "example": "저 분은 대학교 교수님이십니다."
+  },
+  {
+    "id": "v-056",
+    "word": "연구원",
+    "ipa": "yeon-gu-won",
+    "type": "Noun",
+    "meaning": "người nghiên cứu",
+    "example": "연구원들이 실험실에서 일합니다."
+  },
+  {
+    "id": "v-057",
+    "word": "군인",
+    "ipa": "gun-in",
+    "type": "Noun",
+    "meaning": "bộ đội",
+    "example": "제 동생의 직업은 군인입니다."
+  },
+  {
+    "id": "v-058",
+    "word": "사업가",
+    "ipa": "sa-eop-ga",
+    "type": "Noun",
+    "meaning": "doanh nhân",
+    "example": "그 분은 유명한 사업가입니다."
+  },
+  {
+    "id": "v-059",
+    "word": "변호사",
+    "ipa": "byeon-ho-sa",
+    "type": "Noun",
+    "meaning": "luật sư",
+    "example": "저는 커서 변호사가 되고 싶어요."
+  },
+  {
+    "id": "v-060",
+    "word": "경찰관",
+    "ipa": "gyeong-chal-gwan",
+    "type": "Noun",
+    "meaning": "cảnh sát",
+    "example": "경찰관이 길을 안내해 주었습니다."
+  },
+  {
+    "id": "v-061",
+    "word": "통역사",
+    "ipa": "tong-yeok-sa",
+    "type": "Noun",
+    "meaning": "người thông dịch",
+    "example": "한국어 통역사로 일하고 있습니다."
+  },
+  {
+    "id": "v-062",
+    "word": "농부",
+    "ipa": "nong-bu",
+    "type": "Noun",
+    "meaning": "nông dân",
+    "example": "농부가 밭에서 열심히 일하고 있습니다."
+  },
+  {
+    "id": "v-063",
+    "word": "사업을 하다",
+    "ipa": "sa-eop-eul ha-da",
+    "type": "Verb Phrase",
+    "meaning": "kinh doanh",
+    "example": "아버지는 오랫동안 사업을 하셨습니다."
+  },
+  {
+    "id": "v-064",
+    "word": "장사를 하다",
+    "ipa": "jang-sa-reul ha-da",
+    "type": "Verb Phrase",
+    "meaning": "buôn bán",
+    "example": "시장에서 과일 장사를 합니다."
+  },
+  {
+    "id": "v-065",
+    "word": "출장을 가다",
+    "ipa": "chul-jang-eul ga-da",
+    "type": "Verb Phrase",
+    "meaning": "đi công tác",
+    "example": "내일 서울로 출장을 가야 해요."
+  }
+]

@@ -1,0 +1,458 @@
+[
+  {
+    "id": "v-001",
+    "word": "간식",
+    "ipa": "gan sik",
+    "type": "Noun",
+    "meaning": "bữa phụ, quà vặt",
+    "example": "저는 오후에 간식을 먹어요."
+  },
+  {
+    "id": "v-002",
+    "word": "빨갛다",
+    "ipa": "ppal ga ta",
+    "type": "Adjective",
+    "meaning": "đỏ",
+    "example": "사과가 빨갛습니다."
+  },
+  {
+    "id": "v-003",
+    "word": "파랗다",
+    "ipa": "pa ra ta",
+    "type": "Adjective",
+    "meaning": "xanh da trời",
+    "example": "가을 하늘이 파랗습니다."
+  },
+  {
+    "id": "v-004",
+    "word": "남산",
+    "ipa": "nam san",
+    "type": "Noun",
+    "meaning": "núi Namsan",
+    "example": "주말에 남산에 갔어요."
+  },
+  {
+    "id": "v-005",
+    "word": "시내",
+    "ipa": "si nae",
+    "type": "Noun",
+    "meaning": "nội thành, trung tâm thành phố",
+    "example": "주말에는 시내에 사람이 많아요."
+  },
+  {
+    "id": "v-006",
+    "word": "편의점",
+    "ipa": "pyeo ni jeom",
+    "type": "Noun",
+    "meaning": "cửa hàng tiện lợi",
+    "example": "편의점에서 음료수를 샀어요."
+  },
+  {
+    "id": "v-007",
+    "word": "노랗다",
+    "ipa": "no ra ta",
+    "type": "Adjective",
+    "meaning": "màu vàng",
+    "example": "바나나는 노랗습니다."
+  },
+  {
+    "id": "v-008",
+    "word": "야경",
+    "ipa": "ya gyeong",
+    "type": "Noun",
+    "meaning": "quang cảnh buổi tối",
+    "example": "서울의 야경이 정말 아름다워요."
+  },
+  {
+    "id": "v-009",
+    "word": "학생회관",
+    "ipa": "hak saeng hoe gwan",
+    "type": "Noun",
+    "meaning": "hội quán sinh viên",
+    "example": "학생회관 식당에서 밥을 먹었어요."
+  },
+  {
+    "id": "v-010",
+    "word": "리무진 버스",
+    "ipa": "ri mu jin beo seu",
+    "type": "Noun",
+    "meaning": "xe buýt cao cấp thường là xe buýt đi sân bay, xe đưa đón ở khách sạn cao cấp, xe buýt tốc hành",
+    "example": "공항에 갈 때 리무진 버스를 타요."
+  },
+  {
+    "id": "v-011",
+    "word": "요리 학원",
+    "ipa": "yo ri ha gwon",
+    "type": "Noun",
+    "meaning": "trung tâm dạy nấu ăn",
+    "example": "요리 학원에서 한국 요리를 배워요."
+  },
+  {
+    "id": "v-012",
+    "word": "KTX",
+    "ipa": "ke i ti ek seu",
+    "type": "Noun",
+    "meaning": "tàu cao tốc",
+    "example": "부산까지 KTX를 타고 갑니다."
+  },
+  {
+    "id": "v-013",
+    "word": "지각하다",
+    "ipa": "ji ga ka da",
+    "type": "Verb",
+    "meaning": "muộn, trễ",
+    "example": "늦잠을 자서 학교에 지각했어요."
+  },
+  {
+    "id": "v-014",
+    "word": "버스",
+    "ipa": "beo seu",
+    "type": "Noun",
+    "meaning": "xe buýt",
+    "example": "버스를 타고 학교에 가요."
+  },
+  {
+    "id": "v-015",
+    "word": "기차",
+    "ipa": "gi cha",
+    "type": "Noun",
+    "meaning": "tàu hoả",
+    "example": "기차 여행을 좋아해요."
+  },
+  {
+    "id": "v-016",
+    "word": "택시",
+    "ipa": "taek si",
+    "type": "Noun",
+    "meaning": "taxi",
+    "example": "비가 와서 택시를 탔어요."
+  },
+  {
+    "id": "v-017",
+    "word": "지하철",
+    "ipa": "ji ha cheol",
+    "type": "Noun",
+    "meaning": "tàu điện ngầm",
+    "example": "지하철이 아주 빠르고 편리해요."
+  },
+  {
+    "id": "v-018",
+    "word": "오토바이",
+    "ipa": "o to ba i",
+    "type": "Noun",
+    "meaning": "xe máy",
+    "example": "베트남에는 오토바이가 많아요."
+  },
+  {
+    "id": "v-019",
+    "word": "자동차",
+    "ipa": "ja dong cha",
+    "type": "Noun",
+    "meaning": "ô tô",
+    "example": "아버지는 자동차를 운전하십니다."
+  },
+  {
+    "id": "v-020",
+    "word": "배",
+    "ipa": "bae",
+    "type": "Noun",
+    "meaning": "thuyền",
+    "example": "배를 타고 제주도에 갔어요."
+  },
+  {
+    "id": "v-021",
+    "word": "비행기",
+    "ipa": "bi haeng gi",
+    "type": "Noun",
+    "meaning": "máy bay",
+    "example": "비행기로 미국에 가요."
+  },
+  {
+    "id": "v-022",
+    "word": "자전거",
+    "ipa": "ja jeon geo",
+    "type": "Noun",
+    "meaning": "xe đạp",
+    "example": "주말에 공원에서 자전거를 타요."
+  },
+  {
+    "id": "v-023",
+    "word": "전차",
+    "ipa": "jeon cha",
+    "type": "Noun",
+    "meaning": "tàu điện",
+    "example": "유럽 여행 중에 전차를 타 봤어요."
+  },
+  {
+    "id": "v-024",
+    "word": "세옴",
+    "ipa": "se om",
+    "type": "Noun",
+    "meaning": "xe ôm",
+    "example": "길이 막혀서 세옴을 탔어요."
+  },
+  {
+    "id": "v-025",
+    "word": "시클로",
+    "ipa": "si keul ro",
+    "type": "Noun",
+    "meaning": "xích lô",
+    "example": "관광지에서 시클로를 탔어요."
+  },
+  {
+    "id": "v-026",
+    "word": "어떻게",
+    "ipa": "eo tteo ke",
+    "type": "Adverb",
+    "meaning": "như thế nào",
+    "example": "이 요리는 어떻게 만들어요?"
+  },
+  {
+    "id": "v-027",
+    "word": "얼마나",
+    "ipa": "eol ma na",
+    "type": "Adverb",
+    "meaning": "bao nhiêu, bao lâu",
+    "example": "서울에서 부산까지 얼마나 걸려요?"
+  },
+  {
+    "id": "v-028",
+    "word": "언제",
+    "ipa": "eon je",
+    "type": "Adverb",
+    "meaning": "bao giờ, khi nào",
+    "example": "언제 고향에 돌아가요?"
+  },
+  {
+    "id": "v-029",
+    "word": "왜",
+    "ipa": "wae",
+    "type": "Adverb",
+    "meaning": "tại sao",
+    "example": "왜 한국어를 공부해요?"
+  },
+  {
+    "id": "v-030",
+    "word": "모범택시",
+    "ipa": "mo beom taek si",
+    "type": "Noun",
+    "meaning": "tắc xi cao cấp",
+    "example": "모범택시는 일반 택시보다 비싸요."
+  },
+  {
+    "id": "v-031",
+    "word": "개인택시",
+    "ipa": "gae in taek si",
+    "type": "Noun",
+    "meaning": "tắc xi cá nhân",
+    "example": "길에서 개인택시를 잡았어요."
+  },
+  {
+    "id": "v-032",
+    "word": "요금",
+    "ipa": "yo geum",
+    "type": "Noun",
+    "meaning": "tiền vé, cước phí",
+    "example": "버스 요금이 올랐어요."
+  },
+  {
+    "id": "v-033",
+    "word": "버스 정류장(정거장)",
+    "ipa": "beo seu jeong ryu jang",
+    "type": "Noun",
+    "meaning": "điểm dừng xe buýt, trạm xe buýt",
+    "example": "버스 정류장에서 친구를 기다려요."
+  },
+  {
+    "id": "v-034",
+    "word": "고속버스",
+    "ipa": "go sok beo seu",
+    "type": "Noun",
+    "meaning": "xe buýt cao tốc",
+    "example": "고속버스를 타고 지방에 내려가요."
+  },
+  {
+    "id": "v-035",
+    "word": "시내버스",
+    "ipa": "si nae beo seu",
+    "type": "Noun",
+    "meaning": "xe buýt nội thành",
+    "example": "시내버스를 타고 백화점에 가요."
+  },
+  {
+    "id": "v-036",
+    "word": "버스 터미널",
+    "ipa": "beo seu teo mi neol",
+    "type": "Noun",
+    "meaning": "bến xe khách",
+    "example": "버스 터미널에 사람들이 많아요."
+  },
+  {
+    "id": "v-037",
+    "word": "교통 카드",
+    "ipa": "gyo tong ka deu",
+    "type": "Noun",
+    "meaning": "thẻ giao thông",
+    "example": "교통 카드를 충전해야 해요."
+  },
+  {
+    "id": "v-038",
+    "word": "마을버스",
+    "ipa": "ma eul beo seu",
+    "type": "Noun",
+    "meaning": "xe buýt tuyến ngắn",
+    "example": "지하철역에서 마을버스를 타세요."
+  },
+  {
+    "id": "v-039",
+    "word": "매표소",
+    "ipa": "mae pyo so",
+    "type": "Noun",
+    "meaning": "quầy vé",
+    "example": "매표소에서 표를 두 장 샀어요."
+  },
+  {
+    "id": "v-040",
+    "word": "지하철역",
+    "ipa": "ji ha cheol ryeok",
+    "type": "Noun",
+    "meaning": "ga tàu điện ngầm",
+    "example": "우리 집은 지하철역에서 아주 가까워요."
+  },
+  {
+    "id": "v-041",
+    "word": "지하철 노선도",
+    "ipa": "ji ha cheol no seon do",
+    "type": "Noun",
+    "meaning": "bản đồ tuyến tàu điện ngầm",
+    "example": "지하철 노선도를 보고 길을 찾았어요."
+  },
+  {
+    "id": "v-042",
+    "word": "기차역",
+    "ipa": "gi cha ryeok",
+    "type": "Noun",
+    "meaning": "ga tàu hỏa",
+    "example": "기차역에서 친구를 만날 거예요."
+  },
+  {
+    "id": "v-043",
+    "word": "공항",
+    "ipa": "gong hang",
+    "type": "Noun",
+    "meaning": "sân bay",
+    "example": "내일 아침 일찍 공항에 가야 해요."
+  },
+  {
+    "id": "v-044",
+    "word": "주차장",
+    "ipa": "ju cha jang",
+    "type": "Noun",
+    "meaning": "bãi đỗ xe",
+    "example": "차를 주차장에 세워 두었어요."
+  },
+  {
+    "id": "v-045",
+    "word": "주유소",
+    "ipa": "ju yu so",
+    "type": "Noun",
+    "meaning": "trạm xăng",
+    "example": "주유소에서 자동차에 기름을 넣어요."
+  },
+  {
+    "id": "v-046",
+    "word": "횡단보도",
+    "ipa": "hoeng dan bo do",
+    "type": "Noun",
+    "meaning": "vạch / lối băng sang đường",
+    "example": "길을 건널 때는 횡단보도로 가세요."
+  },
+  {
+    "id": "v-047",
+    "word": "육교",
+    "ipa": "yuk gyo",
+    "type": "Noun",
+    "meaning": "cầu vượt",
+    "example": "육교 위로 올라가서 건너가세요."
+  },
+  {
+    "id": "v-048",
+    "word": "지하도",
+    "ipa": "ji ha do",
+    "type": "Noun",
+    "meaning": "đường hầm",
+    "example": "지하도로 가면 더 안전해요."
+  },
+  {
+    "id": "v-049",
+    "word": "신호등",
+    "ipa": "sin ho deung",
+    "type": "Noun",
+    "meaning": "đèn tín hiệu giao thông",
+    "example": "신호등이 파란색으로 바뀌었어요."
+  },
+  {
+    "id": "v-050",
+    "word": "고속도로",
+    "ipa": "go sok do ro",
+    "type": "Noun",
+    "meaning": "đường cao tốc",
+    "example": "명절이라서 고속도로가 많이 막혀요."
+  },
+  {
+    "id": "v-051",
+    "word": "도로",
+    "ipa": "do ro",
+    "type": "Noun",
+    "meaning": "đường, đại lộ",
+    "example": "밤에는 도로에 차가 없어요."
+  },
+  {
+    "id": "v-052",
+    "word": "타다",
+    "ipa": "ta da",
+    "type": "Verb",
+    "meaning": "lên, đi (phương tiện giao thông)",
+    "example": "지하철을 타고 출근해요."
+  },
+  {
+    "id": "v-053",
+    "word": "내리다",
+    "ipa": "nae ri da",
+    "type": "Verb",
+    "meaning": "xuống",
+    "example": "다음 역에서 내려야 합니다."
+  },
+  {
+    "id": "v-054",
+    "word": "갈아타다",
+    "ipa": "ga ra ta da",
+    "type": "Verb",
+    "meaning": "đổi (phương tiện giao thông)",
+    "example": "시청역에서 2호선으로 갈아타세요."
+  },
+  {
+    "id": "v-055",
+    "word": "길이 막히다",
+    "ipa": "gi ri ma ki da",
+    "type": "Phrase",
+    "meaning": "tắc đường",
+    "example": "출퇴근 시간에는 길이 많이 막혀요."
+  },
+  {
+    "id": "v-056",
+    "word": "시간이 걸리다",
+    "ipa": "si ga ni geol ri da",
+    "type": "Phrase",
+    "meaning": "mất thời gian",
+    "example": "학교까지 가는 데 시간이 얼마나 걸려요?"
+  },
+  {
+    "id": "v-057",
+    "word": "교통사고가 나다",
+    "ipa": "gyo tong sa go ga na da",
+    "type": "Phrase",
+    "meaning": "xảy ra tai nạn giao thông",
+    "example": "사거리에서 교통사고가 났어요."
+  }
+]

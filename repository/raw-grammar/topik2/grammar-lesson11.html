@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 11: 거나, -고 있다, -(으)ㄴ 적이 있다</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Roboto', 'Noto Sans KR', sans-serif; }
+        .kr-text { font-family: 'Noto Sans KR', sans-serif; font-weight: 500; }
+        .dialogue-bubble { position: relative; }
+        .dialogue-bubble::after {
+            content: ''; position: absolute; left: 20px; bottom: -10px;
+            border-width: 10px 10px 0; border-style: solid; border-color: inherit; border-bottom-color: transparent !important; border-left-color: transparent !important; border-right-color: transparent !important;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
+            <!-- Path to Index -->
+            <a href="../index.html" class="flex items-center text-gray-500 hover:text-orange-600 transition-colors">
+                <i data-lucide="arrow-left" class="w-5 h-5 mr-2"></i>
+                <span class="font-medium hidden sm:inline">Trở về danh sách</span>
+            </a>
+            <div class="flex items-center space-x-2">
+                <span class="bg-orange-100 text-orange-700 text-xs font-bold px-3 py-1 rounded-full border border-orange-200">Level 2</span>
+                <span class="bg-slate-800 text-white text-xs font-bold px-3 py-1 rounded-full">Bài 11</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-orange-600 to-red-600 text-white py-12 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <i data-lucide="list-todo" class="w-64 h-64 absolute -right-10 -bottom-10 transform rotate-12"></i>
+        </div>
+        <div class="relative z-10 max-w-4xl mx-auto px-4 text-center">
+            <h1 class="text-3xl md:text-4xl font-bold mb-4">Lựa chọn, Tiếp diễn & Trải nghiệm</h1>
+            <p class="text-orange-100 text-lg">Học cách nói "Hoặc là", "Đang làm gì" và "Đã từng làm gì".</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-4 py-10 space-y-16">
+
+        <!-- ================= GRAMMAR 1: 거나 ================= -->
+        <section>
+            <div class="flex items-center mb-6">
+                <span class="bg-orange-100 text-orange-600 font-bold w-12 h-12 flex items-center justify-center rounded-xl mr-4 border border-orange-200 shadow-sm text-xl">1</span>
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center">
+                        Động từ / Tính từ + <span class="kr-text ml-2 text-orange-600">거나</span>
+                    </h2>
+                    <p class="text-gray-500">Hoặc, hay là (Sự lựa chọn)</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
+                <div class="p-6 bg-orange-50 border-b border-orange-100">
+                    <p class="text-gray-700 mb-2">
+                        <span class="kr-text font-bold text-orange-700">[A + 거나 + B]</span> biểu thị sự lựa chọn một trong hai hành động hoặc trạng thái.
+                    </p>
+                    <p class="text-sm text-gray-500">Gắn vào sau động từ hay tính từ.</p>
+                </div>
+
+                <div class="p-6 space-y-4">
+                    <!-- Examples List -->
+                    <div class="space-y-3">
+                        <div class="flex items-start bg-white p-3 rounded border border-gray-100 shadow-sm">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-orange-500 mt-1 mr-3 flex-shrink-0"></i>
+                            <div>
+                                <p class="kr-text text-lg text-gray-800">부모님께 전화하<span class="text-orange-600 font-bold">거나</span> 이메일을 보내세요.</p>
+                                <p class="text-gray-500 text-sm">Hãy gọi điện hoặc gửi mail cho bố mẹ.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start bg-white p-3 rounded border border-gray-100 shadow-sm">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-orange-500 mt-1 mr-3 flex-shrink-0"></i>
+                            <div>
+                                <p class="kr-text text-lg text-gray-800">수업이 끝나면 숙제하<span class="text-orange-600 font-bold">거나</span> 도서관에 가요.</p>
+                                <p class="text-gray-500 text-sm">Kết thúc giờ học thì tớ làm bài tập hoặc đến thư viện.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start bg-white p-3 rounded border border-gray-100 shadow-sm">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-orange-500 mt-1 mr-3 flex-shrink-0"></i>
+                            <div>
+                                <p class="kr-text text-lg text-gray-800">자기 전에 드라마를 보<span class="text-orange-600 font-bold">거나</span> 인터넷을 해요.</p>
+                                <p class="text-gray-500 text-sm">Trước khi ngủ tôi thường xem phim hoặc vào mạng.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dialogue Box -->
+                    <div class="mt-6 bg-gray-50 p-5 rounded-lg border border-gray-200">
+                        <h4 class="text-xs font-bold text-gray-400 uppercase mb-3 tracking-wide">Hội thoại mẫu</h4>
+                        <div class="space-y-4">
+                            <div class="flex gap-3">
+                                <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-xs">A</div>
+                                <div>
+                                    <p class="kr-text font-medium text-gray-800">주말에 보통 무엇을 해요?</p>
+                                    <p class="text-xs text-gray-500">Cuối tuần bạn thường làm gì?</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-3">
+                                <div class="w-8 h-8 rounded-full bg-orange-100 flex items-center justify-center text-orange-600 font-bold text-xs">B</div>
+                                <div>
+                                    <p class="kr-text font-medium text-gray-800">주말에 집에서 책을 읽<span class="text-orange-600 font-bold">거나</span> 친구와 영화를 봐요.</p>
+                                    <p class="text-xs text-gray-500">Vào cuối tuần tớ ở nhà (đọc sách) hoặc xem phim với bạn.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= GRAMMAR 2: -고 있다 ================= -->
+        <section>
+            <div class="flex items-center mb-6">
+                <span class="bg-blue-100 text-blue-600 font-bold w-12 h-12 flex items-center justify-center rounded-xl mr-4 border border-blue-200 shadow-sm text-xl">2</span>
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center">
+                        Động từ + <span class="kr-text ml-2 text-blue-600">-고 있다</span>
+                    </h2>
+                    <p class="text-gray-500">Đang... (Quá trình tiếp diễn)</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
+                <div class="mb-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-blue-50 p-4 rounded-lg">
+                        <h4 class="font-bold text-blue-800 mb-2 flex items-center"><i data-lucide="info" class="w-4 h-4 mr-2"></i>Quy tắc chia thì</h4>
+                        <p class="text-sm text-gray-700">Các đuôi chỉ thời thể không kết hợp trước <strong>고</strong> mà kết hợp sau thân từ <strong>있</strong>.</p>
+                        <ul class="list-disc list-inside mt-2 text-sm text-gray-600 kr-text">
+                            <li>고 있었다 (Đã đang...)</li>
+                            <li>고 있겠다 (Sẽ đang...)</li>
+                        </ul>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-lg">
+                        <h4 class="font-bold text-purple-800 mb-2 flex items-center"><i data-lucide="star" class="w-4 h-4 mr-2"></i>Kính ngữ</h4>
+                        <p class="text-sm text-gray-700">Khi muốn thể hiện sự kính trọng với chủ ngữ:</p>
+                        <p class="mt-2 text-lg font-bold text-purple-600 kr-text text-center">-고 계시다</p>
+                    </div>
+                </div>
+
+                <!-- Examples -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                    <div class="p-4 border border-gray-100 rounded bg-gray-50">
+                        <p class="kr-text font-bold text-gray-800 mb-1">공부하고 있어요</p>
+                        <p class="text-xs text-gray-500">Chúng mình đang học tiếng Hàn.</p>
+                    </div>
+                    <div class="p-4 border border-gray-100 rounded bg-gray-50">
+                        <p class="kr-text font-bold text-gray-800 mb-1">농구를 하고 있어요</p>
+                        <p class="text-xs text-gray-500">Min Jae đang chơi bóng rổ.</p>
+                    </div>
+                    <div class="p-4 border border-purple-100 rounded bg-purple-50">
+                        <p class="kr-text font-bold text-purple-800 mb-1">전화를 받고 계세요</p>
+                        <p class="text-xs text-purple-600">Bố đang nghe điện thoại (Kính ngữ).</p>
+                    </div>
+                </div>
+
+                <!-- Dialogue -->
+                <div class="border-t border-gray-100 pt-6">
+                    <h4 class="text-xs font-bold text-gray-400 uppercase mb-3 tracking-wide">Hội thoại (Quá khứ tiếp diễn)</h4>
+                    <div class="flex flex-col gap-4">
+                         <div class="flex gap-3 items-start">
+                             <div class="w-8 h-8 rounded-full bg-gray-200 flex-shrink-0 flex items-center justify-center font-bold text-xs text-gray-600">A</div>
+                             <div class="bg-gray-100 p-3 rounded-lg rounded-tl-none">
+                                <p class="kr-text text-gray-800">수빈 씨, 전화를 왜 계속 안 받았어요?</p>
+                                <p class="text-xs text-gray-500 mt-1">Subin, sao liên tục không chịu nhận điện thoại vậy?</p>
+                             </div>
+                         </div>
+                         <div class="flex gap-3 items-start justify-end">
+                             <div class="bg-blue-50 p-3 rounded-lg rounded-tr-none text-right">
+                                <p class="kr-text text-gray-800">미안해요. 청소를 <span class="text-blue-600 font-bold">하고 있었어요</span>.</p>
+                                <p class="text-xs text-gray-500 mt-1">Xin lỗi. (Lúc đó) tôi đang dọn dẹp.</p>
+                             </div>
+                             <div class="w-8 h-8 rounded-full bg-blue-100 flex-shrink-0 flex items-center justify-center font-bold text-xs text-blue-600">B</div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= GRAMMAR 3: -(으)ㄴ 적이 있다 ================= -->
+        <section>
+            <div class="flex items-center mb-6">
+                <span class="bg-green-100 text-green-600 font-bold w-12 h-12 flex items-center justify-center rounded-xl mr-4 border border-green-200 shadow-sm text-xl">3</span>
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center">
+                        Động từ + <span class="kr-text ml-2 text-green-600">-(으)ㄴ 적이 있다/없다</span>
+                    </h2>
+                    <p class="text-gray-500">Đã từng / Chưa từng (Kinh nghiệm)</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
+                <!-- Rules Table -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead class="bg-green-50 text-green-800 uppercase font-bold text-xs">
+                            <tr>
+                                <th class="px-6 py-3">Kết thúc bằng</th>
+                                <th class="px-6 py-3">Cấu trúc</th>
+                                <th class="px-6 py-3">Ví dụ</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100">
+                            <tr>
+                                <td class="px-6 py-4 font-medium">Nguyên âm</td>
+                                <td class="px-6 py-4"><span class="bg-green-100 text-green-700 px-2 py-1 rounded font-bold kr-text">ㄴ 적이 있다</span></td>
+                                <td class="px-6 py-4 kr-text">만나다 &rarr; <span class="font-bold text-green-600">만난 적이 있다</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 font-medium">Phụ âm</td>
+                                <td class="px-6 py-4"><span class="bg-green-100 text-green-700 px-2 py-1 rounded font-bold kr-text">은 적이 있다</span></td>
+                                <td class="px-6 py-4 kr-text">먹다 &rarr; <span class="font-bold text-green-600">먹은 적이 있다</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="p-6">
+                    <h4 class="text-xs font-bold text-gray-400 uppercase mb-3 tracking-wide">Ví dụ thực tế</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-green-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <div>
+                                <p class="kr-text text-lg text-gray-800">고등 학교 때 그 책을 <span class="font-bold text-green-600">읽은 적이 있어요</span>.</p>
+                                <p class="text-gray-500 text-sm">Khi học cấp ba tôi đã từng đọc cuốn sách này.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-green-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <div>
+                                <p class="kr-text text-lg text-gray-800">저는 민재 씨 동생을 <span class="font-bold text-green-600">만난 적이 있어요</span>.</p>
+                                <p class="text-gray-500 text-sm">Tôi đã từng gặp em của Min Jae.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-red-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <div>
+                                <p class="kr-text text-lg text-gray-800">저는 한국에 <span class="font-bold text-red-500">가 본 적이 없어요</span>.</p>
+                                <p class="text-gray-500 text-sm">Tôi chưa từng đến Hàn Quốc. (적이 없다)</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Irregular Note -->
+                <div class="bg-yellow-50 p-6 border-t border-yellow-100">
+                    <h4 class="text-yellow-800 font-bold flex items-center mb-3">
+                        <i data-lucide="alert-triangle" class="w-5 h-5 mr-2"></i> Lưu ý: Bất quy tắc
+                    </h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="bg-white p-3 rounded border border-yellow-200">
+                            <p class="font-bold text-gray-700 mb-1">ㄹ &rarr; Lược bỏ</p>
+                            <p class="kr-text">만들다 &rarr; <span class="text-green-600 font-bold">만든</span> 적이 있다</p>
+                            <p class="text-xs text-gray-500 mt-1">김밥을 만든 적이 없어요. (Chưa từng làm Kimbap)</p>
+                        </div>
+                        <div class="bg-white p-3 rounded border border-yellow-200">
+                            <p class="font-bold text-gray-700 mb-1">ㄷ &rarr; Biến thành ㄹ</p>
+                            <p class="kr-text">듣다 &rarr; <span class="text-green-600 font-bold">들은</span> 적이 있다</p>
+                            <p class="text-xs text-gray-500 mt-1">질문을 잘 못 들은 적이 있어요. (Đã từng nghe nhầm)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 text-center py-8 text-gray-500 text-sm mt-12 border-t">
+        <p>&copy; 2024 TOPIK Grammar Course. Level 2 Curriculum.</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

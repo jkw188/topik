@@ -1,0 +1,386 @@
+[
+  {
+    "id": "v-001",
+    "word": "과자",
+    "ipa": "gwa-ja",
+    "type": "Noun",
+    "meaning": "bánh quy",
+    "example": "아이가 과자를 먹어요."
+  },
+  {
+    "id": "v-002",
+    "word": "귤",
+    "ipa": "gyul",
+    "type": "Noun",
+    "meaning": "quả quýt",
+    "example": "겨울에 귤을 많이 먹어요."
+  },
+  {
+    "id": "v-003",
+    "word": "디자인",
+    "ipa": "di-ja-in",
+    "type": "Noun",
+    "meaning": "thiết kế",
+    "example": "이 가방은 디자인이 예뻐요."
+  },
+  {
+    "id": "v-004",
+    "word": "마트",
+    "ipa": "ma-teu",
+    "type": "Noun",
+    "meaning": "siêu thị nhỏ",
+    "example": "마트에서 과일을 사요."
+  },
+  {
+    "id": "v-005",
+    "word": "망고",
+    "ipa": "mang-go",
+    "type": "Noun",
+    "meaning": "xoài",
+    "example": "저는 망고 주스를 좋아해요."
+  },
+  {
+    "id": "v-006",
+    "word": "문구점",
+    "ipa": "mun-gu-jeom",
+    "type": "Noun",
+    "meaning": "cửa hàng văn phòng phẩm",
+    "example": "문구점에서 볼펜을 샀어요."
+  },
+  {
+    "id": "v-007",
+    "word": "생선",
+    "ipa": "saeng-seon",
+    "type": "Noun",
+    "meaning": "cá",
+    "example": "저녁으로 생선을 먹었어요."
+  },
+  {
+    "id": "v-008",
+    "word": "서점",
+    "ipa": "seo-jeom",
+    "type": "Noun",
+    "meaning": "hiệu sách",
+    "example": "서점에서 한국어 책을 샀어요."
+  },
+  {
+    "id": "v-009",
+    "word": "세일",
+    "ipa": "se-il",
+    "type": "Noun",
+    "meaning": "hạ giá",
+    "example": "백화점이 지금 세일을 해요."
+  },
+  {
+    "id": "v-010",
+    "word": "소설책",
+    "ipa": "so-seol-chaek",
+    "type": "Noun",
+    "meaning": "sách tiểu thuyết",
+    "example": "주말에 소설책을 읽어요."
+  },
+  {
+    "id": "v-011",
+    "word": "수박",
+    "ipa": "su-bak",
+    "type": "Noun",
+    "meaning": "dưa hấu",
+    "example": "여름에는 수박이 아주 맛있어요."
+  },
+  {
+    "id": "v-012",
+    "word": "전자상가",
+    "ipa": "jeon-ja-sang-ga",
+    "type": "Noun",
+    "meaning": "khu bán hàng điện tử",
+    "example": "전자상가에 가서 컴퓨터를 샀어요."
+  },
+  {
+    "id": "v-013",
+    "word": "주스",
+    "ipa": "ju-seu",
+    "type": "Noun",
+    "meaning": "nước hoa quả, sinh tố",
+    "example": "아침에 주스를 마셔요."
+  },
+  {
+    "id": "v-014",
+    "word": "카메라",
+    "ipa": "ka-me-ra",
+    "type": "Noun",
+    "meaning": "máy ảnh",
+    "example": "새 카메라는 너무 비싸요."
+  },
+  {
+    "id": "v-015",
+    "word": "티셔츠",
+    "ipa": "ti-syeo-cheu",
+    "type": "Noun",
+    "meaning": "áo sơ mi",
+    "example": "청바지에 하얀 티셔츠를 입었어요."
+  },
+  {
+    "id": "v-016",
+    "word": "필통",
+    "ipa": "pil-tong",
+    "type": "Noun",
+    "meaning": "hộp bút",
+    "example": "필통 안에 지우개가 있어요."
+  },
+  {
+    "id": "v-017",
+    "word": "개",
+    "ipa": "gae",
+    "type": "Counter",
+    "meaning": "cái",
+    "example": "사과 두 개 주세요."
+  },
+  {
+    "id": "v-018",
+    "word": "명/사람",
+    "ipa": "myeong / sa-ram",
+    "type": "Counter",
+    "meaning": "người",
+    "example": "우리 가족은 네 명이에요."
+  },
+  {
+    "id": "v-019",
+    "word": "마리",
+    "ipa": "ma-ri",
+    "type": "Counter",
+    "meaning": "con",
+    "example": "고양이 한 마리를 키워요."
+  },
+  {
+    "id": "v-020",
+    "word": "잔",
+    "ipa": "jan",
+    "type": "Counter",
+    "meaning": "chén",
+    "example": "따뜻한 녹차 한 잔 주세요."
+  },
+  {
+    "id": "v-021",
+    "word": "대",
+    "ipa": "dae",
+    "type": "Counter",
+    "meaning": "chiếc",
+    "example": "주차장에 차가 세 대 있어요."
+  },
+  {
+    "id": "v-022",
+    "word": "병",
+    "ipa": "byeong",
+    "type": "Counter",
+    "meaning": "bình",
+    "example": "물 한 병 주세요."
+  },
+  {
+    "id": "v-023",
+    "word": "켤레",
+    "ipa": "kyeol-re",
+    "type": "Counter",
+    "meaning": "đôi",
+    "example": "운동화 한 켤레를 샀어요."
+  },
+  {
+    "id": "v-024",
+    "word": "권",
+    "ipa": "gwon",
+    "type": "Counter",
+    "meaning": "quyển",
+    "example": "도서관에서 책을 두 권 빌렸어요."
+  },
+  {
+    "id": "v-025",
+    "word": "장",
+    "ipa": "jang",
+    "type": "Counter",
+    "meaning": "trang",
+    "example": "종이 한 장만 빌려주세요."
+  },
+  {
+    "id": "v-026",
+    "word": "여러",
+    "ipa": "yeo-reo",
+    "type": "Determiner",
+    "meaning": "nhiều",
+    "example": "시장에 여러 가지 과일이 있어요."
+  },
+  {
+    "id": "v-027",
+    "word": "과일",
+    "ipa": "gwa-il",
+    "type": "Noun",
+    "meaning": "hoa quả",
+    "example": "시장에서 과일을 사요."
+  },
+  {
+    "id": "v-028",
+    "word": "채소",
+    "ipa": "chae-so",
+    "type": "Noun",
+    "meaning": "rau",
+    "example": "건강을 위해 채소를 많이 먹어요."
+  },
+  {
+    "id": "v-029",
+    "word": "음료수",
+    "ipa": "eum-ryo-su",
+    "type": "Noun",
+    "meaning": "thức uống",
+    "example": "편의점에서 시원한 음료수를 샀어요."
+  },
+  {
+    "id": "v-030",
+    "word": "옷",
+    "ipa": "ot",
+    "type": "Noun",
+    "meaning": "quần áo",
+    "example": "백화점에서 옷을 구경해요."
+  },
+  {
+    "id": "v-031",
+    "word": "바지",
+    "ipa": "ba-ji",
+    "type": "Noun",
+    "meaning": "quần",
+    "example": "이 바지는 좀 길어요."
+  },
+  {
+    "id": "v-032",
+    "word": "치마",
+    "ipa": "chi-ma",
+    "type": "Noun",
+    "meaning": "váy",
+    "example": "빨간색 치마가 정말 예뻐요."
+  },
+  {
+    "id": "v-033",
+    "word": "구두",
+    "ipa": "gu-du",
+    "type": "Noun",
+    "meaning": "giày",
+    "example": "어제 백화점에서 새 구두를 샀어요."
+  },
+  {
+    "id": "v-034",
+    "word": "모자",
+    "ipa": "mo-ja",
+    "type": "Noun",
+    "meaning": "mũ",
+    "example": "밖에 나갈 때 모자를 써요."
+  },
+  {
+    "id": "v-035",
+    "word": "어서 오세요.",
+    "ipa": "eo-seo o-se-yo",
+    "type": "Expression",
+    "meaning": "Xin mời vào.",
+    "example": "어서 오세요. 찾으시는 거 있으세요?"
+  },
+  {
+    "id": "v-036",
+    "word": "안녕하세요?",
+    "ipa": "an-nyeong-ha-se-yo",
+    "type": "Expression",
+    "meaning": "Xin chào?",
+    "example": "안녕하세요? 만나서 반갑습니다."
+  },
+  {
+    "id": "v-037",
+    "word": "무얼 찾으세요?",
+    "ipa": "mu-eol cha-jeu-se-yo",
+    "type": "Expression",
+    "meaning": "Anh/chị tìm gì ạ?",
+    "example": "손님, 무얼 찾으세요?"
+  },
+  {
+    "id": "v-038",
+    "word": "( )이/가 있어요?",
+    "ipa": "i/ga it-seo-yo",
+    "type": "Expression",
+    "meaning": "Có ( ) không ạ?",
+    "example": "한국어 사전이 있어요?"
+  },
+  {
+    "id": "v-039",
+    "word": "( )이/가 어때요?",
+    "ipa": "i/ga eo-ttae-yo",
+    "type": "Expression",
+    "meaning": "( ) thế nào ạ?",
+    "example": "이 파란색 치마가 어때요?"
+  },
+  {
+    "id": "v-040",
+    "word": "이거 얼마예요?",
+    "ipa": "i-geo eol-ma-ye-yo",
+    "type": "Expression",
+    "meaning": "Cái này giá bao nhiêu ạ?",
+    "example": "아저씨, 이거 얼마예요?"
+  },
+  {
+    "id": "v-041",
+    "word": "10,000원이에요.",
+    "ipa": "man-won-i-e-yo",
+    "type": "Expression",
+    "meaning": "10.000 won",
+    "example": "이 모자는 10,000원이에요."
+  },
+  {
+    "id": "v-042",
+    "word": "이거 두 개 주세요.",
+    "ipa": "i-geo du gae ju-se-yo",
+    "type": "Expression",
+    "meaning": "cho tôi cái này 2 cái.",
+    "example": "사과가 맛있네요, 이거 두 개 주세요."
+  },
+  {
+    "id": "v-043",
+    "word": "여기 있어요.",
+    "ipa": "yeo-gi it-seo-yo",
+    "type": "Expression",
+    "meaning": "Ở đây ạ.",
+    "example": "네, 거스름돈 여기 있어요."
+  },
+  {
+    "id": "v-044",
+    "word": "너무 비싸요.",
+    "ipa": "neo-mu bi-ssa-yo",
+    "type": "Expression",
+    "meaning": "Đắt quá.",
+    "example": "이 구두는 너무 비싸요."
+  },
+  {
+    "id": "v-045",
+    "word": "깎아 주세요.",
+    "ipa": "kkak-a ju-se-yo",
+    "type": "Expression",
+    "meaning": "Bớt đi cô (chú, anh, chị...)",
+    "example": "너무 비싸요. 좀 깎아 주세요."
+  },
+  {
+    "id": "v-046",
+    "word": "싸게 해 주세요.",
+    "ipa": "ssa-ge hae ju-se-yo",
+    "type": "Expression",
+    "meaning": "Bán giá rẻ thôi, cô (chú, anh, chị...)",
+    "example": "학생이에요, 좀 싸게 해 주세요."
+  },
+  {
+    "id": "v-047",
+    "word": "8,000원에 드릴게요.",
+    "ipa": "pal-cheon-won-e deu-ril-ge-yo",
+    "type": "Expression",
+    "meaning": "Tôi lấy 8.000 won thôi nhé.",
+    "example": "알겠어요. 그럼 8,000원에 드릴게요."
+  },
+  {
+    "id": "v-048",
+    "word": "다음에 또 오세요.",
+    "ipa": "da-eum-e tto o-se-yo",
+    "type": "Expression",
+    "meaning": "Mời lần sau (chị) lại đến nữa nhé.",
+    "example": "감사합니다. 다음에 또 오세요."
+  }
+]

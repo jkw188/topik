@@ -1,0 +1,602 @@
+[
+  {
+    "id": "v-001",
+    "word": "가곡",
+    "ipa": "ga gok",
+    "type": "Noun",
+    "meaning": "ca khúc, bài hát",
+    "example": "저는 가곡을 즐겨 듣습니다."
+  },
+  {
+    "id": "v-002",
+    "word": "가요",
+    "ipa": "ga yo",
+    "type": "Noun",
+    "meaning": "dân ca",
+    "example": "한국 가요를 좋아합니다."
+  },
+  {
+    "id": "v-003",
+    "word": "걱정하다",
+    "ipa": "geok jeong ha da",
+    "type": "Verb",
+    "meaning": "lo lắng",
+    "example": "내일 시험을 너무 걱정하지 마세요."
+  },
+  {
+    "id": "v-004",
+    "word": "건강",
+    "ipa": "geon gang",
+    "type": "Noun",
+    "meaning": "sức khoẻ",
+    "example": "건강이 가장 중요합니다."
+  },
+  {
+    "id": "v-005",
+    "word": "걷다",
+    "ipa": "geot da",
+    "type": "Verb",
+    "meaning": "đi bộ",
+    "example": "공원을 걷습니다."
+  },
+  {
+    "id": "v-006",
+    "word": "경기",
+    "ipa": "gyeong gi",
+    "type": "Noun",
+    "meaning": "trận đấu",
+    "example": "축구 경기를 봅니다."
+  },
+  {
+    "id": "v-007",
+    "word": "경치",
+    "ipa": "gyeong chi",
+    "type": "Noun",
+    "meaning": "cảnh trí, phong cảnh",
+    "example": "제주도는 경치가 아름답습니다."
+  },
+  {
+    "id": "v-008",
+    "word": "고등학교",
+    "ipa": "go deung hak gyo",
+    "type": "Noun",
+    "meaning": "trường trung học phổ thông",
+    "example": "제 동생은 고등학교 학생입니다."
+  },
+  {
+    "id": "v-009",
+    "word": "기초",
+    "ipa": "gi cho",
+    "type": "Noun",
+    "meaning": "cơ sở, cơ bản",
+    "example": "한국어 기초를 배웁니다."
+  },
+  {
+    "id": "v-010",
+    "word": "도시락",
+    "ipa": "do si rak",
+    "type": "Noun",
+    "meaning": "cơm hộp",
+    "example": "점심에 도시락을 먹습니다."
+  },
+  {
+    "id": "v-011",
+    "word": "동아리",
+    "ipa": "dong a ri",
+    "type": "Noun",
+    "meaning": "câu lạc bộ",
+    "example": "사진 동아리에 가입했습니다."
+  },
+  {
+    "id": "v-012",
+    "word": "디지털카메라",
+    "ipa": "di ji teol ka me ra",
+    "type": "Noun",
+    "meaning": "máy ảnh kỹ thuật số, digital camera",
+    "example": "새로운 디지털카메라를 샀습니다."
+  },
+  {
+    "id": "v-013",
+    "word": "만화책",
+    "ipa": "man hwa chaek",
+    "type": "Noun",
+    "meaning": "truyện tranh",
+    "example": "주말에 만화책을 읽습니다."
+  },
+  {
+    "id": "v-014",
+    "word": "묻다",
+    "ipa": "mut da",
+    "type": "Verb",
+    "meaning": "hỏi",
+    "example": "선생님께 모르는 것을 묻습니다."
+  },
+  {
+    "id": "v-015",
+    "word": "믿다",
+    "ipa": "mit da",
+    "type": "Verb",
+    "meaning": "tin, tin tưởng",
+    "example": "저는 친구의 말을 믿습니다."
+  },
+  {
+    "id": "v-016",
+    "word": "사진을 찍다",
+    "ipa": "sa jin eul jjik da",
+    "type": "Phrase",
+    "meaning": "chụp ảnh",
+    "example": "가족과 함께 사진을 찍습니다."
+  },
+  {
+    "id": "v-017",
+    "word": "소설책",
+    "ipa": "so seol chaek",
+    "type": "Noun",
+    "meaning": "tiểu thuyết",
+    "example": "자기 전에 소설책을 읽습니다."
+  },
+  {
+    "id": "v-018",
+    "word": "아침마다",
+    "ipa": "a chim ma da",
+    "type": "Adverb",
+    "meaning": "mỗi sáng",
+    "example": "아침마다 우유를 마십니다."
+  },
+  {
+    "id": "v-019",
+    "word": "앞으로",
+    "ipa": "ap eu ro",
+    "type": "Adverb",
+    "meaning": "sau này, phía trước",
+    "example": "앞으로 열심히 공부하겠습니다."
+  },
+  {
+    "id": "v-020",
+    "word": "어렵다",
+    "ipa": "eo ryeop da",
+    "type": "Adjective",
+    "meaning": "khó",
+    "example": "이 수학 문제는 너무 어렵습니다."
+  },
+  {
+    "id": "v-021",
+    "word": "얼마나",
+    "ipa": "eol ma na",
+    "type": "Adverb",
+    "meaning": "bao nhiêu",
+    "example": "학교까지 시간이 얼마나 걸려요?"
+  },
+  {
+    "id": "v-022",
+    "word": "오토바이",
+    "ipa": "o to ba i",
+    "type": "Noun",
+    "meaning": "xe máy",
+    "example": "오토바이를 타고 출근합니다."
+  },
+  {
+    "id": "v-023",
+    "word": "운전하다",
+    "ipa": "un jeon ha da",
+    "type": "Verb",
+    "meaning": "lái xe",
+    "example": "아버지가 차를 운전하십니다."
+  },
+  {
+    "id": "v-024",
+    "word": "유럽",
+    "ipa": "yu reop",
+    "type": "Noun",
+    "meaning": "châu Âu",
+    "example": "내년에 유럽으로 여행을 갈 겁니다."
+  },
+  {
+    "id": "v-025",
+    "word": "자막",
+    "ipa": "ja mak",
+    "type": "Noun",
+    "meaning": "phụ đề",
+    "example": "외국 영화를 볼 때 자막을 봅니다."
+  },
+  {
+    "id": "v-026",
+    "word": "정도",
+    "ipa": "jeong do",
+    "type": "Noun",
+    "meaning": "mức độ, khoảng",
+    "example": "서울에서 부산까지 3시간 정도 걸립니다."
+  },
+  {
+    "id": "v-027",
+    "word": "주로",
+    "ipa": "ju ro",
+    "type": "Adverb",
+    "meaning": "chủ yếu",
+    "example": "주말에는 주로 집에서 쉽니다."
+  },
+  {
+    "id": "v-028",
+    "word": "준비물",
+    "ipa": "jun bi mul",
+    "type": "Noun",
+    "meaning": "đồ chuẩn bị",
+    "example": "내일 미술 시간 준비물을 챙기세요."
+  },
+  {
+    "id": "v-029",
+    "word": "채팅하다",
+    "ipa": "chae ting ha da",
+    "type": "Verb",
+    "meaning": "chat",
+    "example": "친구와 인터넷으로 채팅합니다."
+  },
+  {
+    "id": "v-030",
+    "word": "취미",
+    "ipa": "chwi mi",
+    "type": "Noun",
+    "meaning": "thú vui, sở thích",
+    "example": "제 취미는 영화 보기입니다."
+  },
+  {
+    "id": "v-031",
+    "word": "치다",
+    "ipa": "chi da",
+    "type": "Verb",
+    "meaning": "đánh, chơi",
+    "example": "친구와 함께 테니스를 칩니다."
+  },
+  {
+    "id": "v-032",
+    "word": "타다",
+    "ipa": "ta da",
+    "type": "Verb",
+    "meaning": "đi (xe), cưỡi (ngựa)",
+    "example": "버스를 타고 학교에 갑니다."
+  },
+  {
+    "id": "v-033",
+    "word": "탁구",
+    "ipa": "tak gu",
+    "type": "Noun",
+    "meaning": "bóng bàn",
+    "example": "쉬는 시간에 탁구를 칩니다."
+  },
+  {
+    "id": "v-034",
+    "word": "통역하다",
+    "ipa": "tong yeok ha da",
+    "type": "Verb",
+    "meaning": "thông dịch",
+    "example": "회의에서 베트남어를 통역합니다."
+  },
+  {
+    "id": "v-035",
+    "word": "특기",
+    "ipa": "teuk gi",
+    "type": "Noun",
+    "meaning": "đặc biệt",
+    "example": "제 특기는 수영입니다."
+  },
+  {
+    "id": "v-036",
+    "word": "피아노",
+    "ipa": "pi a no",
+    "type": "Noun",
+    "meaning": "piano, đàn dương cầm",
+    "example": "어릴 때부터 피아노를 배웠습니다."
+  },
+  {
+    "id": "v-037",
+    "word": "하늘",
+    "ipa": "ha neul",
+    "type": "Noun",
+    "meaning": "trời, bầu trời",
+    "example": "가을 하늘이 아주 맑습니다."
+  },
+  {
+    "id": "v-038",
+    "word": "한글",
+    "ipa": "han geul",
+    "type": "Noun",
+    "meaning": "chữ Hangeul",
+    "example": "외국인들이 한글을 배웁니다."
+  },
+  {
+    "id": "v-039",
+    "word": "해외여행",
+    "ipa": "hae oe yeo haeng",
+    "type": "Noun",
+    "meaning": "du lịch nước ngoài",
+    "example": "이번 방학에는 해외여행을 갈 계획입니다."
+  },
+  {
+    "id": "v-040",
+    "word": "혼자",
+    "ipa": "hon ja",
+    "type": "Adverb",
+    "meaning": "một mình",
+    "example": "오늘 점심은 혼자 먹었어요."
+  },
+  {
+    "id": "v-041",
+    "word": "축구",
+    "ipa": "chuk gu",
+    "type": "Noun",
+    "meaning": "bóng đá",
+    "example": "운동장에서 축구를 합니다."
+  },
+  {
+    "id": "v-042",
+    "word": "농구",
+    "ipa": "nong gu",
+    "type": "Noun",
+    "meaning": "bóng rổ",
+    "example": "농구 경기를 봅니다."
+  },
+  {
+    "id": "v-043",
+    "word": "배구",
+    "ipa": "bae gu",
+    "type": "Noun",
+    "meaning": "bóng chuyền",
+    "example": "체육 시간에 배구를 했습니다."
+  },
+  {
+    "id": "v-044",
+    "word": "야구",
+    "ipa": "ya gu",
+    "type": "Noun",
+    "meaning": "bóng chày",
+    "example": "주말에 야구장에 갑니다."
+  },
+  {
+    "id": "v-045",
+    "word": "족구",
+    "ipa": "jok gu",
+    "type": "Noun",
+    "meaning": "bóng chuyền bằng bàn chân",
+    "example": "친구들과 공원에서 족구를 합니다."
+  },
+  {
+    "id": "v-046",
+    "word": "탁구",
+    "ipa": "tak gu",
+    "type": "Noun",
+    "meaning": "bóng bàn",
+    "example": "탁구채를 새로 샀습니다."
+  },
+  {
+    "id": "v-047",
+    "word": "배드민턴",
+    "ipa": "bae deu min teon",
+    "type": "Noun",
+    "meaning": "cầu lông",
+    "example": "아침 일찍 배드민턴을 칩니다."
+  },
+  {
+    "id": "v-048",
+    "word": "테니스",
+    "ipa": "te ni seu",
+    "type": "Noun",
+    "meaning": "tennis",
+    "example": "요즘 테니스를 배우고 있습니다."
+  },
+  {
+    "id": "v-049",
+    "word": "태권도",
+    "ipa": "tae gwon do",
+    "type": "Noun",
+    "meaning": "Taekwondo",
+    "example": "한국의 전통 무술인 태권도를 배웁니다."
+  },
+  {
+    "id": "v-050",
+    "word": "골프",
+    "ipa": "gol peu",
+    "type": "Noun",
+    "meaning": "gôn",
+    "example": "사장님은 주말마다 골프를 치십니다."
+  },
+  {
+    "id": "v-051",
+    "word": "스키",
+    "ipa": "seu ki",
+    "type": "Noun",
+    "meaning": "trượt tuyết",
+    "example": "겨울이 되면 스키장에 갑니다."
+  },
+  {
+    "id": "v-052",
+    "word": "요가",
+    "ipa": "yo ga",
+    "type": "Noun",
+    "meaning": "yoga",
+    "example": "건강을 위해서 매일 요가를 합니다."
+  },
+  {
+    "id": "v-053",
+    "word": "마라톤",
+    "ipa": "ma ra ton",
+    "type": "Noun",
+    "meaning": "chạy ma-ra-tông",
+    "example": "마라톤 대회에 참가하기 위해 연습합니다."
+  },
+  {
+    "id": "v-054",
+    "word": "스케이트",
+    "ipa": "seu ke i teu",
+    "type": "Noun",
+    "meaning": "trượt băng",
+    "example": "겨울에 호수에서 스케이트를 탔습니다."
+  },
+  {
+    "id": "v-055",
+    "word": "볼링",
+    "ipa": "bol ring",
+    "type": "Noun",
+    "meaning": "bowling",
+    "example": "친구들과 볼링을 치러 갔습니다."
+  },
+  {
+    "id": "v-056",
+    "word": "조깅",
+    "ipa": "jo ging",
+    "type": "Noun",
+    "meaning": "chạy bộ",
+    "example": "아침마다 한 시간씩 조깅을 합니다."
+  },
+  {
+    "id": "v-057",
+    "word": "수영",
+    "ipa": "su yeong",
+    "type": "Noun",
+    "meaning": "bơi",
+    "example": "여름에는 수영장에 자주 갑니다."
+  },
+  {
+    "id": "v-058",
+    "word": "책 읽기, 독서",
+    "ipa": "chaek il gi, dok seo",
+    "type": "Noun",
+    "meaning": "đọc sách",
+    "example": "제 취미는 책 읽기입니다."
+  },
+  {
+    "id": "v-059",
+    "word": "사진 찍기",
+    "ipa": "sa jin jjik gi",
+    "type": "Noun",
+    "meaning": "chụp ảnh",
+    "example": "여행을 가서 사진 찍기를 좋아합니다."
+  },
+  {
+    "id": "v-060",
+    "word": "그림 그리기",
+    "ipa": "geu rim geu ri gi",
+    "type": "Noun",
+    "meaning": "vẽ tranh",
+    "example": "주말에 공원에서 그림 그리기를 합니다."
+  },
+  {
+    "id": "v-061",
+    "word": "음악 감상(하기)",
+    "ipa": "eum ak gam sang (ha gi)",
+    "type": "Phrase",
+    "meaning": "nghe nhạc",
+    "example": "자기 전에 음악 감상하기를 즐깁니다."
+  },
+  {
+    "id": "v-062",
+    "word": "여행(하기)",
+    "ipa": "yeo haeng (ha gi)",
+    "type": "Phrase",
+    "meaning": "đi du lịch",
+    "example": "시간이 있을 때 여행하기를 좋아해요."
+  },
+  {
+    "id": "v-063",
+    "word": "운동(하기)",
+    "ipa": "un dong (ha gi)",
+    "type": "Phrase",
+    "meaning": "tập thể thao",
+    "example": "건강을 위해 규칙적인 운동하기가 필요합니다."
+  },
+  {
+    "id": "v-064",
+    "word": "영화 보기",
+    "ipa": "yeong hwa bo gi",
+    "type": "Noun",
+    "meaning": "xem phim",
+    "example": "제 동생의 취미는 영화 보기입니다."
+  },
+  {
+    "id": "v-065",
+    "word": "우표 수집 / 우표 모으기",
+    "ipa": "u pyo su jip / u pyo mo eu gi",
+    "type": "Noun",
+    "meaning": "sưu tập tem",
+    "example": "어릴 때부터 우표 수집을 했습니다."
+  },
+  {
+    "id": "v-066",
+    "word": "컴퓨터 게임(하기)",
+    "ipa": "keom pyu teo ge im (ha gi)",
+    "type": "Phrase",
+    "meaning": "chơi trò chơi điện tử",
+    "example": "스트레스를 풀기 위해 컴퓨터 게임을 합니다."
+  },
+  {
+    "id": "v-067",
+    "word": "항상, 언제나",
+    "ipa": "hang sang, eon je na",
+    "type": "Adverb",
+    "meaning": "luôn luôn",
+    "example": "어머니는 항상 저를 응원해 주십니다."
+  },
+  {
+    "id": "v-068",
+    "word": "자주",
+    "ipa": "ja ju",
+    "type": "Adverb",
+    "meaning": "thường xuyên",
+    "example": "도서관에 자주 가서 책을 읽습니다."
+  },
+  {
+    "id": "v-069",
+    "word": "가끔",
+    "ipa": "ga kkeum",
+    "type": "Adverb",
+    "meaning": "thỉnh thoảng",
+    "example": "가끔 고향에 있는 친구들을 만납니다."
+  },
+  {
+    "id": "v-070",
+    "word": "거의 안 ~",
+    "ipa": "geo ui an",
+    "type": "Adverb",
+    "meaning": "hầu như không...",
+    "example": "저는 매운 음식을 거의 안 먹습니다."
+  },
+  {
+    "id": "v-071",
+    "word": "전혀",
+    "ipa": "jeon hyeo",
+    "type": "Adverb",
+    "meaning": "hoàn toàn",
+    "example": "그 사실을 전혀 몰랐습니다."
+  },
+  {
+    "id": "v-072",
+    "word": "잘하다",
+    "ipa": "jal ha da",
+    "type": "Verb",
+    "meaning": "làm tốt",
+    "example": "한국어를 잘하고 싶습니다."
+  },
+  {
+    "id": "v-073",
+    "word": "못하다",
+    "ipa": "mot ha da",
+    "type": "Verb",
+    "meaning": "không thể làm được",
+    "example": "저는 노래를 잘 못합니다."
+  },
+  {
+    "id": "v-074",
+    "word": "보통이다",
+    "ipa": "bo tong i da",
+    "type": "Adjective",
+    "meaning": "bình thường",
+    "example": "그 식당의 음식 맛은 보통입니다."
+  },
+  {
+    "id": "v-075",
+    "word": "조금 하다",
+    "ipa": "jo geum ha da",
+    "type": "Phrase",
+    "meaning": "làm được một chút",
+    "example": "저는 수영을 조금 할 줄 압니다."
+  }
+]

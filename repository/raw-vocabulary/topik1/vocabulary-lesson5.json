@@ -1,0 +1,410 @@
+[
+  {
+    "id": "v-001",
+    "word": "오전",
+    "ipa": "o jeon",
+    "type": "Noun",
+    "meaning": "buổi sáng",
+    "example": "오전 9시에 회의가 있습니다."
+  },
+  {
+    "id": "v-002",
+    "word": "오후",
+    "ipa": "o hu",
+    "type": "Noun",
+    "meaning": "buổi chiều",
+    "example": "오후에 친구를 만나요."
+  },
+  {
+    "id": "v-003",
+    "word": "낮",
+    "ipa": "nat",
+    "type": "Noun",
+    "meaning": "ban ngày",
+    "example": "여름에는 낮이 길어요."
+  },
+  {
+    "id": "v-004",
+    "word": "밤",
+    "ipa": "bam",
+    "type": "Noun",
+    "meaning": "ban đêm",
+    "example": "밤에 잠을 잘 자요."
+  },
+  {
+    "id": "v-005",
+    "word": "아침",
+    "ipa": "a chim",
+    "type": "Noun",
+    "meaning": "sáng",
+    "example": "아침을 항상 먹어요."
+  },
+  {
+    "id": "v-006",
+    "word": "점심",
+    "ipa": "jeom sim",
+    "type": "Noun",
+    "meaning": "trưa",
+    "example": "점심 시간이 언제예요?"
+  },
+  {
+    "id": "v-007",
+    "word": "저녁",
+    "ipa": "jeo nyeok",
+    "type": "Noun",
+    "meaning": "tối",
+    "example": "오늘 저녁에 영화를 봐요."
+  },
+  {
+    "id": "v-008",
+    "word": "새벽",
+    "ipa": "sae byeok",
+    "type": "Noun",
+    "meaning": "sáng sớm",
+    "example": "아버지는 새벽에 일어나요."
+  },
+  {
+    "id": "v-009",
+    "word": "시",
+    "ipa": "si",
+    "type": "Noun",
+    "meaning": "giờ",
+    "example": "지금 몇 시예요?"
+  },
+  {
+    "id": "v-010",
+    "word": "분",
+    "ipa": "bun",
+    "type": "Noun",
+    "meaning": "phút",
+    "example": "3시 10분입니다."
+  },
+  {
+    "id": "v-011",
+    "word": "초",
+    "ipa": "cho",
+    "type": "Noun",
+    "meaning": "giây",
+    "example": "1분은 60초입니다."
+  },
+  {
+    "id": "v-012",
+    "word": "일어나다",
+    "ipa": "il eo na da",
+    "type": "Verb",
+    "meaning": "thức dậy",
+    "example": "아침 7시에 일어나요."
+  },
+  {
+    "id": "v-013",
+    "word": "이를 닦다",
+    "ipa": "i reul dak da",
+    "type": "Verb",
+    "meaning": "đánh răng",
+    "example": "밥을 먹고 이를 닦아요."
+  },
+  {
+    "id": "v-014",
+    "word": "세수하다",
+    "ipa": "se su ha da",
+    "type": "Verb",
+    "meaning": "rửa mặt",
+    "example": "아침에 일어나서 세수해요."
+  },
+  {
+    "id": "v-015",
+    "word": "읽다",
+    "ipa": "ik da",
+    "type": "Verb",
+    "meaning": "đọc",
+    "example": "도서관에서 책을 읽어요."
+  },
+  {
+    "id": "v-016",
+    "word": "보다",
+    "ipa": "bo da",
+    "type": "Verb",
+    "meaning": "xem",
+    "example": "집에서 텔레비전을 봐요."
+  },
+  {
+    "id": "v-017",
+    "word": "다니다",
+    "ipa": "da ni da",
+    "type": "Verb",
+    "meaning": "đi lại(có tính thường xuyên)",
+    "example": "저는 대학교에 다녀요."
+  },
+  {
+    "id": "v-018",
+    "word": "배우다",
+    "ipa": "bae u da",
+    "type": "Verb",
+    "meaning": "học",
+    "example": "학교에서 한국어를 배워요."
+  },
+  {
+    "id": "v-019",
+    "word": "숙제하다",
+    "ipa": "suk je ha da",
+    "type": "Verb",
+    "meaning": "làm bài tập",
+    "example": "방에서 숙제해요."
+  },
+  {
+    "id": "v-020",
+    "word": "청소하다",
+    "ipa": "cheong so ha da",
+    "type": "Verb",
+    "meaning": "dọn vệ sinh",
+    "example": "주말에 집을 청소해요."
+  },
+  {
+    "id": "v-021",
+    "word": "목욕하다",
+    "ipa": "mo gyok ha da",
+    "type": "Verb",
+    "meaning": "tắm",
+    "example": "자기 전에 목욕해요."
+  },
+  {
+    "id": "v-022",
+    "word": "출근하다",
+    "ipa": "chul geun ha da",
+    "type": "Verb",
+    "meaning": "đi làm",
+    "example": "아침 9시에 출근해요."
+  },
+  {
+    "id": "v-023",
+    "word": "퇴근하다",
+    "ipa": "toe geun ha da",
+    "type": "Verb",
+    "meaning": "tan làm",
+    "example": "오후 6시에 퇴근해요."
+  },
+  {
+    "id": "v-024",
+    "word": "시작하다",
+    "ipa": "si jak ha da",
+    "type": "Verb",
+    "meaning": "bắt đầu",
+    "example": "수업을 시작해요."
+  },
+  {
+    "id": "v-025",
+    "word": "끝나다",
+    "ipa": "kkeut na da",
+    "type": "Verb",
+    "meaning": "xong, kết thúc",
+    "example": "시험이 언제 끝나요?"
+  },
+  {
+    "id": "v-026",
+    "word": "자다",
+    "ipa": "ja da",
+    "type": "Verb",
+    "meaning": "ngủ",
+    "example": "침대에서 자요."
+  },
+  {
+    "id": "v-027",
+    "word": "겨울",
+    "ipa": "gyeo ul",
+    "type": "Noun",
+    "meaning": "mùa đông",
+    "example": "한국의 겨울은 아주 추워요."
+  },
+  {
+    "id": "v-028",
+    "word": "고향",
+    "ipa": "go hyang",
+    "type": "Noun",
+    "meaning": "quê hương",
+    "example": "제 고향은 하노이입니다."
+  },
+  {
+    "id": "v-029",
+    "word": "공항",
+    "ipa": "gong hang",
+    "type": "Noun",
+    "meaning": "sân bay",
+    "example": "비행기를 타러 공항에 가요."
+  },
+  {
+    "id": "v-030",
+    "word": "날",
+    "ipa": "nal",
+    "type": "Noun",
+    "meaning": "ngày",
+    "example": "오늘은 날이 참 좋습니다."
+  },
+  {
+    "id": "v-031",
+    "word": "남자",
+    "ipa": "nam ja",
+    "type": "Noun",
+    "meaning": "nam giới",
+    "example": "그 남자는 제 친구예요."
+  },
+  {
+    "id": "v-032",
+    "word": "노래방",
+    "ipa": "no rae bang",
+    "type": "Noun",
+    "meaning": "quán karaoke",
+    "example": "친구들과 노래방에서 노래를 불러요."
+  },
+  {
+    "id": "v-033",
+    "word": "받다",
+    "ipa": "bat da",
+    "type": "Verb",
+    "meaning": "nhận",
+    "example": "생일 선물을 받았어요."
+  },
+  {
+    "id": "v-034",
+    "word": "밥",
+    "ipa": "bap",
+    "type": "Noun",
+    "meaning": "cơm",
+    "example": "식당에서 밥을 먹어요."
+  },
+  {
+    "id": "v-035",
+    "word": "부모님",
+    "ipa": "bu mo nim",
+    "type": "Noun",
+    "meaning": "bố mẹ",
+    "example": "부모님께 편지를 씁니다."
+  },
+  {
+    "id": "v-036",
+    "word": "수업",
+    "ipa": "su eop",
+    "type": "Noun",
+    "meaning": "giờ học, buổi học",
+    "example": "오후에 한국어 수업이 있어요."
+  },
+  {
+    "id": "v-037",
+    "word": "수영",
+    "ipa": "su yeong",
+    "type": "Noun",
+    "meaning": "bơi lội",
+    "example": "수영장에서 수영을 해요."
+  },
+  {
+    "id": "v-038",
+    "word": "시험을 보다",
+    "ipa": "si heom eul bo da",
+    "type": "Verb",
+    "meaning": "thi",
+    "example": "내일 학교에서 시험을 봐요."
+  },
+  {
+    "id": "v-039",
+    "word": "여자",
+    "ipa": "yeo ja",
+    "type": "Noun",
+    "meaning": "phụ nữ",
+    "example": "이 여자는 누구입니까?"
+  },
+  {
+    "id": "v-040",
+    "word": "영문과",
+    "ipa": "yeong mun gwa",
+    "type": "Noun",
+    "meaning": "khoa Ngữ văn Anh",
+    "example": "제 동생은 영문과 학생입니다."
+  },
+  {
+    "id": "v-041",
+    "word": "영어",
+    "ipa": "yeong eo",
+    "type": "Noun",
+    "meaning": "tiếng Anh",
+    "example": "저는 영어를 잘 못해요."
+  },
+  {
+    "id": "v-042",
+    "word": "운전하다",
+    "ipa": "un jeon ha da",
+    "type": "Verb",
+    "meaning": "lái xe",
+    "example": "아버지가 차를 운전해요."
+  },
+  {
+    "id": "v-043",
+    "word": "인터넷",
+    "ipa": "in teo net",
+    "type": "Noun",
+    "meaning": "internet",
+    "example": "인터넷으로 물건을 사요."
+  },
+  {
+    "id": "v-044",
+    "word": "일기",
+    "ipa": "il gi",
+    "type": "Noun",
+    "meaning": "nhật kí",
+    "example": "밤에 한국어로 일기를 써요."
+  },
+  {
+    "id": "v-045",
+    "word": "집",
+    "ipa": "jip",
+    "type": "Noun",
+    "meaning": "nhà",
+    "example": "우리 집은 서울에 있습니다."
+  },
+  {
+    "id": "v-046",
+    "word": "출근",
+    "ipa": "chul geun",
+    "type": "Noun",
+    "meaning": "đi làm",
+    "example": "내일은 첫 출근 날입니다."
+  },
+  {
+    "id": "v-047",
+    "word": "출발하다",
+    "ipa": "chul bal ha da",
+    "type": "Verb",
+    "meaning": "xuất phát",
+    "example": "버스가 곧 출발해요."
+  },
+  {
+    "id": "v-048",
+    "word": "후",
+    "ipa": "hu",
+    "type": "Noun",
+    "meaning": "sau, sau khi",
+    "example": "밥을 먹은 후에 커피를 마셔요."
+  },
+  {
+    "id": "v-049",
+    "word": "회사",
+    "ipa": "hoe sa",
+    "type": "Noun",
+    "meaning": "công ty",
+    "example": "어느 회사에 다닙니까?"
+  },
+  {
+    "id": "v-050",
+    "word": "회의",
+    "ipa": "hoe ui",
+    "type": "Noun",
+    "meaning": "họp, hội thảo",
+    "example": "오후 2시에 회의가 있습니다."
+  },
+  {
+    "id": "v-051",
+    "word": "PC방",
+    "ipa": "pi si bang",
+    "type": "Noun",
+    "meaning": "dịch vụ vi tính, quán internet",
+    "example": "주말에 PC방에서 게임을 했어요."
+  }
+]

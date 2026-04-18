@@ -1,0 +1,5 @@
+{
+  "name": "TOPIK LMS Roadmap",
+  "description": "A static frontend LMS for a TOPIK course featuring a roadmap of phases and lessons.",
+  "requestFramePermissions": []
+}

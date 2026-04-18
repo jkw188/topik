@@ -1,0 +1,482 @@
+[
+  {
+    "id": "v-001",
+    "word": "그분",
+    "ipa": "geu bun",
+    "type": "Noun",
+    "meaning": "vị ấy, ngài ấy",
+    "example": "그분은 우리 선생님입니다."
+  },
+  {
+    "id": "v-002",
+    "word": "들어오다",
+    "ipa": "deu reo o da",
+    "type": "Verb",
+    "meaning": "đi vào",
+    "example": "방에 들어오세요."
+  },
+  {
+    "id": "v-003",
+    "word": "얼마나",
+    "ipa": "eol ma na",
+    "type": "Adverb",
+    "meaning": "bao nhiêu, bao lâu",
+    "example": "시간이 얼마나 걸려요?"
+  },
+  {
+    "id": "v-004",
+    "word": "깨우다",
+    "ipa": "kkae u da",
+    "type": "Verb",
+    "meaning": "đánh thức",
+    "example": "아침에 아이를 깨웠어요."
+  },
+  {
+    "id": "v-005",
+    "word": "말씀 드리다",
+    "ipa": "mal sseum deu ri da",
+    "type": "Verb",
+    "meaning": "thưa chuyện, nói (kính ngữ)",
+    "example": "부모님께 말씀 드렸어요."
+  },
+  {
+    "id": "v-006",
+    "word": "역사",
+    "ipa": "yeok sa",
+    "type": "Noun",
+    "meaning": "lịch sử",
+    "example": "한국 역사를 공부해요."
+  },
+  {
+    "id": "v-007",
+    "word": "남기다",
+    "ipa": "nam gi da",
+    "type": "Verb",
+    "meaning": "để lại, còn lại",
+    "example": "음식을 남기지 마세요."
+  },
+  {
+    "id": "v-008",
+    "word": "맞다",
+    "ipa": "mat da",
+    "type": "Adjective",
+    "meaning": "đúng",
+    "example": "그 말이 맞아요."
+  },
+  {
+    "id": "v-009",
+    "word": "정하다",
+    "ipa": "jeong ha da",
+    "type": "Verb",
+    "meaning": "quyết định",
+    "example": "회의 날짜를 정합시다."
+  },
+  {
+    "id": "v-010",
+    "word": "내다",
+    "ipa": "nae da",
+    "type": "Verb",
+    "meaning": "đưa ra",
+    "example": "숙제를 내세요."
+  },
+  {
+    "id": "v-011",
+    "word": "사장님",
+    "ipa": "sa jang nim",
+    "type": "Noun",
+    "meaning": "giám đốc",
+    "example": "사장님이 회의 중이십니다."
+  },
+  {
+    "id": "v-012",
+    "word": "짐",
+    "ipa": "jim",
+    "type": "Noun",
+    "meaning": "hành lý",
+    "example": "짐이 너무 무거워요."
+  },
+  {
+    "id": "v-013",
+    "word": "늦게",
+    "ipa": "neut ge",
+    "type": "Adverb",
+    "meaning": "muộn, trễ",
+    "example": "어제 늦게 잤어요."
+  },
+  {
+    "id": "v-014",
+    "word": "소리",
+    "ipa": "so ri",
+    "type": "Noun",
+    "meaning": "âm thanh, tiếng",
+    "example": "큰 소리로 말해주세요."
+  },
+  {
+    "id": "v-015",
+    "word": "출발하다",
+    "ipa": "chul bal ha da",
+    "type": "Verb",
+    "meaning": "xuất phát",
+    "example": "기차가 곧 출발합니다."
+  },
+  {
+    "id": "v-016",
+    "word": "대사관",
+    "ipa": "dae sa gwan",
+    "type": "Noun",
+    "meaning": "đại sứ quán",
+    "example": "한국 대사관에 가야 해요."
+  },
+  {
+    "id": "v-017",
+    "word": "약속",
+    "ipa": "yak sok",
+    "type": "Noun",
+    "meaning": "cuộc hẹn",
+    "example": "친구와 약속이 있어요."
+  },
+  {
+    "id": "v-018",
+    "word": "집",
+    "ipa": "jip",
+    "type": "Noun",
+    "meaning": "nhà ở",
+    "example": "집에 언제 가요?"
+  },
+  {
+    "id": "v-019",
+    "word": "공중",
+    "ipa": "gong jung",
+    "type": "Noun",
+    "meaning": "công cộng",
+    "example": "이곳은 공중 화장실입니다."
+  },
+  {
+    "id": "v-020",
+    "word": "휴대",
+    "ipa": "hyu dae",
+    "type": "Noun",
+    "meaning": "điện thoại cầm tay",
+    "example": "이 물건은 휴대하기 편해요."
+  },
+  {
+    "id": "v-021",
+    "word": "전화",
+    "ipa": "jeon hwa",
+    "type": "Noun",
+    "meaning": "Điện thoại",
+    "example": "전화를 자주 해요."
+  },
+  {
+    "id": "v-022",
+    "word": "집 전화",
+    "ipa": "jip jeon hwa",
+    "type": "Noun",
+    "meaning": "điện thoại nhà riêng",
+    "example": "집 전화가 없어요."
+  },
+  {
+    "id": "v-023",
+    "word": "공중전화",
+    "ipa": "gong jung jeon hwa",
+    "type": "Noun",
+    "meaning": "điện thoại công cộng",
+    "example": "요즘은 공중전화가 많이 없어요."
+  },
+  {
+    "id": "v-024",
+    "word": "휴대전화",
+    "ipa": "hyu dae jeon hwa",
+    "type": "Noun",
+    "meaning": "điện thoại di động",
+    "example": "새 휴대전화를 샀어요."
+  },
+  {
+    "id": "v-025",
+    "word": "휴대폰",
+    "ipa": "hyu dae pon",
+    "type": "Noun",
+    "meaning": "điện thoại di động",
+    "example": "휴대폰 번호가 뭐예요?"
+  },
+  {
+    "id": "v-026",
+    "word": "핸드폰",
+    "ipa": "haen deu pon",
+    "type": "Noun",
+    "meaning": "điện thoại di động",
+    "example": "핸드폰을 책상 위에 두었어요."
+  },
+  {
+    "id": "v-027",
+    "word": "전화번호",
+    "ipa": "jeon hwa beon ho",
+    "type": "Noun",
+    "meaning": "số điện thoại",
+    "example": "전화번호를 알려주세요."
+  },
+  {
+    "id": "v-028",
+    "word": "연락처",
+    "ipa": "yeol lak cheo",
+    "type": "Noun",
+    "meaning": "nơi liên lạc, số liên lạc",
+    "example": "여기에 연락처를 써 주세요."
+  },
+  {
+    "id": "v-029",
+    "word": "전화 요금",
+    "ipa": "jeon hwa yo geum",
+    "type": "Noun",
+    "meaning": "phí điện thoại",
+    "example": "전화 요금이 많이 나왔어요."
+  },
+  {
+    "id": "v-030",
+    "word": "전화 카드",
+    "ipa": "jeon hwa ka deu",
+    "type": "Noun",
+    "meaning": "thẻ điện thoại",
+    "example": "편의점에서 전화 카드를 샀어요."
+  },
+  {
+    "id": "v-031",
+    "word": "국내 전화",
+    "ipa": "gung nae jeon hwa",
+    "type": "Noun",
+    "meaning": "điện thoại quốc nội",
+    "example": "이것은 국내 전화만 가능합니다."
+  },
+  {
+    "id": "v-032",
+    "word": "국제전화",
+    "ipa": "guk je jeon hwa",
+    "type": "Noun",
+    "meaning": "điện thoại quốc tế",
+    "example": "고향에 국제전화를 걸어요."
+  },
+  {
+    "id": "v-033",
+    "word": "수신자 부담",
+    "ipa": "su sin ja bu dam",
+    "type": "Noun",
+    "meaning": "điện thoại người nhận trả tiền",
+    "example": "수신자 부담으로 전화했습니다."
+  },
+  {
+    "id": "v-034",
+    "word": "인터넷 전화",
+    "ipa": "in teo net jeon hwa",
+    "type": "Noun",
+    "meaning": "điện thoại internet",
+    "example": "인터넷 전화를 사용하면 요금이 싸요."
+  },
+  {
+    "id": "v-035",
+    "word": "국가 번호",
+    "ipa": "guk ga beon ho",
+    "type": "Noun",
+    "meaning": "mã số quốc gia",
+    "example": "베트남의 국가 번호는 84입니다."
+  },
+  {
+    "id": "v-036",
+    "word": "지역 번호",
+    "ipa": "ji yeok beon ho",
+    "type": "Noun",
+    "meaning": "mã số khu vực",
+    "example": "서울의 지역 번호는 02입니다."
+  },
+  {
+    "id": "v-037",
+    "word": "전화를 걸다/하다",
+    "ipa": "jeon hwa reul geol da/ha da",
+    "type": "Phrase",
+    "meaning": "gọi điện thoại",
+    "example": "친구에게 전화를 걸어요."
+  },
+  {
+    "id": "v-038",
+    "word": "전화가 오다",
+    "ipa": "jeon hwa ga o da",
+    "type": "Phrase",
+    "meaning": "cuộc gọi đến",
+    "example": "어머니한테서 전화가 왔어요."
+  },
+  {
+    "id": "v-039",
+    "word": "전화를 받다",
+    "ipa": "jeon hwa reul bat da",
+    "type": "Phrase",
+    "meaning": "nhận điện thoại",
+    "example": "빨리 전화를 받으세요."
+  },
+  {
+    "id": "v-040",
+    "word": "전화를 바꾸다",
+    "ipa": "jeon hwa reul ba kku da",
+    "type": "Phrase",
+    "meaning": "chuyển điện thoại (cho ai đó)",
+    "example": "사장님 좀 바꿔 주세요."
+  },
+  {
+    "id": "v-041",
+    "word": "전화를 끊다",
+    "ipa": "jeon hwa reul kkeun ta",
+    "type": "Phrase",
+    "meaning": "kết thúc cuộc gọi",
+    "example": "그럼 이만 전화를 끊겠습니다."
+  },
+  {
+    "id": "v-042",
+    "word": "통화 중이다",
+    "ipa": "tong hwa jung i da",
+    "type": "Phrase",
+    "meaning": "điện thoại bận, đang bận máy",
+    "example": "지금은 통화 중입니다."
+  },
+  {
+    "id": "v-043",
+    "word": "문자메시지를 보내다",
+    "ipa": "mun ja me si ji reul bo nae da",
+    "type": "Phrase",
+    "meaning": "gửi tin nhắn",
+    "example": "동생에게 문자메시지를 보냈어요."
+  },
+  {
+    "id": "v-044",
+    "word": "문자메시지를 받다",
+    "ipa": "mun ja me si ji reul bat da",
+    "type": "Phrase",
+    "meaning": "nhận tin nhắn",
+    "example": "은행에서 문자메시지를 받았어요."
+  },
+  {
+    "id": "v-045",
+    "word": "답장을 보내다",
+    "ipa": "dap jang eul bo nae da",
+    "type": "Phrase",
+    "meaning": "gửi tin trả lời",
+    "example": "이메일로 답장을 보내주세요."
+  },
+  {
+    "id": "v-046",
+    "word": "답장을 받다",
+    "ipa": "dap jang eul bat da",
+    "type": "Phrase",
+    "meaning": "nhận tin trả lời",
+    "example": "선생님께 답장을 받았어요."
+  },
+  {
+    "id": "v-047",
+    "word": "여보세요?",
+    "ipa": "yeo bo se yo",
+    "type": "Phrase",
+    "meaning": "A lô?",
+    "example": "여보세요? 지민 씨 집이지요?"
+  },
+  {
+    "id": "v-048",
+    "word": "그런데요?",
+    "ipa": "geu reon de yo",
+    "type": "Phrase",
+    "meaning": "Rồi sao ạ?",
+    "example": "네, 그런데요? 무슨 일이세요?"
+  },
+  {
+    "id": "v-049",
+    "word": "거기 ( )지요?",
+    "ipa": "geo gi ( )ji yo",
+    "type": "Phrase",
+    "meaning": "Có phải đó là ( ) không?",
+    "example": "거기 한국병원이지요?"
+  },
+  {
+    "id": "v-050",
+    "word": "실례지만 누구세요?",
+    "ipa": "sil lye ji man nu gu se yo",
+    "type": "Phrase",
+    "meaning": "Xin lỗi, ai đấy ạ?",
+    "example": "실례지만 누구세요? 저는 마이입니다."
+  },
+  {
+    "id": "v-051",
+    "word": "( ) 계세요?",
+    "ipa": "( ) gye se yo",
+    "type": "Phrase",
+    "meaning": "Có ( ) ở đấy không?",
+    "example": "김 선생님 계세요?"
+  },
+  {
+    "id": "v-052",
+    "word": "지금 없는데요.",
+    "ipa": "ji geum eom neun de yo",
+    "type": "Phrase",
+    "meaning": "Bây giờ không có ở đây.",
+    "example": "죄송하지만 지금 없는데요."
+  },
+  {
+    "id": "v-053",
+    "word": "바꿔 주시겠어요?",
+    "ipa": "ba kkwo ju si ge sseo yo",
+    "type": "Phrase",
+    "meaning": "Có thể chuyển máy cho ( ) không ạ?",
+    "example": "과장님 좀 바꿔 주시겠어요?"
+  },
+  {
+    "id": "v-054",
+    "word": "잠깐 외출하셨는데요.",
+    "ipa": "jam kkan oe chul ha syeon neun de yo",
+    "type": "Phrase",
+    "meaning": "Đi ra ngoài một lúc rồi.",
+    "example": "지금 잠깐 외출하셨는데요."
+  },
+  {
+    "id": "v-055",
+    "word": "메모 좀 전해 주세요.",
+    "ipa": "me mo jom jeon hae ju se yo",
+    "type": "Phrase",
+    "meaning": "Xin hãy chuyển hộ lời nhắn.",
+    "example": "부장님께 메모 좀 전해 주세요."
+  },
+  {
+    "id": "v-056",
+    "word": "말씀 좀 전해 주세요.",
+    "ipa": "mal sseum jom jeon hae ju se yo",
+    "type": "Phrase",
+    "meaning": "Xin hãy chuyển lời giúp.",
+    "example": "선생님께 말씀 좀 전해 주세요."
+  },
+  {
+    "id": "v-057",
+    "word": "메모 전해 드리겠습니다.",
+    "ipa": "me mo jeon hae deu ri get seum ni da",
+    "type": "Phrase",
+    "meaning": "Tôi sẽ chuyển lời nhắn.",
+    "example": "네, 메모 전해 드리겠습니다."
+  },
+  {
+    "id": "v-058",
+    "word": "말씀 전해 드리겠습니다.",
+    "ipa": "mal sseum jeon hae deu ri get seum ni da",
+    "type": "Phrase",
+    "meaning": "Tôi sẽ chuyển lời.",
+    "example": "알겠습니다. 말씀 전해 드리겠습니다."
+  },
+  {
+    "id": "v-059",
+    "word": "다시 전화하겠습니다.",
+    "ipa": "da si jeon hwa ha get seum ni da",
+    "type": "Phrase",
+    "meaning": "Sẽ gọi lại sau.",
+    "example": "네, 이따가 다시 전화하겠습니다."
+  },
+  {
+    "id": "v-060",
+    "word": "누구라고 전해 드릴까요?",
+    "ipa": "nu gu ra go jeon hae deu ril kka yo",
+    "type": "Phrase",
+    "meaning": "Tôi sẽ nhắn lại là ai gọi đến ạ?",
+    "example": "알겠습니다. 누구라고 전해 드릴까요?"
+  }
+]

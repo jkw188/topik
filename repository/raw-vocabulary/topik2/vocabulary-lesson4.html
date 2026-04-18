@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Sơ cấp 2 - Bài 4: Bệnh viện</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Nunito', 'sans-serif'], korean: ['Noto Sans KR', 'sans-serif'] },
+                    colors: { theme: '#0d9488' } /* Teal Theme for Book 2 Lesson 4 */
+                }
+            }
+        }
+    </script>
+    <style> html { scroll-behavior: smooth; } </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2 text-slate-500 hover:text-theme transition-colors font-bold text-sm">
+                <i class="ph-bold ph-arrow-left text-lg"></i> Menu
+            </a>
+            <div class="text-center">
+                <h1 class="font-bold text-lg text-slate-800 truncate">Bài 4: Bệnh viện (병원)</h1>
+                <p class="text-[10px] text-slate-400 uppercase tracking-widest font-bold">Giáo trình Tổng hợp - Sơ cấp 2</p>
+            </div>
+            <div class="w-20 text-right text-xs text-slate-400 font-mono" id="vocab-count">0 TỪ</div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-6xl mx-auto w-full p-4 md:p-8">
+        
+        <!-- Banner -->
+        <div class="bg-gradient-to-r from-teal-600 to-cyan-600 rounded-2xl p-6 md:p-10 text-white mb-8 shadow-lg relative overflow-hidden">
+            <div class="relative z-10">
+                <div class="inline-block px-3 py-1 bg-white/20 backdrop-blur-sm rounded-full text-[10px] font-bold mb-3 border border-white/30">QUYỂN 2 - BÀI 4</div>
+                <h2 class="text-3xl font-extrabold mb-2">Chủ đề: Bệnh viện</h2>
+                <p class="text-teal-100 opacity-90 max-w-lg">Từ vựng về bộ phận cơ thể, triệu chứng bệnh, thuốc và bệnh viện.</p>
+            </div>
+            <i class="ph-fill ph-first-aid absolute right-0 bottom-0 text-9xl text-white opacity-10 transform translate-x-4 translate-y-4"></i>
+        </div>
+
+        <!-- Table Container -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead class="bg-slate-50 border-b border-slate-200">
+                        <tr>
+                            <th class="p-4 text-xs font-extrabold text-slate-400 uppercase w-16 text-center">STT</th>
+                            <th class="p-4 text-xs font-extrabold text-theme uppercase w-40">Từ vựng</th>
+                            <th class="p-4 text-xs font-extrabold text-slate-500 uppercase w-32">Phiên âm</th>
+                            <th class="p-4 text-xs font-extrabold text-slate-500 uppercase w-24">Từ loại</th>
+                            <th class="p-4 text-xs font-extrabold text-slate-500 uppercase w-48">Nghĩa</th>
+                            <th class="p-4 text-xs font-extrabold text-slate-500 uppercase min-w-[250px]">Ví dụ</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-body" class="divide-y divide-slate-100"></tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const vocabularyList = [
+            { w: '이마', p: 'i-ma', t: 'Danh từ', m: 'trán', ex: '이마가 넓습니다. (Trán rộng.)' },
+            { w: '눈썹', p: 'nun-sseop', t: 'Danh từ', m: 'lông mày', ex: '눈썹이 진합니다. (Lông mày đậm.)' },
+            { w: '눈', p: 'nun', t: 'Danh từ', m: 'mắt', ex: '눈이 큽니다. (Mắt to.)' },
+            { w: '코', p: 'ko', t: 'Danh từ', m: 'mũi', ex: '코가 오뚝합니다. (Mũi cao.)' },
+            { w: '입', p: 'ip', t: 'Danh từ', m: 'miệng', ex: '입을 벌리세요. (Hãy há miệng ra.)' },
+            { w: '입술', p: 'ip-sul', t: 'Danh từ', m: 'môi', ex: '입술이 빨갛습니다. (Môi đỏ.)' },
+            { w: '가슴', p: 'ga-seum', t: 'Danh từ', m: 'ngực', ex: '가슴이 아픕니다. (Đau ngực.)' },
+            { w: '손', p: 'son', t: 'Danh từ', m: 'bàn tay', ex: '손을 씻습니다. (Rửa tay.)' },
+            { w: '손가락', p: 'son-ga-rak', t: 'Danh từ', m: 'ngón tay', ex: '손가락을 다쳤습니다. (Tôi bị thương ở ngón tay.)' },
+            { w: '허리', p: 'heo-ri', t: 'Danh từ', m: 'eo, thắt lưng', ex: '허리가 아픕니다. (Đau thắt lưng.)' },
+            { w: '배', p: 'bae', t: 'Danh từ', m: 'bụng', ex: '배가 고픕니다. (Bụng đói.)' },
+            { w: '무릎', p: 'mu-reup', t: 'Danh từ', m: 'đầu gối', ex: '무릎을 꿇습니다. (Quỳ gối.)' },
+            { w: '종아리', p: 'jong-a-ri', t: 'Danh từ', m: 'bắp chân', ex: '종아리가 굵습니다. (Bắp chân to.)' },
+            { w: '발', p: 'bal', t: 'Danh từ', m: 'bàn chân', ex: '발이 큽니다. (Bàn chân to.)' },
+            { w: '발가락', p: 'bal-ga-rak', t: 'Danh từ', m: 'ngón chân', ex: '발가락을 움직입니다. (Cử động ngón chân.)' },
+            { w: '머리', p: 'meo-ri', t: 'Danh từ', m: 'đầu, tóc', ex: '머리가 좋습니다. (Thông minh. / Đầu tốt.)' },
+            { w: '귀', p: 'gwi', t: 'Danh từ', m: 'tai', ex: '귀가 밝습니다. (Thính tai.)' },
+            { w: '턱', p: 'teok', t: 'Danh từ', m: 'cằm', ex: '턱을 괴다. (Chống cằm.)' },
+            { w: '어깨', p: 'eo-kkae', t: 'Danh từ', m: 'vai', ex: '어깨가 넓습니다. (Vai rộng.)' },
+            { w: '목', p: 'mok', t: 'Danh từ', m: 'cổ', ex: '목이 마릅니다. (Khát nước / Cổ khô.)' },
+            { w: '팔', p: 'pal', t: 'Danh từ', m: 'cánh tay', ex: '팔이 깁니다. (Cánh tay dài.)' },
+            { w: '등', p: 'deung', t: 'Danh từ', m: 'lưng', ex: '등이 가렵습니다. (Lưng bị ngứa.)' },
+            { w: '엉덩이', p: 'eong-deong-i', t: 'Danh từ', m: 'mông', ex: '엉덩이가 무겁습니다. (Lười biếng / Mông nặng.)' },
+            { w: '다리', p: 'da-ri', t: 'Danh từ', m: 'chân', ex: '다리가 깁니다. (Chân dài.)' },
+            { w: '발목', p: 'bal-mok', t: 'Danh từ', m: 'cổ chân', ex: '발목을 삐었습니다. (Bị bong gân cổ chân.)' },{ w: '감기(독감)에 걸리다', p: 'gam-gi (dok-gam)-e geol-li-da', t: 'Động từ', m: 'bị cảm (cúm)', ex: '어제 감기에 걸렸습니다. (Hôm qua tôi bị cảm.)' },
+            { w: '기침하다', p: 'gi-chim-ha-da', t: 'Động từ', m: 'ho', ex: '밤새 기침했습니다. (Tôi đã ho suốt đêm.)' },
+            { w: '열이 나다', p: 'yeol-i na-da', t: 'Động từ', m: 'sốt', ex: '열이 나서 병원에 갔습니다. (Vì bị sốt nên tôi đã đi bệnh viện.)' },
+            { w: '콧물이 나오다', p: 'kot-mul-i na-o-da', t: 'Động từ', m: 'sổ mũi', ex: '감기 때문에 콧물이 나옵니다. (Vì cảm cúm nên tôi bị sổ mũi.)' },
+            { w: '배탈이 나다', p: 'bae-tal-i na-da', t: 'Động từ', m: 'rối loạn tiêu hóa', ex: '상한 음식을 먹어서 배탈이 났습니다. (Tôi bị rối loạn tiêu hóa vì ăn thức ăn ôi thiu.)' },
+            { w: '소화가 안 되다', p: 'so-hwa-ga an doe-da', t: 'Động từ', m: 'khó tiêu', ex: '점심을 급하게 먹어서 소화가 안 됩니다. (Vì ăn trưa vội nên tôi bị khó tiêu.)' },
+            { w: '다치다', p: 'da-chi-da', t: 'Động từ', m: 'bị thương, bị trầy xước', ex: '넘어져서 다리를 다쳤습니다. (Tôi bị ngã và bị thương ở chân.)' },
+            { w: '상처가 나다', p: 'sang-cheo-ga na-da', t: 'Động từ', m: 'có vết thương', ex: '손에 상처가 났습니다. (Tay có vết thương.)' },
+            { w: '피가 나다', p: 'pi-ga na-da', t: 'Động từ', m: 'chảy máu', ex: '코에서 피가 납니다. (Mũi bị chảy máu.)' },
+            { w: '심하다', p: 'sim-ha-da', t: 'Tính từ', m: 'nặng', ex: '감기가 심합니다. (Bệnh cảm nặng.)' },
+            { w: '두통', p: 'du-tong', t: 'Danh từ', m: 'đau đầu', ex: '두통이 심해서 약을 먹었습니다. (Vì đau đầu nặng nên tôi đã uống thuốc.)' },
+            { w: '치통', p: 'chi-tong', t: 'Danh từ', m: 'đau răng', ex: '치통이 있어서 치과에 갑니다. (Tôi bị đau răng nên đi nha khoa.)' },
+            { w: '복통', p: 'bok-tong', t: 'Danh từ', m: 'đau bụng, đau dạ dày', ex: '식사 후에 복통이 생겼습니다. (Sau khi ăn thì bị đau bụng.)' },{ w: '진통제', p: 'jin-tong-je', t: 'Danh từ', m: 'thuốc giảm đau', ex: '머리가 아파서 진통제를 먹었습니다. (Tôi đau đầu nên đã uống thuốc giảm đau.)' },
+            { w: '소화제', p: 'so-hwa-je', t: 'Danh từ', m: 'thuốc tiêu hóa', ex: '소화가 안 돼서 소화제를 찾습니다. (Vì không tiêu hóa được nên tôi tìm thuốc tiêu hóa.)' },
+            { w: '해열제', p: 'hae-yeol-je', t: 'Danh từ', m: 'thuốc giảm sốt', ex: '아이가 열이 나서 해열제를 먹였습니다. (Em bé bị sốt nên tôi đã cho uống thuốc hạ sốt.)' },
+            { w: '알약', p: 'al-yak', t: 'Danh từ', m: 'thuốc viên', ex: '이 알약은 식후에 드세요. (Hãy uống thuốc viên này sau khi ăn.)' },
+            { w: '가루약', p: 'ga-ru-yak', t: 'Danh từ', m: 'thuốc bột', ex: '가루약은 물과 함께 드세요. (Hãy uống thuốc bột với nước.)' },
+            { w: '물약', p: 'mul-yak', t: 'Danh từ', m: 'thuốc nước', ex: '감기 물약을 마셨습니다. (Tôi đã uống thuốc cảm dạng nước.)' },
+            { w: '내과', p: 'nae-gwa', t: 'Danh từ', m: 'khoa nội', ex: '배가 아파서 내과에 갔습니다. (Tôi đau bụng nên đã đi khoa nội.)' },
+            { w: '외과', p: 'oe-gwa', t: 'Danh từ', m: 'khoa ngoại', ex: '다리가 부러져서 외과에서 수술했습니다. (Gãy chân nên tôi đã phẫu thuật ở khoa ngoại.)' },
+            { w: '소아과', p: 'so-a-gwa', t: 'Danh từ', m: 'khoa nhi', ex: '아들이 아파서 소아과에 데려갔습니다. (Con trai ốm nên tôi đã đưa đến khoa nhi.)' },
+            { w: '이비인후과', p: 'i-bi-in-hu-gwa', t: 'Danh từ', m: 'khoa tai mũi họng', ex: '목이 부어서 이비인후과에 갔습니다. (Cổ họng sưng nên tôi đã đi khoa tai mũi họng.)' },
+            { w: '안과', p: 'an-gwa', t: 'Danh từ', m: 'khoa mắt', ex: '눈이 나빠져서 안과에 갔습니다. (Mắt kém đi nên tôi đã đi khoa mắt.)' },
+            { w: '치과', p: 'chi-gwa', t: 'Danh từ', m: 'khoa răng', ex: '이가 아파서 치과 예약을 했습니다. (Răng đau nên tôi đã đặt lịch nha khoa.)' },
+            { w: '예방주사', p: 'ye-bang-ju-sa', t: 'Danh từ', m: 'tiêm phòng', ex: '독감 예방주사를 맞았습니다. (Tôi đã tiêm phòng cúm.)' },
+            { w: '주사를 맞다', p: 'ju-sa-reul mat-da', t: 'Động từ', m: 'tiêm', ex: '엉덩이에 주사를 맞았습니다. (Tôi đã bị tiêm vào mông.)' },
+            { w: '처방하다', p: 'cheo-bang-ha-da', t: 'Động từ', m: 'kê đơn thuốc', ex: '의사 선생님이 약을 처방해 주셨습니다. (Bác sĩ đã kê đơn thuốc cho tôi.)' },{ w: '가렵다', p: 'ga-ryeop-da', t: 'Tính từ', m: 'ngứa', ex: '모기에 물려서 가렵습니다. (Bị muỗi đốt nên ngứa.)' },
+            { w: '감기약', p: 'gam-gi-yak', t: 'Danh từ', m: 'thuốc cảm', ex: '감기약은 약국에서 팝니다. (Thuốc cảm có bán ở hiệu thuốc.)' },
+            { w: '검사하다', p: 'geom-sa-ha-da', t: 'Động từ', m: 'kiểm tra', ex: '병원에서 건강을 검사했습니다. (Tôi đã kiểm tra sức khỏe ở bệnh viện.)' },
+            { w: '끓이다', p: 'kkeul-i-da', t: 'Động từ', m: 'dun, nấu', ex: '물을 끓이세요. (Hãy đun nước.)' },
+            { w: '냄비', p: 'naem-bi', t: 'Danh từ', m: 'cái nồi', ex: '냄비에 라면을 끓입니다. (Nấu mì trong nồi.)' },
+            { w: '(눈을) 뜨다', p: '(nun-eul) tteu-da', t: 'Động từ', m: 'mở mắt', ex: '아침에 눈을 떴습니다. (Sáng ra tôi đã mở mắt.)' },
+            { w: '두통약', p: 'du-tong-yak', t: 'Danh từ', m: 'thuốc đau đầu', ex: '두통약 좀 주세요. (Cho tôi xin thuốc đau đầu.)' },
+            { w: '둘째', p: 'dul-jjae', t: 'Danh từ', m: 'thứ hai', ex: '둘째 아들이 대학생입니다. (Con trai thứ hai là sinh viên đại học.)' },
+            { w: '따갑다', p: 'tta-gap-da', t: 'Tính từ', m: 'nhức, buốt', ex: '상처 부위가 따갑다. (Vết thương bị buốt.)' },
+            { w: '민간요법', p: 'min-gan-yo-beop', t: 'Danh từ', m: 'liệu pháp dân gian', ex: '감기에 좋은 민간요법을 압니다. (Tôi biết liệu pháp dân gian tốt cho cảm cúm.)' },
+            { w: '보관하다', p: 'bo-gwan-ha-da', t: 'Động từ', m: 'bảo quản, giữ gìn', ex: '냉장고에 음식을 보관합니다. (Bảo quản thức ăn trong tủ lạnh.)' },
+            { w: '복용', p: 'bok-yong', t: 'Danh từ', m: 'uống thuốc', ex: '하루 3번 복용하세요. (Hãy uống 3 lần một ngày.)' },
+            { w: '부러지다', p: 'bu-reo-ji-da', t: 'Động từ', m: 'bị gãy (tay, chân)', ex: '스키를 타다가 다리가 부러졌습니다. (Tôi bị gãy chân khi trượt tuyết.)' },
+            { w: '붓다', p: 'but-da', t: 'Động từ', m: 'sưng', ex: '얼굴이 많이 부었습니다. (Mặt sưng to.)' },
+            { w: '비타민 C', p: 'bi-ta-min ssi', t: 'Danh từ', m: 'vitamin C', ex: '과일에는 비타민 C가 많습니다. (Trong hoa quả có nhiều vitamin C.)' },
+            { w: '설사하다', p: 'seol-sa-ha-da', t: 'Động từ', m: 'bị tiêu chảy', ex: '상한 우유를 마시고 설사했습니다. (Uống sữa hỏng và bị tiêu chảy.)' },
+            { w: '식후', p: 'sik-hu', t: 'Danh từ', m: 'sau khi ăn', ex: '식후 30분에 약을 드세요. (Hãy uống thuốc sau khi ăn 30 phút.)' },
+            { w: '약을 바르다', p: 'yak-eul ba-reu-da', t: 'Động từ', m: 'bôi thuốc', ex: '상처에 약을 발랐습니다. (Tôi đã bôi thuốc vào vết thương.)' },
+            { w: '유지하다', p: 'yu-ji-ha-da', t: 'Động từ', m: 'duy trì', ex: '건강을 유지하기 위해 운동합니다. (Tôi tập thể dục để duy trì sức khỏe.)' },
+            { w: '재채기하다', p: 'jae-chae-gi-ha-da', t: 'Động từ', m: 'hắt xì hơi, nhảy mũi', ex: '먼지 때문에 재채기했습니다. (Tôi hắt xì hơi vì bụi.)' },
+            { w: '주사', p: 'ju-sa', t: 'Danh từ', m: 'tiêm', ex: '주사가 무섭습니다. (Tôi sợ tiêm.)' },
+            { w: '주사 맞다', p: 'ju-sa mat-da', t: 'Động từ', m: 'được tiêm', ex: '병원에서 주사 맞았습니다. (Tôi đã được tiêm ở bệnh viện.)' },
+            { w: '처방전', p: 'cheo-bang-jeon', t: 'Danh từ', m: 'đơn thuốc', ex: '약국에 처방전을 냈습니다. (Tôi đã đưa đơn thuốc cho hiệu thuốc.)' },
+            { w: '첫째', p: 'cheot-jjae', t: 'Danh từ', m: 'đầu tiên', ex: '첫째, 건강이 중요합니다. (Đầu tiên, sức khỏe là quan trọng.)' },
+            { w: '치료 받다', p: 'chi-ryo bat-da', t: 'Động từ', m: 'được chữa trị', ex: '의사에게 치료 받았습니다. (Tôi đã được bác sĩ chữa trị.)' },
+            { w: '카페인', p: 'ka-pe-in', t: 'Danh từ', m: 'cafein', ex: '커피에는 카페인이 들어 있습니다. (Trong cà phê có chứa cafein.)' },
+            { w: '코를 풀다', p: 'ko-reul pul-da', t: 'Động từ', m: 'hỉ mũi', ex: '감기에 걸려서 코를 자주 풉니다. (Tôi thường xuyên hỉ mũi vì bị cảm.)' },
+            { w: '파다', p: 'pa-da', t: 'Động từ', m: 'đào, khoan', ex: '땅을 팝니다. (Đào đất.)' },
+            { w: '효과', p: 'hyo-gwa', t: 'Danh từ', m: 'hiệu quả', ex: '이 약은 효과가 빠릅니다. (Thuốc này hiệu quả nhanh.)' },{ w: '어떻게 오셨습니까?', p: 'eo-tteok-e o-syeot-seum-ni-kka?', t: 'Câu', m: 'Tôi có thể giúp gì cho anh?', ex: '감기 기운이 있어서 왔습니다. (Tôi đến vì cảm thấy bị cảm.)' },
+            { w: '어디가 아프십니까?', p: 'eo-di-ga a-peu-sip-ni-kka?', t: 'Câu', m: 'Anh đau ở đâu?', ex: '배가 너무 아픕니다. (Tôi đau bụng quá.)' },
+            { w: '어떻게 아프십니까?', p: 'eo-tteok-e a-peu-sip-ni-kka?', t: 'Câu', m: 'Anh đau thế nào?', ex: '머리가 콕콕 쑤십니다. (Đầu tôi đau nhói.)' },
+            { w: '증상이 어떻습니까?', p: 'jeung-sang-i eo-tteot-seum-ni-kka?', t: 'Câu', m: 'Triệu chứng của anh thế nào?', ex: '열이 나고 기침을 합니다. (Tôi bị sốt và ho.)' }
+        ];
+
+        const tbody = document.getElementById('table-body');
+        document.getElementById('vocab-count').innerText = `${vocabularyList.length} TỪ`;
+        let html = '';
+        vocabularyList.forEach((item, index) => {
+            html += `
+            <tr class="hover:bg-teal-50/50 transition-colors border-b border-slate-50 last:border-0 group">
+                <td class="p-4 text-center text-slate-400 font-mono text-xs font-bold">${index + 1}</td>
+                <td class="p-4"><span class="font-korean text-lg font-bold text-slate-700 group-hover:text-theme transition-colors">${item.w}</span></td>
+                <td class="p-4 text-xs font-mono text-slate-500">[${item.p}]</td>
+                <td class="p-4"><span class="inline-block px-2 py-1 bg-slate-100 text-slate-500 rounded text-[10px] font-bold uppercase border border-slate-200">${item.t}</span></td>
+                <td class="p-4 text-sm font-bold text-slate-700">${item.m}</td>
+                <td class="p-4"><div class="text-sm text-slate-600 bg-slate-50 p-2 rounded italic group-hover:bg-white border border-transparent group-hover:border-teal-100 transition-all">${item.ex}</div></td>
+            </tr>`;
+        });
+        tbody.innerHTML = html;
+    </script>
+</body>
+</html>

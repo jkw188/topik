@@ -1,0 +1,610 @@
+[
+  {
+    "id": "v-001",
+    "word": "가지",
+    "ipa": "ga ji",
+    "type": "Noun",
+    "meaning": "cà tím",
+    "example": "가지를 볶아서 먹어요."
+  },
+  {
+    "id": "v-002",
+    "word": "고추",
+    "ipa": "go chu",
+    "type": "Noun",
+    "meaning": "ớt",
+    "example": "고추가 너무 매워요."
+  },
+  {
+    "id": "v-003",
+    "word": "그래서",
+    "ipa": "geu rae seo",
+    "type": "Conjunction",
+    "meaning": "vì vậy",
+    "example": "비가 왔어요. 그래서 집에 있었어요."
+  },
+  {
+    "id": "v-004",
+    "word": "기다리다",
+    "ipa": "gi da ri da",
+    "type": "Verb",
+    "meaning": "chờ đợi",
+    "example": "친구를 한 시간 동안 기다렸어요."
+  },
+  {
+    "id": "v-005",
+    "word": "남편",
+    "ipa": "nam pyeon",
+    "type": "Noun",
+    "meaning": "chồng",
+    "example": "우리 남편은 선생님입니다."
+  },
+  {
+    "id": "v-006",
+    "word": "녹차",
+    "ipa": "nok cha",
+    "type": "Noun",
+    "meaning": "trà xanh",
+    "example": "따뜻한 녹차를 마십니다."
+  },
+  {
+    "id": "v-007",
+    "word": "더",
+    "ipa": "deo",
+    "type": "Adverb",
+    "meaning": "thêm, nữa, càng",
+    "example": "밥을 더 주세요."
+  },
+  {
+    "id": "v-008",
+    "word": "드시다",
+    "ipa": "deu si da",
+    "type": "Verb",
+    "meaning": "dùng bữa (dạng kính ngữ của '먹다')",
+    "example": "할아버지, 맛있게 드세요."
+  },
+  {
+    "id": "v-009",
+    "word": "레몬",
+    "ipa": "re mon",
+    "type": "Noun",
+    "meaning": "chanh",
+    "example": "레몬이 아주 셔요."
+  },
+  {
+    "id": "v-010",
+    "word": "만들다",
+    "ipa": "man deul da",
+    "type": "Verb",
+    "meaning": "làm, tạo nên",
+    "example": "주말에 케이크를 만들었어요."
+  },
+  {
+    "id": "v-011",
+    "word": "맛있게",
+    "ipa": "ma sit ge",
+    "type": "Adverb",
+    "meaning": "một cách ngon lành",
+    "example": "가족들과 저녁을 맛있게 먹었어요."
+  },
+  {
+    "id": "v-012",
+    "word": "물",
+    "ipa": "mul",
+    "type": "Noun",
+    "meaning": "nước",
+    "example": "목이 말라서 물을 마셔요."
+  },
+  {
+    "id": "v-013",
+    "word": "반찬",
+    "ipa": "ban chan",
+    "type": "Noun",
+    "meaning": "món ăn phụ",
+    "example": "한국 식당은 반찬이 많이 나와요."
+  },
+  {
+    "id": "v-014",
+    "word": "병",
+    "ipa": "byeong",
+    "type": "Noun",
+    "meaning": "chai, bình",
+    "example": "맥주 두 병 주세요."
+  },
+  {
+    "id": "v-015",
+    "word": "보통",
+    "ipa": "bo tong",
+    "type": "Adverb",
+    "meaning": "bình thường",
+    "example": "보통 일곱 시에 일어나요."
+  },
+  {
+    "id": "v-016",
+    "word": "빵",
+    "ipa": "ppang",
+    "type": "Noun",
+    "meaning": "bánh mì",
+    "example": "아침으로 빵을 먹어요."
+  },
+  {
+    "id": "v-017",
+    "word": "소금",
+    "ipa": "so geum",
+    "type": "Noun",
+    "meaning": "muối",
+    "example": "국이 싱거워서 소금을 넣었어요."
+  },
+  {
+    "id": "v-018",
+    "word": "아침",
+    "ipa": "a chim",
+    "type": "Noun",
+    "meaning": "buổi sáng",
+    "example": "아침에 운동을 합니다."
+  },
+  {
+    "id": "v-019",
+    "word": "앉다",
+    "ipa": "an da",
+    "type": "Verb",
+    "meaning": "ngồi",
+    "example": "의자에 앉으세요."
+  },
+  {
+    "id": "v-020",
+    "word": "어서",
+    "ipa": "eo seo",
+    "type": "Adverb",
+    "meaning": "xin mời",
+    "example": "어서 오세요, 손님."
+  },
+  {
+    "id": "v-021",
+    "word": "여기",
+    "ipa": "yeo gi",
+    "type": "Pronoun",
+    "meaning": "ở đây",
+    "example": "여기가 우리 학교입니다."
+  },
+  {
+    "id": "v-022",
+    "word": "여러",
+    "ipa": "yeo reo",
+    "type": "Determiner",
+    "meaning": "nhiều, vài",
+    "example": "여러 사람이 모였어요."
+  },
+  {
+    "id": "v-023",
+    "word": "우유",
+    "ipa": "u yu",
+    "type": "Noun",
+    "meaning": "sữa",
+    "example": "아이들이 우유를 마셔요."
+  },
+  {
+    "id": "v-024",
+    "word": "음식",
+    "ipa": "eum sik",
+    "type": "Noun",
+    "meaning": "thức ăn",
+    "example": "이 식당은 음식이 맛있어요."
+  },
+  {
+    "id": "v-025",
+    "word": "인삼차",
+    "ipa": "in sam cha",
+    "type": "Noun",
+    "meaning": "trà sâm",
+    "example": "건강을 위해 인삼차를 마십니다."
+  },
+  {
+    "id": "v-026",
+    "word": "잔",
+    "ipa": "jan",
+    "type": "Noun",
+    "meaning": "chén, ly",
+    "example": "커피 한 잔 주세요."
+  },
+  {
+    "id": "v-027",
+    "word": "잠깐만",
+    "ipa": "jam kkan man",
+    "type": "Adverb",
+    "meaning": "chỉ một lát",
+    "example": "잠깐만 기다려 주세요."
+  },
+  {
+    "id": "v-028",
+    "word": "저녁",
+    "ipa": "jeo nyeok",
+    "type": "Noun",
+    "meaning": "tối",
+    "example": "저녁에 친구를 만나요."
+  },
+  {
+    "id": "v-029",
+    "word": "점심",
+    "ipa": "jeom sim",
+    "type": "Noun",
+    "meaning": "buổi trưa",
+    "example": "점심 시간에 밥을 먹어요."
+  },
+  {
+    "id": "v-030",
+    "word": "좀",
+    "ipa": "jom",
+    "type": "Adverb",
+    "meaning": "một chút",
+    "example": "시간 좀 내주세요."
+  },
+  {
+    "id": "v-031",
+    "word": "주다",
+    "ipa": "ju da",
+    "type": "Verb",
+    "meaning": "cho",
+    "example": "동생에게 용돈을 줍니다."
+  },
+  {
+    "id": "v-032",
+    "word": "주말",
+    "ipa": "ju mal",
+    "type": "Noun",
+    "meaning": "cuối tuần",
+    "example": "주말에 가족과 여행을 가요."
+  },
+  {
+    "id": "v-033",
+    "word": "차",
+    "ipa": "cha",
+    "type": "Noun",
+    "meaning": "trà",
+    "example": "손님에게 차를 대접했어요."
+  },
+  {
+    "id": "v-034",
+    "word": "채소",
+    "ipa": "chae so",
+    "type": "Noun",
+    "meaning": "rau",
+    "example": "고기보다 채소를 많이 먹어요."
+  },
+  {
+    "id": "v-035",
+    "word": "커피",
+    "ipa": "keo pi",
+    "type": "Noun",
+    "meaning": "cà phê",
+    "example": "매일 아침 커피를 마셔요."
+  },
+  {
+    "id": "v-036",
+    "word": "케이크",
+    "ipa": "ke i keu",
+    "type": "Noun",
+    "meaning": "bánh kem",
+    "example": "생일 파티에 케이크가 필요해요."
+  },
+  {
+    "id": "v-037",
+    "word": "콜라",
+    "ipa": "kol ra",
+    "type": "Noun",
+    "meaning": "Coca cola",
+    "example": "햄버거와 콜라를 주문했어요."
+  },
+  {
+    "id": "v-038",
+    "word": "특히",
+    "ipa": "teuk hi",
+    "type": "Adverb",
+    "meaning": "đặc biệt",
+    "example": "과일을 좋아하는데, 특히 딸기를 좋아해요."
+  },
+  {
+    "id": "v-039",
+    "word": "항상",
+    "ipa": "hang sang",
+    "type": "Adverb",
+    "meaning": "luôn luôn, thường xuyên",
+    "example": "도서관에는 항상 사람이 많아요."
+  },
+  {
+    "id": "v-040",
+    "word": "밥",
+    "ipa": "bap",
+    "type": "Noun",
+    "meaning": "cơm",
+    "example": "한국 사람은 밥을 자주 먹습니다."
+  },
+  {
+    "id": "v-041",
+    "word": "국",
+    "ipa": "guk",
+    "type": "Noun",
+    "meaning": "canh",
+    "example": "국이 아주 뜨거워요."
+  },
+  {
+    "id": "v-042",
+    "word": "김치",
+    "ipa": "gim chi",
+    "type": "Noun",
+    "meaning": "Kim chi",
+    "example": "김치는 한국의 대표적인 음식입니다."
+  },
+  {
+    "id": "v-043",
+    "word": "불고기",
+    "ipa": "bul go gi",
+    "type": "Noun",
+    "meaning": "món bulgogi",
+    "example": "외국인들은 불고기를 좋아해요."
+  },
+  {
+    "id": "v-044",
+    "word": "된장찌개",
+    "ipa": "doen jang jji gae",
+    "type": "Noun",
+    "meaning": "canh Doen-jang, canh tương",
+    "example": "식당에서 된장찌개를 주문했어요."
+  },
+  {
+    "id": "v-045",
+    "word": "비빔밥",
+    "ipa": "bi bim bap",
+    "type": "Noun",
+    "meaning": "Bibimbap (món cơm trộn)",
+    "example": "비빔밥에 고추장을 넣어서 비벼요."
+  },
+  {
+    "id": "v-046",
+    "word": "냉면",
+    "ipa": "naeng myeon",
+    "type": "Noun",
+    "meaning": "naeng-myeon (món mì lạnh)",
+    "example": "더운 여름에는 시원한 냉면이 좋습니다."
+  },
+  {
+    "id": "v-047",
+    "word": "떡",
+    "ipa": "tteok",
+    "type": "Noun",
+    "meaning": "bánh tteok",
+    "example": "명절에 가족들과 떡을 먹어요."
+  },
+  {
+    "id": "v-048",
+    "word": "라면",
+    "ipa": "ra myeon",
+    "type": "Noun",
+    "meaning": "mì gói",
+    "example": "배가 고파서 라면을 끓여 먹었어요."
+  },
+  {
+    "id": "v-049",
+    "word": "삼겹살",
+    "ipa": "sam gyeop sal",
+    "type": "Noun",
+    "meaning": "món thịt ba chỉ nướng",
+    "example": "저녁에 친구들과 삼겹살을 구워 먹어요."
+  },
+  {
+    "id": "v-050",
+    "word": "김치찌개",
+    "ipa": "gim chi jji gae",
+    "type": "Noun",
+    "meaning": "canh kim chi",
+    "example": "돼지고기를 넣은 김치찌개가 맛있어요."
+  },
+  {
+    "id": "v-051",
+    "word": "갈비탕",
+    "ipa": "gal bi tang",
+    "type": "Noun",
+    "meaning": "súp sườn bò",
+    "example": "따뜻한 갈비탕을 한 그릇 먹었습니다."
+  },
+  {
+    "id": "v-052",
+    "word": "삼계탕",
+    "ipa": "sam gye tang",
+    "type": "Noun",
+    "meaning": "gà tần sâm",
+    "example": "여름에는 건강을 위해 삼계탕을 먹어요."
+  },
+  {
+    "id": "v-053",
+    "word": "볶음밥",
+    "ipa": "bo kkeum bap",
+    "type": "Noun",
+    "meaning": "cơm chiên, cơm rang",
+    "example": "계란과 채소를 넣어 볶음밥을 만들어요."
+  },
+  {
+    "id": "v-054",
+    "word": "갈비",
+    "ipa": "gal bi",
+    "type": "Noun",
+    "meaning": "món sườn nướng",
+    "example": "우리 가족은 외식할 때 보통 갈비를 먹어요."
+  },
+  {
+    "id": "v-055",
+    "word": "국수",
+    "ipa": "guk su",
+    "type": "Noun",
+    "meaning": "mì, bún",
+    "example": "간단하게 국수를 끓여 먹을까요?"
+  },
+  {
+    "id": "v-056",
+    "word": "맛있다",
+    "ipa": "ma sit da",
+    "type": "Adjective",
+    "meaning": "ngon",
+    "example": "어머니가 만드신 김치찌개가 아주 맛있어요."
+  },
+  {
+    "id": "v-057",
+    "word": "맛없다",
+    "ipa": "ma seop da",
+    "type": "Adjective",
+    "meaning": "không ngon",
+    "example": "이 식당의 음식은 정말 맛없어요."
+  },
+  {
+    "id": "v-058",
+    "word": "달다",
+    "ipa": "dal da",
+    "type": "Adjective",
+    "meaning": "ngọt",
+    "example": "초콜릿이 너무 달아요."
+  },
+  {
+    "id": "v-059",
+    "word": "쓰다",
+    "ipa": "sseu da",
+    "type": "Adjective",
+    "meaning": "đắng",
+    "example": "약이 써서 먹기 힘들어요."
+  },
+  {
+    "id": "v-060",
+    "word": "짜다",
+    "ipa": "jja da",
+    "type": "Adjective",
+    "meaning": "mặn",
+    "example": "소금을 너무 많이 넣어서 국이 짜요."
+  },
+  {
+    "id": "v-061",
+    "word": "시다",
+    "ipa": "si da",
+    "type": "Adjective",
+    "meaning": "chua",
+    "example": "레몬이 너무 셔서 눈물이 나요."
+  },
+  {
+    "id": "v-062",
+    "word": "맵다",
+    "ipa": "maep da",
+    "type": "Adjective",
+    "meaning": "cay",
+    "example": "한국 음식은 대체로 맵습니다."
+  },
+  {
+    "id": "v-063",
+    "word": "싱겁다",
+    "ipa": "sing geop da",
+    "type": "Adjective",
+    "meaning": "nhạt",
+    "example": "음식이 싱거우면 소금을 넣으세요."
+  },
+  {
+    "id": "v-064",
+    "word": "숟가락",
+    "ipa": "sut ga rak",
+    "type": "Noun",
+    "meaning": "thìa, muỗng",
+    "example": "숟가락으로 국을 떠먹어요."
+  },
+  {
+    "id": "v-065",
+    "word": "젓가락",
+    "ipa": "jeot ga rak",
+    "type": "Noun",
+    "meaning": "đũa",
+    "example": "외국인에게 젓가락 사용은 조금 어렵습니다."
+  },
+  {
+    "id": "v-066",
+    "word": "메뉴",
+    "ipa": "me nyu",
+    "type": "Noun",
+    "meaning": "thực đơn",
+    "example": "메뉴판 좀 보여 주시겠어요?"
+  },
+  {
+    "id": "v-067",
+    "word": "컵",
+    "ipa": "keop",
+    "type": "Noun",
+    "meaning": "cốc, ly",
+    "example": "컵에 물을 가득 따랐어요."
+  },
+  {
+    "id": "v-068",
+    "word": "테이블",
+    "ipa": "te i beul",
+    "type": "Noun",
+    "meaning": "bàn ăn",
+    "example": "창가 쪽 테이블에 앉으세요."
+  },
+  {
+    "id": "v-069",
+    "word": "종업원",
+    "ipa": "jong eop won",
+    "type": "Noun",
+    "meaning": "người phục vụ nhà hàng",
+    "example": "음식을 다 먹고 종업원을 불렀어요."
+  },
+  {
+    "id": "v-070",
+    "word": "손님",
+    "ipa": "son nim",
+    "type": "Noun",
+    "meaning": "khách",
+    "example": "점심 시간에는 식당에 손님이 많아요."
+  },
+  {
+    "id": "v-071",
+    "word": "흡연석",
+    "ipa": "heu byeon seok",
+    "type": "Noun",
+    "meaning": "chỗ được hút thuốc lá",
+    "example": "흡연석은 2층에 있습니다."
+  },
+  {
+    "id": "v-072",
+    "word": "금연석",
+    "ipa": "geu myeon seok",
+    "type": "Noun",
+    "meaning": "chỗ cấm hút thuốc lá",
+    "example": "아이들이 있어서 금연석으로 부탁합니다."
+  },
+  {
+    "id": "v-073",
+    "word": "영수증",
+    "ipa": "yeong su jeung",
+    "type": "Noun",
+    "meaning": "hoá đơn",
+    "example": "계산하시고 영수증을 꼭 받아가세요."
+  },
+  {
+    "id": "v-074",
+    "word": "주문하다",
+    "ipa": "ju mun ha da",
+    "type": "Verb",
+    "meaning": "gọi món",
+    "example": "식당에 들어가서 바로 음식을 주문했어요."
+  },
+  {
+    "id": "v-075",
+    "word": "계산하다",
+    "ipa": "gye san ha da",
+    "type": "Verb",
+    "meaning": "tính toán, tính tiền",
+    "example": "제가 먼저 계산할게요."
+  },
+  {
+    "id": "v-076",
+    "word": "계산서",
+    "ipa": "gye san seo",
+    "type": "Noun",
+    "meaning": "phiếu tính tiền",
+    "example": "테이블 위에 있는 계산서를 확인해 주세요."
+  }
+]

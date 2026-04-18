@@ -1,0 +1,434 @@
+[
+  {
+    "id": "v-001",
+    "word": "가볍다",
+    "ipa": "ga byeop da",
+    "type": "Adjective",
+    "meaning": "nhẹ",
+    "example": "이 가방은 아주 가볍습니다."
+  },
+  {
+    "id": "v-002",
+    "word": "불편하다",
+    "ipa": "bul pyeon ha da",
+    "type": "Adjective",
+    "meaning": "bất tiện",
+    "example": "이 의자는 조금 불편해요."
+  },
+  {
+    "id": "v-003",
+    "word": "짧다",
+    "ipa": "jjal da",
+    "type": "Adjective",
+    "meaning": "ngắn",
+    "example": "치마가 너무 짧아요."
+  },
+  {
+    "id": "v-004",
+    "word": "금반지",
+    "ipa": "geum ban ji",
+    "type": "Noun",
+    "meaning": "nhẫn vàng",
+    "example": "어머니께 금반지를 선물했습니다."
+  },
+  {
+    "id": "v-005",
+    "word": "생활",
+    "ipa": "saeng hwal",
+    "type": "Noun",
+    "meaning": "sinh hoạt",
+    "example": "한국 생활이 재미있어요."
+  },
+  {
+    "id": "v-006",
+    "word": "참",
+    "ipa": "cham",
+    "type": "Adverb",
+    "meaning": "rất",
+    "example": "오늘 날씨가 참 좋습니다."
+  },
+  {
+    "id": "v-007",
+    "word": "길다",
+    "ipa": "gil da",
+    "type": "Adjective",
+    "meaning": "dài",
+    "example": "그녀는 머리가 아주 깁니다."
+  },
+  {
+    "id": "v-008",
+    "word": "스웨터",
+    "ipa": "seu we teo",
+    "type": "Noun",
+    "meaning": "áo len",
+    "example": "따뜻한 스웨터를 입었어요."
+  },
+  {
+    "id": "v-009",
+    "word": "첫",
+    "ipa": "cheot",
+    "type": "Determiner",
+    "meaning": "đầu tiên, thứ nhất",
+    "example": "오늘은 저의 첫 출근 날입니다."
+  },
+  {
+    "id": "v-010",
+    "word": "꼭",
+    "ipa": "kkok",
+    "type": "Adverb",
+    "meaning": "nhất định",
+    "example": "내일 꼭 오세요."
+  },
+  {
+    "id": "v-011",
+    "word": "스파게티",
+    "ipa": "seu pa ge ti",
+    "type": "Noun",
+    "meaning": "món mì Ý",
+    "example": "점심으로 스파게티를 먹었어요."
+  },
+  {
+    "id": "v-012",
+    "word": "피자",
+    "ipa": "pi ja",
+    "type": "Noun",
+    "meaning": "bánh pizza",
+    "example": "저녁에 피자를 먹을까요?"
+  },
+  {
+    "id": "v-013",
+    "word": "끝나다",
+    "ipa": "kkeut na da",
+    "type": "Verb",
+    "meaning": "xong, hoàn tất",
+    "example": "수업이 언제 끝나요?"
+  },
+  {
+    "id": "v-014",
+    "word": "시청",
+    "ipa": "si cheong",
+    "type": "Noun",
+    "meaning": "tòa thị chính",
+    "example": "시청 앞에서 만납시다."
+  },
+  {
+    "id": "v-015",
+    "word": "한식당",
+    "ipa": "han sik dang",
+    "type": "Noun",
+    "meaning": "nhà hàng Hàn",
+    "example": "주말에 한식당에 갔어요."
+  },
+  {
+    "id": "v-016",
+    "word": "되다",
+    "ipa": "doe da",
+    "type": "Verb",
+    "meaning": "trở thành",
+    "example": "저는 한국어 선생님이 되고 싶어요."
+  },
+  {
+    "id": "v-017",
+    "word": "아빠",
+    "ipa": "a ppa",
+    "type": "Noun",
+    "meaning": "ba, bố",
+    "example": "우리 아빠는 요리를 잘하십니다."
+  },
+  {
+    "id": "v-018",
+    "word": "행복하다",
+    "ipa": "haeng bok ha da",
+    "type": "Adjective",
+    "meaning": "hạnh phúc",
+    "example": "가족과 함께 있어서 행복해요."
+  },
+  {
+    "id": "v-019",
+    "word": "레스토랑",
+    "ipa": "re seu to rang",
+    "type": "Noun",
+    "meaning": "restaurant, nhà hàng",
+    "example": "분위기 좋은 레스토랑에서 밥을 먹었어요."
+  },
+  {
+    "id": "v-020",
+    "word": "엄마",
+    "ipa": "eom ma",
+    "type": "Noun",
+    "meaning": "mẹ, má",
+    "example": "엄마, 사랑해요."
+  },
+  {
+    "id": "v-021",
+    "word": "향수",
+    "ipa": "hyang su",
+    "type": "Noun",
+    "meaning": "nước hoa",
+    "example": "이 향수 냄새가 정말 좋아요."
+  },
+  {
+    "id": "v-022",
+    "word": "먼저",
+    "ipa": "meon jeo",
+    "type": "Adverb",
+    "meaning": "trước",
+    "example": "제가 먼저 갈게요."
+  },
+  {
+    "id": "v-023",
+    "word": "오래간만",
+    "ipa": "o rae gan man",
+    "type": "Noun",
+    "meaning": "lâu ngày không gặp",
+    "example": "친구를 오래간만에 만났어요."
+  },
+  {
+    "id": "v-024",
+    "word": "화장하다",
+    "ipa": "hwa jang ha da",
+    "type": "Verb",
+    "meaning": "trang điểm",
+    "example": "아침에 화장을 해요."
+  },
+  {
+    "id": "v-025",
+    "word": "무겁다",
+    "ipa": "mu geop da",
+    "type": "Adjective",
+    "meaning": "nặng",
+    "example": "이 상자는 너무 무거워요."
+  },
+  {
+    "id": "v-026",
+    "word": "웃다",
+    "ipa": "ut da",
+    "type": "Verb",
+    "meaning": "cười",
+    "example": "아이가 예쁘게 웃어요."
+  },
+  {
+    "id": "v-027",
+    "word": "환갑",
+    "ipa": "hwan gap",
+    "type": "Noun",
+    "meaning": "tiệc mừng thọ 60 tuổi",
+    "example": "내일은 할아버지 환갑입니다."
+  },
+  {
+    "id": "v-028",
+    "word": "번째",
+    "ipa": "beon jje",
+    "type": "Bound Noun",
+    "meaning": "lần",
+    "example": "한국 방문은 이번이 두 번째입니다."
+  },
+  {
+    "id": "v-029",
+    "word": "이탈리아",
+    "ipa": "i tal li a",
+    "type": "Noun",
+    "meaning": "Italy, Ý",
+    "example": "이탈리아로 여행을 가고 싶어요."
+  },
+  {
+    "id": "v-030",
+    "word": "부르다",
+    "ipa": "bu reu da",
+    "type": "Verb",
+    "meaning": "gọi, hát",
+    "example": "노래방에서 노래를 부릅니다."
+  },
+  {
+    "id": "v-031",
+    "word": "장미",
+    "ipa": "jang mi",
+    "type": "Noun",
+    "meaning": "hoa hồng",
+    "example": "빨간 장미꽃을 샀어요."
+  },
+  {
+    "id": "v-032",
+    "word": "케이크",
+    "ipa": "ke i keu",
+    "type": "Noun",
+    "meaning": "bánh kem",
+    "example": "생일 케이크를 준비했어요."
+  },
+  {
+    "id": "v-033",
+    "word": "축하 노래",
+    "ipa": "chuk ha no rae",
+    "type": "Noun",
+    "meaning": "bài hát chúc mừng",
+    "example": "다 같이 생일 축하 노래를 불렀어요."
+  },
+  {
+    "id": "v-034",
+    "word": "생일",
+    "ipa": "saeng il",
+    "type": "Noun",
+    "meaning": "sinh nhật",
+    "example": "오늘이 제 생일입니다."
+  },
+  {
+    "id": "v-035",
+    "word": "잔치",
+    "ipa": "jan chi",
+    "type": "Noun",
+    "meaning": "tiệc",
+    "example": "주말에 돌잔치가 있어요."
+  },
+  {
+    "id": "v-036",
+    "word": "카드",
+    "ipa": "ka deu",
+    "type": "Noun",
+    "meaning": "thiệp",
+    "example": "친구에게 생일 카드를 썼어요."
+  },
+  {
+    "id": "v-037",
+    "word": "초대",
+    "ipa": "cho dae",
+    "type": "Noun",
+    "meaning": "mời",
+    "example": "친구들을 파티에 초대했어요."
+  },
+  {
+    "id": "v-038",
+    "word": "나이",
+    "ipa": "na i",
+    "type": "Noun",
+    "meaning": "tuổi",
+    "example": "나이가 어떻게 되세요?"
+  },
+  {
+    "id": "v-039",
+    "word": "살",
+    "ipa": "sal",
+    "type": "Bound Noun",
+    "meaning": "tuổi",
+    "example": "저는 스무 살입니다."
+  },
+  {
+    "id": "v-040",
+    "word": "생신",
+    "ipa": "saeng sin",
+    "type": "Noun",
+    "meaning": "kính ngữ của 생일",
+    "example": "할머니 생신 축하드립니다."
+  },
+  {
+    "id": "v-041",
+    "word": "연세",
+    "ipa": "yeon se",
+    "type": "Noun",
+    "meaning": "kính ngữ của 나이",
+    "example": "할아버지 연세가 어떻게 되십니까?"
+  },
+  {
+    "id": "v-042",
+    "word": "세",
+    "ipa": "se",
+    "type": "Bound Noun",
+    "meaning": "kính ngữ của 살",
+    "example": "저희 할아버지는 칠십 세이십니다."
+  },
+  {
+    "id": "v-043",
+    "word": "지갑",
+    "ipa": "ji gap",
+    "type": "Noun",
+    "meaning": "cái ví",
+    "example": "어제 지갑을 잃어버렸어요."
+  },
+  {
+    "id": "v-044",
+    "word": "화장품",
+    "ipa": "hwa jang pum",
+    "type": "Noun",
+    "meaning": "mỹ phẩm",
+    "example": "백화점에서 화장품을 샀어요."
+  },
+  {
+    "id": "v-045",
+    "word": "손수건",
+    "ipa": "son su geon",
+    "type": "Noun",
+    "meaning": "khăn tay",
+    "example": "손수건으로 땀을 닦았어요."
+  },
+  {
+    "id": "v-046",
+    "word": "넥타이",
+    "ipa": "nek ta i",
+    "type": "Noun",
+    "meaning": "cà vạt",
+    "example": "아버지께 넥타이를 선물했어요."
+  },
+  {
+    "id": "v-047",
+    "word": "귀걸이",
+    "ipa": "gwi geol i",
+    "type": "Noun",
+    "meaning": "hoa tai, bông tai",
+    "example": "오늘 예쁜 귀걸이를 했네요."
+  },
+  {
+    "id": "v-048",
+    "word": "목걸이",
+    "ipa": "mok geol i",
+    "type": "Noun",
+    "meaning": "dây chuyền",
+    "example": "생일 선물로 금목걸이를 받았어요."
+  },
+  {
+    "id": "v-049",
+    "word": "반지",
+    "ipa": "ban ji",
+    "type": "Noun",
+    "meaning": "nhẫn",
+    "example": "손가락에 반지를 끼었어요."
+  },
+  {
+    "id": "v-050",
+    "word": "꽃다발",
+    "ipa": "kkot da bal",
+    "type": "Noun",
+    "meaning": "lẵng hoa, bó hoa",
+    "example": "졸업식에서 꽃다발을 많이 받았어요."
+  },
+  {
+    "id": "v-051",
+    "word": "선물을 주다",
+    "ipa": "seon mul eul ju da",
+    "type": "Verb",
+    "meaning": "tặng quà",
+    "example": "친구에게 생일 선물을 주었어요."
+  },
+  {
+    "id": "v-052",
+    "word": "선물을 드리다",
+    "ipa": "seon mul eul deu ri da",
+    "type": "Verb",
+    "meaning": "kính tặng quà",
+    "example": "선생님께 스승의 날 선물을 드렸어요."
+  },
+  {
+    "id": "v-053",
+    "word": "선물을 받다",
+    "ipa": "seon mul eul bat da",
+    "type": "Verb",
+    "meaning": "nhận quà",
+    "example": "크리스마스 선물을 받아서 기뻐요."
+  },
+  {
+    "id": "v-054",
+    "word": "선물을 고르다",
+    "ipa": "seon mul eul go reu da",
+    "type": "Verb",
+    "meaning": "chọn quà",
+    "example": "백화점에서 어머니 선물을 고르고 있어요."
+  }
+]

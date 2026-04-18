@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 13: (이)나, -(으)ㄹ 것 같다, Bất quy tắc ㅅ</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Roboto', 'Noto Sans KR', sans-serif; }
+        .kr-text { font-family: 'Noto Sans KR', sans-serif; font-weight: 500; }
+        .highlight-card { transition: transform 0.2s; }
+        .highlight-card:hover { transform: translateY(-2px); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="../index.html" class="flex items-center text-gray-500 hover:text-purple-600 transition-colors">
+                <i data-lucide="arrow-left" class="w-5 h-5 mr-2"></i>
+                <span class="font-medium hidden sm:inline">Trở về danh sách</span>
+            </a>
+            <div class="flex items-center space-x-2">
+                <span class="bg-purple-100 text-purple-700 text-xs font-bold px-3 py-1 rounded-full border border-purple-200">Level 2</span>
+                <span class="bg-slate-800 text-white text-xs font-bold px-3 py-1 rounded-full">Bài 13</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-purple-600 to-indigo-600 text-white py-12 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <i data-lucide="help-circle" class="w-64 h-64 absolute -right-10 -bottom-10 transform rotate-12"></i>
+        </div>
+        <div class="relative z-10 max-w-4xl mx-auto px-4 text-center">
+            <h1 class="text-3xl md:text-4xl font-bold mb-4">Số lượng lớn & Phỏng đoán</h1>
+            <p class="text-purple-100 text-lg">Học cách nhấn mạnh "những/tận" và dự đoán "chắc là...".</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-4 py-10 space-y-16">
+
+        <!-- ================= GRAMMAR 1: (이)나 ================= -->
+        <section>
+            <div class="flex items-center mb-6">
+                <span class="bg-purple-100 text-purple-600 font-bold w-12 h-12 flex items-center justify-center rounded-xl mr-4 border border-purple-200 shadow-sm text-xl">1</span>
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center">
+                        Danh từ + <span class="kr-text ml-2 text-purple-600">(이)나</span>
+                    </h2>
+                    <p class="text-gray-500">Những, tận, tới (Nhấn mạnh số lượng)</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
+                <div class="p-6 bg-purple-50 border-b border-purple-100">
+                    <p class="text-gray-700 mb-2">Được sử dụng khi muốn biểu hiện nghĩa nhấn mạnh về <span class="font-bold text-purple-700">số lượng cao hơn mong đợi</span>.</p>
+                </div>
+
+                <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <!-- Example 1 -->
+                    <div class="bg-white border border-gray-100 p-4 rounded-lg shadow-sm highlight-card">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-xs font-bold text-gray-400 uppercase">Rượu (술)</span>
+                            <span class="bg-purple-100 text-purple-700 text-xs px-2 py-1 rounded font-bold">4 ly</span>
+                        </div>
+                        <p class="kr-text text-lg text-gray-800">어제 술을 <span class="text-purple-600 font-bold">네 잔이나</span> 마셨어요.</p>
+                        <p class="text-sm text-gray-500 mt-1">Hôm qua tôi uống tận 4 ly rượu.</p>
+                    </div>
+
+                    <!-- Example 2 -->
+                    <div class="bg-white border border-gray-100 p-4 rounded-lg shadow-sm highlight-card">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-xs font-bold text-gray-400 uppercase">Hoa hồng (장미꽃)</span>
+                            <span class="bg-purple-100 text-purple-700 text-xs px-2 py-1 rounded font-bold">20 bông</span>
+                        </div>
+                        <p class="kr-text text-lg text-gray-800">장미꽃을 <span class="text-purple-600 font-bold">20 송이나</span> 샀어요.</p>
+                        <p class="text-sm text-gray-500 mt-1">Tôi đã mua những 20 bông hoa hồng.</p>
+                    </div>
+
+                    <!-- Example 3 -->
+                    <div class="bg-white border border-gray-100 p-4 rounded-lg shadow-sm highlight-card">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-xs font-bold text-gray-400 uppercase">Học bài (공부)</span>
+                            <span class="bg-purple-100 text-purple-700 text-xs px-2 py-1 rounded font-bold">6 tiếng</span>
+                        </div>
+                        <p class="kr-text text-lg text-gray-800">어제 한국어 공부를 <span class="text-purple-600 font-bold">6 시간이나</span> 했어요.</p>
+                        <p class="text-sm text-gray-500 mt-1">Hôm qua tôi đã học tiếng Hàn đến 6 tiếng đồng hồ.</p>
+                    </div>
+
+                    <!-- Example 4 -->
+                    <div class="bg-white border border-gray-100 p-4 rounded-lg shadow-sm highlight-card">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-xs font-bold text-gray-400 uppercase">Áo phông (셔츠)</span>
+                            <span class="bg-purple-100 text-purple-700 text-xs px-2 py-1 rounded font-bold">25 cái</span>
+                        </div>
+                        <p class="kr-text text-lg text-gray-800">나는 셔츠가 <span class="text-purple-600 font-bold">25 개나</span> 있어요.</p>
+                        <p class="text-sm text-gray-500 mt-1">Tôi có những 25 chiếc áo phông.</p>
+                    </div>
+                </div>
+
+                <!-- Dialogue -->
+                <div class="bg-gray-50 p-6 border-t border-gray-100">
+                    <div class="flex flex-col gap-3">
+                        <div class="flex gap-3">
+                            <span class="font-bold text-gray-400 text-sm w-4">A:</span>
+                            <div>
+                                <p class="kr-text text-gray-800">화 씨, <span class="text-purple-600 font-bold">1 시간이나</span> 늦었어요.</p>
+                                <p class="text-xs text-gray-500">Hoa, cậu muộn đến 1 tiếng đấy.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <span class="font-bold text-purple-500 text-sm w-4">B:</span>
+                            <p class="kr-text text-gray-800">정말 미안해요. <span class="text-xs text-gray-500 font-normal ml-2">(Tớ thực sự xin lỗi)</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= GRAMMAR 2: -(으)ㄹ 것 같다 ================= -->
+        <section>
+            <div class="flex items-center mb-6">
+                <span class="bg-indigo-100 text-indigo-600 font-bold w-12 h-12 flex items-center justify-center rounded-xl mr-4 border border-indigo-200 shadow-sm text-xl">2</span>
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center">
+                        V/A + <span class="kr-text ml-2 text-indigo-600">-(으)ㄹ 것 같다</span>
+                    </h2>
+                    <p class="text-gray-500">Chắc là, hình như (Phỏng đoán)</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
+                <div class="flex flex-col md:flex-row gap-6 mb-6">
+                    <div class="flex-1 bg-indigo-50 p-4 rounded-lg border border-indigo-100">
+                        <div class="flex items-center mb-2">
+                            <span class="w-2 h-2 bg-indigo-500 rounded-full mr-2"></span>
+                            <span class="font-bold text-gray-700">Nguyên âm</span>
+                        </div>
+                        <p class="kr-text text-xl font-bold text-indigo-600 ml-4">-ㄹ 것 같다</p>
+                    </div>
+                    <div class="flex-1 bg-indigo-50 p-4 rounded-lg border border-indigo-100">
+                        <div class="flex items-center mb-2">
+                            <span class="w-2 h-2 bg-indigo-500 rounded-full mr-2"></span>
+                            <span class="font-bold text-gray-700">Phụ âm</span>
+                        </div>
+                        <p class="kr-text text-xl font-bold text-indigo-600 ml-4">-을 것 같다</p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- Item -->
+                    <div class="border-l-4 border-indigo-300 pl-4">
+                        <p class="kr-text text-lg text-gray-800">내일은 비가 <span class="text-indigo-600 font-bold">올 것 같아요</span>.</p>
+                        <p class="text-sm text-gray-500">Ngày mai có lẽ trời sẽ mưa.</p>
+                    </div>
+                    <!-- Item -->
+                    <div class="border-l-4 border-indigo-300 pl-4">
+                        <p class="kr-text text-lg text-gray-800">새우가 너무 <span class="text-indigo-600 font-bold">비쌀 것 같아요</span>.</p>
+                        <p class="text-sm text-gray-500">Tôm chắc là đắt lắm.</p>
+                    </div>
+                    <!-- Item -->
+                    <div class="border-l-4 border-indigo-300 pl-4">
+                        <p class="kr-text text-lg text-gray-800">배가 너무 고파서 많이 <span class="text-indigo-600 font-bold">먹을 것 같아요</span>.</p>
+                        <p class="text-sm text-gray-500">Vì đói lắm rồi nên chắc là tôi sẽ ăn nhiều đấy.</p>
+                    </div>
+                    <!-- Item -->
+                    <div class="border-l-4 border-indigo-300 pl-4">
+                        <p class="kr-text text-lg text-gray-800">선생님이 그 수업을 <span class="text-indigo-600 font-bold">하지 않을 것 같아요</span>.</p>
+                        <p class="text-sm text-gray-500">Giáo viên chắc sẽ không dạy tiết học ấy.</p>
+                    </div>
+                    <!-- Item (Irregular ㅂ) -->
+                    <div class="border-l-4 border-yellow-400 pl-4 bg-yellow-50 py-2 pr-2 rounded-r">
+                        <p class="kr-text text-lg text-gray-800">이번 시험이 <span class="text-yellow-700 font-bold">어려울 것 같아요</span>.</p>
+                        <p class="text-sm text-gray-500 mb-1">Thi lần này chắc là khó.</p>
+                        <p class="text-xs text-yellow-600 font-medium">Lưu ý: 어렵다 &rarr; 어려우 + ㄹ 것 같다</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= GRAMMAR 3: Bất quy tắc ㅅ ================= -->
+        <section>
+            <div class="flex items-center mb-6">
+                <span class="bg-rose-100 text-rose-600 font-bold w-12 h-12 flex items-center justify-center rounded-xl mr-4 border border-rose-200 shadow-sm text-xl">3</span>
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center">
+                        Bất quy tắc của <span class="kr-text ml-2 text-rose-600">ㅅ</span>
+                    </h2>
+                    <p class="text-gray-500">Quy tắc lược bỏ và các từ ngoại lệ</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
+                <div class="p-6 bg-rose-50 border-b border-rose-100">
+                    <p class="text-gray-700">
+                        Động từ kết thúc là phụ âm <strong>ㅅ</strong> (như 젓다, 짓다, 낫다, 붓다) nếu gặp <strong>Nguyên âm</strong> thì <span class="text-rose-600 font-bold">ㅅ sẽ bị lược bỏ</span>.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2">
+                    <!-- Left: Irregular (Change) -->
+                    <div class="p-6 border-r border-gray-100">
+                        <h4 class="text-sm font-bold text-rose-600 uppercase mb-4 flex items-center">
+                            <i data-lucide="alert-triangle" class="w-4 h-4 mr-2"></i> Bất quy tắc (Bỏ ㅅ)
+                        </h4>
+                        <div class="space-y-4">
+                            <div>
+                                <p class="kr-text font-bold text-gray-800">낫다 <span class="font-normal text-gray-400 text-sm">(Khá, đỡ)</span></p>
+                                <p class="kr-text text-gray-600 mt-1">오늘 감기가 <span class="text-rose-600 font-bold">나았어요</span>.</p>
+                                <p class="text-xs text-gray-500">Hôm nay bệnh cảm đã đỡ rồi.</p>
+                            </div>
+                            <div>
+                                <p class="kr-text font-bold text-gray-800">붓다 <span class="font-normal text-gray-400 text-sm">(Sưng)</span></p>
+                                <p class="kr-text text-gray-600 mt-1">얼굴이 좀 <span class="text-rose-600 font-bold">부었어요</span>.</p>
+                                <p class="text-xs text-gray-500">Mặt hơi sưng lên rồi.</p>
+                            </div>
+                            <div>
+                                <p class="kr-text font-bold text-gray-800">젓다 <span class="font-normal text-gray-400 text-sm">(Khuấy)</span></p>
+                                <p class="kr-text text-gray-600 mt-1">커피를 잘 <span class="text-rose-600 font-bold">저어서</span> 드세요.</p>
+                                <p class="text-xs text-gray-500">Khuấy đều cà phê lên rồi hãy uống.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Regular (No Change) -->
+                    <div class="p-6 bg-gray-50">
+                        <h4 class="text-sm font-bold text-green-600 uppercase mb-4 flex items-center">
+                            <i data-lucide="check-circle" class="w-4 h-4 mr-2"></i> Có quy tắc (Giữ nguyên)
+                        </h4>
+                        <p class="text-xs text-gray-500 mb-4">Các từ đặc biệt: 씻다, 웃다, 벗다, 빗다</p>
+                        
+                        <div class="space-y-4">
+                            <div>
+                                <p class="kr-text font-bold text-gray-800">벗다 <span class="font-normal text-gray-400 text-sm">(Cởi)</span></p>
+                                <p class="kr-text text-gray-600 mt-1">코트를 좀 <span class="text-green-600 font-bold">벗으세요</span>.</p>
+                                <p class="text-xs text-gray-500">Hãy cởi áo khoác ra đi.</p>
+                            </div>
+                            <div>
+                                <p class="kr-text font-bold text-gray-800">웃다 <span class="font-normal text-gray-400 text-sm">(Cười)</span></p>
+                                <p class="kr-text text-gray-600 mt-1">저는 항상 <span class="text-green-600 font-bold">웃어요</span>.</p>
+                                <p class="text-xs text-gray-500">Tôi luôn cười.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 text-center py-8 text-gray-500 text-sm mt-12 border-t">
+        <p>&copy; 2024 TOPIK Grammar Course. Level 2 Curriculum.</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

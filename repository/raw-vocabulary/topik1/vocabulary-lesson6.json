@@ -1,0 +1,426 @@
+[
+  {
+    "id": "v-001",
+    "word": "무슨",
+    "ipa": "mu seun",
+    "type": "Determiner",
+    "meaning": "gì",
+    "example": "무슨 일이 있었어요?"
+  },
+  {
+    "id": "v-002",
+    "word": "어떤",
+    "ipa": "eo tteon",
+    "type": "Determiner",
+    "meaning": "(thế) nào",
+    "example": "그는 어떤 사람이에요?"
+  },
+  {
+    "id": "v-003",
+    "word": "어느",
+    "ipa": "eo neu",
+    "type": "Determiner",
+    "meaning": "nào",
+    "example": "산과 바다 중에서 어느 곳을 더 좋아합니까?"
+  },
+  {
+    "id": "v-004",
+    "word": "등산하다",
+    "ipa": "deung san ha da",
+    "type": "Verb",
+    "meaning": "leo núi",
+    "example": "주말에 친구와 등산해요."
+  },
+  {
+    "id": "v-005",
+    "word": "영화를 보다",
+    "ipa": "yeong hwa reul bo da",
+    "type": "Phrase",
+    "meaning": "xem phim",
+    "example": "영화관에서 영화를 봐요."
+  },
+  {
+    "id": "v-006",
+    "word": "운동하다",
+    "ipa": "un dong ha da",
+    "type": "Verb",
+    "meaning": "vận động",
+    "example": "건강을 위해 매일 운동해요."
+  },
+  {
+    "id": "v-007",
+    "word": "여행하다",
+    "ipa": "yeo haeng ha da",
+    "type": "Verb",
+    "meaning": "du lịch",
+    "example": "이번 방학에 제주도를 여행해요."
+  },
+  {
+    "id": "v-008",
+    "word": "쇼핑하다",
+    "ipa": "syo ping ha da",
+    "type": "Verb",
+    "meaning": "mua sắm",
+    "example": "백화점에서 옷을 쇼핑해요."
+  },
+  {
+    "id": "v-009",
+    "word": "수영하다",
+    "ipa": "su yeong ha da",
+    "type": "Verb",
+    "meaning": "bơi",
+    "example": "수영장에서 수영해요."
+  },
+  {
+    "id": "v-010",
+    "word": "쉬다",
+    "ipa": "swi da",
+    "type": "Verb",
+    "meaning": "nghỉ",
+    "example": "피곤해서 집에서 쉬어요."
+  },
+  {
+    "id": "v-011",
+    "word": "외식하다",
+    "ipa": "oe sik ha da",
+    "type": "Verb",
+    "meaning": "ăn ngoài",
+    "example": "오늘 저녁은 가족과 외식해요."
+  },
+  {
+    "id": "v-012",
+    "word": "친구를 만나다",
+    "ipa": "chin gu reul man na da",
+    "type": "Phrase",
+    "meaning": "gặp bạn",
+    "example": "주말에 커피숍에서 친구를 만나요."
+  },
+  {
+    "id": "v-013",
+    "word": "산책하다",
+    "ipa": "san chaek ha da",
+    "type": "Verb",
+    "meaning": "đi dạo bộ",
+    "example": "강아지와 함께 공원을 산책해요."
+  },
+  {
+    "id": "v-014",
+    "word": "소풍가다",
+    "ipa": "so pung ga da",
+    "type": "Verb",
+    "meaning": "đi dã ngoại",
+    "example": "날씨가 좋아서 소풍가요."
+  },
+  {
+    "id": "v-015",
+    "word": "책을 읽다",
+    "ipa": "chae geul ik da",
+    "type": "Phrase",
+    "meaning": "đọc sách",
+    "example": "도서관에서 책을 읽어요."
+  },
+  {
+    "id": "v-016",
+    "word": "가수",
+    "ipa": "ga su",
+    "type": "Noun",
+    "meaning": "ca sĩ",
+    "example": "그 가수가 노래를 아주 잘해요."
+  },
+  {
+    "id": "v-017",
+    "word": "갈비",
+    "ipa": "gal bi",
+    "type": "Noun",
+    "meaning": "món Galbi (sườn nướng)",
+    "example": "식당에서 갈비를 먹었어요."
+  },
+  {
+    "id": "v-018",
+    "word": "개",
+    "ipa": "gae",
+    "type": "Noun",
+    "meaning": "con chó",
+    "example": "우리 집에 귀여운 개가 있어요."
+  },
+  {
+    "id": "v-019",
+    "word": "고양이",
+    "ipa": "go yang i",
+    "type": "Noun",
+    "meaning": "con mèo",
+    "example": "고양이가 소파 위에서 자요."
+  },
+  {
+    "id": "v-020",
+    "word": "골프",
+    "ipa": "gol peu",
+    "type": "Noun",
+    "meaning": "môn đánh gôn",
+    "example": "주말마다 골프를 쳐요."
+  },
+  {
+    "id": "v-021",
+    "word": "공포 영화",
+    "ipa": "gong po yeong hwa",
+    "type": "Noun",
+    "meaning": "phim kinh dị",
+    "example": "저는 무서워서 공포 영화를 안 봐요."
+  },
+  {
+    "id": "v-022",
+    "word": "과일",
+    "ipa": "gwa il",
+    "type": "Noun",
+    "meaning": "hoa quả",
+    "example": "아침에 과일을 많이 먹어요."
+  },
+  {
+    "id": "v-023",
+    "word": "김밥",
+    "ipa": "gim bap",
+    "type": "Noun",
+    "meaning": "món Kimbap (cơm cuộn lá kim)",
+    "example": "점심으로 김밥을 샀어요."
+  },
+  {
+    "id": "v-024",
+    "word": "나무",
+    "ipa": "na mu",
+    "type": "Noun",
+    "meaning": "cây",
+    "example": "산에 나무가 많아요."
+  },
+  {
+    "id": "v-025",
+    "word": "낚시",
+    "ipa": "nak ssi",
+    "type": "Noun",
+    "meaning": "câu cá",
+    "example": "아버지와 함께 낚시를 하러 가요."
+  },
+  {
+    "id": "v-026",
+    "word": "농구",
+    "ipa": "nong gu",
+    "type": "Noun",
+    "meaning": "bóng rổ",
+    "example": "학교에서 친구들과 농구를 해요."
+  },
+  {
+    "id": "v-027",
+    "word": "동물",
+    "ipa": "dong mul",
+    "type": "Noun",
+    "meaning": "động vật",
+    "example": "동물원에서 여러 동물을 봤어요."
+  },
+  {
+    "id": "v-028",
+    "word": "드라마",
+    "ipa": "deu ra ma",
+    "type": "Noun",
+    "meaning": "phim truyện, phim truyền hình",
+    "example": "요즘 한국 드라마가 재미있어요."
+  },
+  {
+    "id": "v-029",
+    "word": "딸기",
+    "ipa": "ttal gi",
+    "type": "Noun",
+    "meaning": "quả dâu",
+    "example": "딸기가 아주 달고 맛있어요."
+  },
+  {
+    "id": "v-030",
+    "word": "라면",
+    "ipa": "ra myeon",
+    "type": "Noun",
+    "meaning": "mì gói",
+    "example": "밤에 배가 고파서 라면을 끓였어요."
+  },
+  {
+    "id": "v-031",
+    "word": "모자",
+    "ipa": "mo ja",
+    "type": "Noun",
+    "meaning": "mũ, nón",
+    "example": "밖에 나갈 때 모자를 써요."
+  },
+  {
+    "id": "v-032",
+    "word": "바다",
+    "ipa": "ba da",
+    "type": "Noun",
+    "meaning": "biển",
+    "example": "여름 휴가 때 바다에 가고 싶어요."
+  },
+  {
+    "id": "v-033",
+    "word": "바지",
+    "ipa": "ba ji",
+    "type": "Noun",
+    "meaning": "quần",
+    "example": "백화점에서 새 바지를 샀어요."
+  },
+  {
+    "id": "v-034",
+    "word": "배",
+    "ipa": "bae",
+    "type": "Noun",
+    "meaning": "quả lê",
+    "example": "가을에는 배가 맛있어요."
+  },
+  {
+    "id": "v-035",
+    "word": "배구",
+    "ipa": "bae gu",
+    "type": "Noun",
+    "meaning": "bóng chuyền",
+    "example": "체육 시간에 배구를 배웠어요."
+  },
+  {
+    "id": "v-036",
+    "word": "보내다",
+    "ipa": "bo nae da",
+    "type": "Verb",
+    "meaning": "trải qua",
+    "example": "주말을 즐겁게 보냈어요."
+  },
+  {
+    "id": "v-037",
+    "word": "불고기",
+    "ipa": "bul go gi",
+    "type": "Noun",
+    "meaning": "món Bulgogi",
+    "example": "불고기는 한국의 대표적인 음식이에요."
+  },
+  {
+    "id": "v-038",
+    "word": "비빔밥",
+    "ipa": "bi bim bap",
+    "type": "Noun",
+    "meaning": "món Bibimbap (cơm trộn)",
+    "example": "식당에서 비빔밥을 주문했어요."
+  },
+  {
+    "id": "v-039",
+    "word": "빨래하다",
+    "ipa": "ppal rae ha da",
+    "type": "Verb",
+    "meaning": "giặt đồ",
+    "example": "주말에 밀린 옷을 빨래해요."
+  },
+  {
+    "id": "v-040",
+    "word": "새",
+    "ipa": "sae",
+    "type": "Noun",
+    "meaning": "chim",
+    "example": "하늘에 새가 날아다녀요."
+  },
+  {
+    "id": "v-041",
+    "word": "선물",
+    "ipa": "seon mul",
+    "type": "Noun",
+    "meaning": "quà tặng",
+    "example": "친구에게 생일 선물을 줬어요."
+  },
+  {
+    "id": "v-042",
+    "word": "싫어하다",
+    "ipa": "sil eo ha da",
+    "type": "Verb",
+    "meaning": "ghét",
+    "example": "저는 매운 음식을 싫어해요."
+  },
+  {
+    "id": "v-043",
+    "word": "액션 영화",
+    "ipa": "aek syeon yeong hwa",
+    "type": "Noun",
+    "meaning": "phim hành động",
+    "example": "주말에 친구와 액션 영화를 봤어요."
+  },
+  {
+    "id": "v-044",
+    "word": "야구",
+    "ipa": "ya gu",
+    "type": "Noun",
+    "meaning": "bóng chày",
+    "example": "야구장에서 야구를 관람해요."
+  },
+  {
+    "id": "v-045",
+    "word": "요리하다",
+    "ipa": "yo ri ha da",
+    "type": "Verb",
+    "meaning": "nấu ăn",
+    "example": "저녁에 가족을 위해 요리해요."
+  },
+  {
+    "id": "v-046",
+    "word": "일찍",
+    "ipa": "il jjik",
+    "type": "Adverb",
+    "meaning": "sớm",
+    "example": "내일은 아침 일찍 일어나야 해요."
+  },
+  {
+    "id": "v-047",
+    "word": "축구",
+    "ipa": "chuk gu",
+    "type": "Noun",
+    "meaning": "bóng đá",
+    "example": "운동장에서 축구를 하고 있어요."
+  },
+  {
+    "id": "v-048",
+    "word": "춤을 추다",
+    "ipa": "chu meul chu da",
+    "type": "Phrase",
+    "meaning": "nhảy múa",
+    "example": "음악에 맞춰서 춤을 춰요."
+  },
+  {
+    "id": "v-049",
+    "word": "치다",
+    "ipa": "chi da",
+    "type": "Verb",
+    "meaning": "đánh, chơi (cầu)",
+    "example": "공원에서 배드민턴을 쳐요."
+  },
+  {
+    "id": "v-050",
+    "word": "치마",
+    "ipa": "chi ma",
+    "type": "Noun",
+    "meaning": "váy",
+    "example": "여름에는 짧은 치마를 입어요."
+  },
+  {
+    "id": "v-051",
+    "word": "테니스",
+    "ipa": "te ni seu",
+    "type": "Noun",
+    "meaning": "quần vợt",
+    "example": "주말마다 테니스를 배우고 있어요."
+  },
+  {
+    "id": "v-052",
+    "word": "포도",
+    "ipa": "po do",
+    "type": "Noun",
+    "meaning": "quả nho",
+    "example": "시장에서 신선한 포도를 샀어요."
+  },
+  {
+    "id": "v-053",
+    "word": "피곤하다",
+    "ipa": "pi gon ha da",
+    "type": "Adjective",
+    "meaning": "mệt nhọc",
+    "example": "어제 일을 많이 해서 피곤해요."
+  }
+]

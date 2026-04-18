@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 9: (이)나, -으면 좋겠다, -기 위해서</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Roboto', 'Noto Sans KR', sans-serif; }
+        .kr-text { font-family: 'Noto Sans KR', sans-serif; font-weight: 500; }
+        .grammar-card { transition: all 0.3s ease; }
+        .grammar-card:hover { transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+        .example-box { border-left-width: 4px; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
+            <!-- Fixed Path: ../index.html -->
+            <a href="../index.html" class="flex items-center text-gray-500 hover:text-blue-600 transition-colors">
+                <i data-lucide="arrow-left" class="w-5 h-5 mr-2"></i>
+                <span class="font-medium hidden sm:inline">Trở về danh sách</span>
+            </a>
+            <div class="flex items-center space-x-2">
+                <span class="bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded-full border border-blue-200">Sơ cấp 2 / Trung cấp 1</span>
+                <span class="bg-slate-800 text-white text-xs font-bold px-3 py-1 rounded-full">Bài 9</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-slate-800 to-slate-900 text-white py-12 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <i data-lucide="layers" class="w-64 h-64 absolute -right-10 -bottom-10 transform rotate-12"></i>
+        </div>
+        <div class="relative z-10 max-w-4xl mx-auto px-4 text-center">
+            <h1 class="text-3xl md:text-4xl font-bold mb-4">Các cấu trúc nền tảng quan trọng</h1>
+            <p class="text-slate-300 text-lg">Học cách diễn đạt sự lựa chọn, mong ước và mục đích trong một bài học.</p>
+            
+            <!-- Quick Links -->
+            <div class="flex flex-wrap justify-center gap-3 mt-6">
+                <a href="#part1" class="bg-white/10 hover:bg-white/20 px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm transition flex items-center border border-white/20">
+                    <div class="w-2 h-2 rounded-full bg-orange-400 mr-2"></div> (이)나
+                </a>
+                <a href="#part2" class="bg-white/10 hover:bg-white/20 px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm transition flex items-center border border-white/20">
+                    <div class="w-2 h-2 rounded-full bg-purple-400 mr-2"></div> -으면 좋겠다
+                </a>
+                <a href="#part3" class="bg-white/10 hover:bg-white/20 px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm transition flex items-center border border-white/20">
+                    <div class="w-2 h-2 rounded-full bg-green-400 mr-2"></div> -기 위해서
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-4 py-10 space-y-16">
+
+        <!-- ================= PART 1: (이)나 ================= -->
+        <section id="part1" class="scroll-mt-24">
+            <div class="flex items-center mb-6">
+                <span class="bg-orange-100 text-orange-600 font-bold p-3 rounded-xl mr-4 border border-orange-200">
+                    <i data-lucide="git-branch" class="w-6 h-6"></i>
+                </span>
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center">
+                        Ngữ pháp 1: <span class="kr-text ml-2 text-orange-600">(이)나</span>
+                    </h2>
+                    <p class="text-gray-500">Danh từ + (이)나 + Danh từ &rarr; Sự lựa chọn (Hoặc)</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+                <!-- Explanation -->
+                <div class="p-6 bg-orange-50/50 border-b border-gray-100">
+                    <p class="text-gray-700 leading-relaxed">
+                        Kết nối hai danh từ với nhau, biểu hiện sự lựa chọn.<br>
+                        Có nghĩa: <strong>"hoặc là"</strong>, <strong>"hoặc"</strong>
+                    </p>
+                </div>
+
+                <!-- Rules Table -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead class="bg-orange-100 text-orange-800 uppercase font-bold text-xs">
+                            <tr>
+                                <th class="px-6 py-3">Điều kiện (Noun)</th>
+                                <th class="px-6 py-3">Kết hợp</th>
+                                <th class="px-6 py-3">Ví dụ</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100">
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-4 font-medium">Kết thúc bằng <span class="text-blue-600">Nguyên âm</span></td>
+                                <td class="px-6 py-4"><span class="bg-orange-100 text-orange-700 px-2 py-1 rounded font-bold kr-text">나</span></td>
+                                <td class="px-6 py-4 kr-text">사과 (Táo) &rarr; <span class="text-orange-600 font-bold">사과나</span></td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-4 font-medium">Kết thúc bằng <span class="text-blue-600">Phụ âm</span></td>
+                                <td class="px-6 py-4"><span class="bg-orange-100 text-orange-700 px-2 py-1 rounded font-bold kr-text">이나</span></td>
+                                <td class="px-6 py-4 kr-text">라면 (Mỳ) &rarr; <span class="text-orange-600 font-bold">라면이나</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Examples Grid -->
+                <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-4 bg-white">
+                    <div class="bg-orange-50 p-4 rounded-lg example-box border-orange-300">
+                        <p class="kr-text font-bold text-gray-800 text-lg mb-1">편지나 전화를 하세요.</p>
+                        <p class="text-gray-600 text-sm">Hãy điện thoại hoặc viết thư.</p>
+                    </div>
+                    <div class="bg-orange-50 p-4 rounded-lg example-box border-orange-300">
+                        <p class="kr-text font-bold text-gray-800 text-lg mb-1">한국말이나 영어로 말합시다.</p>
+                        <p class="text-gray-600 text-sm">Hãy nói chuyện bằng tiếng Hàn hoặc tiếng Anh.</p>
+                    </div>
+                    <div class="bg-orange-50 p-4 rounded-lg example-box border-orange-300">
+                        <p class="kr-text font-bold text-gray-800 text-lg mb-1">커피나 차를 주세요.</p>
+                        <p class="text-gray-600 text-sm">Hãy cho tôi trà hoặc cà phê.</p>
+                    </div>
+                    <div class="bg-orange-50 p-4 rounded-lg example-box border-orange-300">
+                        <p class="kr-text font-bold text-gray-800 text-lg mb-1">미국이나 호주에 여행 가고 싶어요.</p>
+                        <p class="text-gray-600 text-sm">Tôi muốn đi du lịch Mỹ hoặc Úc.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-100">
+
+        <!-- ================= PART 2: -으면 좋겠다 ================= -->
+        <section id="part2" class="scroll-mt-24">
+             <div class="flex items-center mb-6">
+                <span class="bg-purple-100 text-purple-600 font-bold p-3 rounded-xl mr-4 border border-purple-200">
+                    <i data-lucide="star" class="w-6 h-6"></i>
+                </span>
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center">
+                        Ngữ pháp 2: <span class="kr-text ml-2 text-purple-600">-(으)면 좋겠다</span>
+                    </h2>
+                    <p class="text-gray-500">Tính từ/Động từ + (으)면 좋겠다 &rarr; Ước muốn</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+                <div class="p-6 bg-purple-50/50 border-b border-gray-100">
+                    <p class="text-gray-700 leading-relaxed">
+                        Ước mong, hy vọng một điều gì đó (có thể xảy ra ở hiện tại hoặc tương lai).<br>
+                        Mang nghĩa: <strong>"Ước gì..."</strong>, <strong>"Nếu... thì tốt"</strong>
+                    </p>
+                </div>
+
+                <!-- Rules -->
+                <div class="p-6 bg-white space-y-4">
+                    <div class="flex flex-col md:flex-row gap-4">
+                        <div class="flex-1 bg-gray-50 p-4 rounded-lg border border-gray-200">
+                            <h4 class="font-bold text-gray-600 mb-2 text-sm uppercase">Nguyên âm / Phụ âm ㄹ</h4>
+                            <div class="text-2xl text-purple-600 font-bold kr-text mb-2">-면 좋겠다</div>
+                            <p class="text-sm text-gray-500">졸업하다 &rarr; 졸업하면 좋겠다</p>
+                        </div>
+                        <div class="flex-1 bg-gray-50 p-4 rounded-lg border border-gray-200">
+                            <h4 class="font-bold text-gray-600 mb-2 text-sm uppercase">Phụ âm (trừ ㄹ)</h4>
+                            <div class="text-2xl text-purple-600 font-bold kr-text mb-2">-으면 좋겠다</div>
+                            <p class="text-sm text-gray-500">많다 &rarr; 많으면 좋겠다</p>
+                        </div>
+                         <div class="flex-1 bg-yellow-50 p-4 rounded-lg border border-yellow-200">
+                            <h4 class="font-bold text-yellow-700 mb-2 text-sm uppercase flex items-center">
+                                <i data-lucide="alert-triangle" class="w-3 h-3 mr-1"></i> Bất quy tắc ㄷ
+                            </h4>
+                            <div class="text-lg text-gray-800 font-bold kr-text mb-1">ㄷ &rarr; ㄹ + 으면</div>
+                            <p class="text-sm text-gray-600">듣다 (Nghe) &rarr; 들으면 좋겠다</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sentences List -->
+                <div class="bg-purple-50 p-6 border-t border-purple-100">
+                    <h4 class="text-sm font-bold text-purple-800 uppercase mb-4 tracking-wider">Ví dụ thực tế</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i data-lucide="message-circle" class="w-5 h-5 text-purple-400 mt-1 mr-3 flex-shrink-0"></i>
+                            <div>
+                                <p class="kr-text text-lg text-slate-800 font-medium">비가 안 오면 좋겠어요.</p>
+                                <p class="text-slate-500">Ước gì trời không mưa thì tốt.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="message-circle" class="w-5 h-5 text-purple-400 mt-1 mr-3 flex-shrink-0"></i>
+                            <div>
+                                <p class="kr-text text-lg text-slate-800 font-medium">내년에 졸업하면 좋겠어요.</p>
+                                <p class="text-slate-500">Ước gì tốt nghiệp vào năm sau.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="message-circle" class="w-5 h-5 text-purple-400 mt-1 mr-3 flex-shrink-0"></i>
+                            <div>
+                                <p class="kr-text text-lg text-slate-800 font-medium">형이 있으면 좋겠어요.</p>
+                                <p class="text-slate-500">Ước gì tôi có anh trai.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="message-circle" class="w-5 h-5 text-purple-400 mt-1 mr-3 flex-shrink-0"></i>
+                            <div>
+                                <p class="kr-text text-lg text-slate-800 font-medium">음식이 많으면 좋겠어요. <span class="text-gray-400 text-base font-normal">배고파 죽겠다!</span></p>
+                                <p class="text-slate-500">Nếu có nhiều đồ ăn thì tốt. Tớ đang đói chết đi được!</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-100">
+
+        <!-- ================= PART 3: -기 위해서 ================= -->
+        <section id="part3" class="scroll-mt-24">
+             <div class="flex items-center mb-6">
+                <span class="bg-green-100 text-green-600 font-bold p-3 rounded-xl mr-4 border border-green-200">
+                    <i data-lucide="target" class="w-6 h-6"></i>
+                </span>
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center">
+                        Ngữ pháp 3: <span class="kr-text ml-2 text-green-600">-기 위해서 / -을/를 위해서</span>
+                    </h2>
+                    <p class="text-gray-500">Để làm gì đó / Vì ai đó (Mục đích)</p>
+                </div>
+            </div>
+
+            <!-- Tabs/Split View -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                <!-- VERBS Column -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-200 flex flex-col h-full">
+                    <div class="p-4 bg-green-50 border-b border-green-100 rounded-t-xl">
+                        <h3 class="font-bold text-green-800 flex items-center">
+                            <span class="bg-white text-green-700 text-xs px-2 py-1 rounded border border-green-200 mr-2">Động từ (V)</span>
+                            V + 기 위해서
+                        </h3>
+                    </div>
+                    <div class="p-6 flex-1 space-y-6">
+                        <p class="text-gray-600 text-sm">Biểu hiện ý đồ hoặc mục đích thực hiện hành động.<br>Nghĩa: <strong>"Để..."</strong></p>
+                        
+                        <div class="space-y-4">
+                            <div class="border-l-4 border-green-400 pl-4 py-1">
+                                <p class="kr-text font-bold text-gray-800">먹기 위해서 살아요?</p>
+                                <p class="text-sm text-gray-500">Bạn sống để ăn hay sao?</p>
+                            </div>
+                            <div class="border-l-4 border-green-400 pl-4 py-1">
+                                <p class="kr-text font-bold text-gray-800">선생님이 되기 위해서...</p>
+                                <p class="text-sm text-gray-500">Để trở thành giáo viên...</p>
+                            </div>
+                             <div class="border-l-4 border-green-400 pl-4 py-1">
+                                <p class="kr-text font-bold text-gray-800">이 집을 사기 위해서...</p>
+                                <p class="text-sm text-gray-500">Để mua căn nhà này...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NOUNS Column -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-200 flex flex-col h-full">
+                     <div class="p-4 bg-teal-50 border-b border-teal-100 rounded-t-xl">
+                        <h3 class="font-bold text-teal-800 flex items-center">
+                            <span class="bg-white text-teal-700 text-xs px-2 py-1 rounded border border-teal-200 mr-2">Danh từ (N)</span>
+                            N + 을/를 위해서
+                        </h3>
+                    </div>
+                    <div class="p-6 flex-1 space-y-6">
+                        <p class="text-gray-600 text-sm">Hành động vì lợi ích của danh từ đó.<br>Nghĩa: <strong>"Vì...", "Cho..."</strong></p>
+                        
+                        <!-- Examples Table -->
+                        <table class="w-full text-sm mb-4">
+                            <tr class="border-b border-gray-100">
+                                <td class="py-2 text-gray-500">Đất nước (나라)</td>
+                                <td class="py-2 text-right kr-text font-bold text-teal-600">나라를 위해서</td>
+                            </tr>
+                            <tr class="border-b border-gray-100">
+                                <td class="py-2 text-gray-500">Gia đình (가족)</td>
+                                <td class="py-2 text-right kr-text font-bold text-teal-600">가족을 위해서</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 text-gray-500">Sức khỏe (건강)</td>
+                                <td class="py-2 text-right kr-text font-bold text-teal-600">건강을 위해서</td>
+                            </tr>
+                        </table>
+
+                        <div class="space-y-4">
+                             <div class="border-l-4 border-teal-400 pl-4 py-1">
+                                <p class="kr-text font-bold text-gray-800">가족을 위해서 무엇을 하세요?</p>
+                                <p class="text-sm text-gray-500">Bạn đã làm gì cho gia đình?</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 mt-16 py-8">
+        <div class="max-w-4xl mx-auto px-4 text-center text-gray-500 text-sm">
+            <p>&copy; 2024 TOPIK Grammar Course. Tổng hợp kiến thức.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,514 @@
+[
+  {
+    "id": "v-001",
+    "word": "기숙사",
+    "ipa": "gi suk sa",
+    "type": "Noun",
+    "meaning": "ký túc xá",
+    "example": "저는 기숙사에 살아요."
+  },
+  {
+    "id": "v-002",
+    "word": "단독주택",
+    "ipa": "dan dok ju taek",
+    "type": "Noun",
+    "meaning": "nhà đơn lập",
+    "example": "단독주택으로 이사했어요."
+  },
+  {
+    "id": "v-003",
+    "word": "복잡하다",
+    "ipa": "bok jap ha da",
+    "type": "Adjective",
+    "meaning": "phức tạp",
+    "example": "출퇴근 시간에는 길이 복잡해요."
+  },
+  {
+    "id": "v-004",
+    "word": "불편하다",
+    "ipa": "bul pyeon ha da",
+    "type": "Adjective",
+    "meaning": "bất tiện",
+    "example": "이 의자는 조금 불편해요."
+  },
+  {
+    "id": "v-005",
+    "word": "사무실",
+    "ipa": "sa mu sil",
+    "type": "Noun",
+    "meaning": "văn phòng",
+    "example": "사무실에 아무도 없어요."
+  },
+  {
+    "id": "v-006",
+    "word": "사용하다",
+    "ipa": "sa yong ha da",
+    "type": "Verb",
+    "meaning": "sử dụng, dùng",
+    "example": "도서관 컴퓨터를 사용해요."
+  },
+  {
+    "id": "v-007",
+    "word": "인터넷",
+    "ipa": "in teo net",
+    "type": "Noun",
+    "meaning": "internet",
+    "example": "인터넷으로 물건을 샀어요."
+  },
+  {
+    "id": "v-008",
+    "word": "자취 집",
+    "ipa": "ja chwi jip",
+    "type": "Noun",
+    "meaning": "nhà thuê",
+    "example": "학교 근처에 자취 집을 구했어요."
+  },
+  {
+    "id": "v-009",
+    "word": "정원",
+    "ipa": "jeong won",
+    "type": "Noun",
+    "meaning": "vườn",
+    "example": "집에 예쁜 정원이 있어요."
+  },
+  {
+    "id": "v-010",
+    "word": "지내다",
+    "ipa": "ji nae da",
+    "type": "Verb",
+    "meaning": "sống, trải qua",
+    "example": "요즘 어떻게 지내요?"
+  },
+  {
+    "id": "v-011",
+    "word": "지하",
+    "ipa": "ji ha",
+    "type": "Noun",
+    "meaning": "hầm, dưới lòng đất",
+    "example": "식당은 지하 1층에 있어요."
+  },
+  {
+    "id": "v-012",
+    "word": "친절하다",
+    "ipa": "chin jeol ha da",
+    "type": "Adjective",
+    "meaning": "thân thiện, tử tế",
+    "example": "그 직원은 아주 친절해요."
+  },
+  {
+    "id": "v-013",
+    "word": "편리하다",
+    "ipa": "pyeon ri ha da",
+    "type": "Adjective",
+    "meaning": "tiện lợi",
+    "example": "지하철은 빠르고 편리해요."
+  },
+  {
+    "id": "v-014",
+    "word": "편하다",
+    "ipa": "pyeon ha da",
+    "type": "Adjective",
+    "meaning": "thoải mái",
+    "example": "이 신발은 걷기 편해요."
+  },
+  {
+    "id": "v-015",
+    "word": "하숙비",
+    "ipa": "ha suk bi",
+    "type": "Noun",
+    "meaning": "tiền thuê nhà trọ",
+    "example": "매달 하숙비를 내요."
+  },
+  {
+    "id": "v-016",
+    "word": "하숙집",
+    "ipa": "ha suk jip",
+    "type": "Noun",
+    "meaning": "nhà trọ",
+    "example": "하숙집에서 밥을 제공해 줘요."
+  },
+  {
+    "id": "v-017",
+    "word": "호텔",
+    "ipa": "ho tel",
+    "type": "Noun",
+    "meaning": "khách sạn",
+    "example": "여행할 때 호텔에서 잤어요."
+  },
+  {
+    "id": "v-018",
+    "word": "혼자",
+    "ipa": "hon ja",
+    "type": "Adverb",
+    "meaning": "một mình",
+    "example": "주말에 혼자 영화를 봤어요."
+  },
+  {
+    "id": "v-019",
+    "word": "위",
+    "ipa": "wi",
+    "type": "Noun",
+    "meaning": "trên",
+    "example": "책상 위에 컴퓨터가 있어요."
+  },
+  {
+    "id": "v-020",
+    "word": "아래",
+    "ipa": "a rae",
+    "type": "Noun",
+    "meaning": "dưới",
+    "example": "의자 아래에 강아지가 있어요."
+  },
+  {
+    "id": "v-021",
+    "word": "안",
+    "ipa": "an",
+    "type": "Noun",
+    "meaning": "trong",
+    "example": "가방 안에 책이 있어요."
+  },
+  {
+    "id": "v-022",
+    "word": "밖",
+    "ipa": "bak",
+    "type": "Noun",
+    "meaning": "ngoài",
+    "example": "밖에 비가 와요."
+  },
+  {
+    "id": "v-023",
+    "word": "옆",
+    "ipa": "yeop",
+    "type": "Noun",
+    "meaning": "bên cạnh",
+    "example": "친구 옆에 앉았어요."
+  },
+  {
+    "id": "v-024",
+    "word": "사이",
+    "ipa": "sa i",
+    "type": "Noun",
+    "meaning": "giữa",
+    "example": "은행과 우체국 사이에 있어요."
+  },
+  {
+    "id": "v-025",
+    "word": "앞",
+    "ipa": "ap",
+    "type": "Noun",
+    "meaning": "trước",
+    "example": "건물 앞에 차가 많아요."
+  },
+  {
+    "id": "v-026",
+    "word": "뒤",
+    "ipa": "dwi",
+    "type": "Noun",
+    "meaning": "sau",
+    "example": "학교 뒤에 산이 있어요."
+  },
+  {
+    "id": "v-027",
+    "word": "왼쪽",
+    "ipa": "oen jjok",
+    "type": "Noun",
+    "meaning": "bên trái",
+    "example": "다음 사거리에서 왼쪽으로 가세요."
+  },
+  {
+    "id": "v-028",
+    "word": "오른쪽",
+    "ipa": "o reun jjok",
+    "type": "Noun",
+    "meaning": "bên phải",
+    "example": "오른쪽으로 도세요."
+  },
+  {
+    "id": "v-029",
+    "word": "양쪽",
+    "ipa": "yang jjok",
+    "type": "Noun",
+    "meaning": "hai phía",
+    "example": "길 양쪽에 나무가 있어요."
+  },
+  {
+    "id": "v-030",
+    "word": "건너편/맞은편",
+    "ipa": "geon neo pyeon / ma jeun pyeon",
+    "type": "Noun",
+    "meaning": "đối diện",
+    "example": "우리 집 건너편에 슈퍼마켓이 있어요."
+  },
+  {
+    "id": "v-031",
+    "word": "똑바로/쭉",
+    "ipa": "ttok ba ro / jjuk",
+    "type": "Adverb",
+    "meaning": "thẳng",
+    "example": "앞으로 똑바로 가세요."
+  },
+  {
+    "id": "v-032",
+    "word": "동",
+    "ipa": "dong",
+    "type": "Noun",
+    "meaning": "đông",
+    "example": "해는 동쪽에서 뜹니다."
+  },
+  {
+    "id": "v-033",
+    "word": "서",
+    "ipa": "seo",
+    "type": "Noun",
+    "meaning": "tây",
+    "example": "서쪽으로 가세요."
+  },
+  {
+    "id": "v-034",
+    "word": "남",
+    "ipa": "nam",
+    "type": "Noun",
+    "meaning": "nam",
+    "example": "한국은 남쪽에 있습니다."
+  },
+  {
+    "id": "v-035",
+    "word": "북",
+    "ipa": "buk",
+    "type": "Noun",
+    "meaning": "bắc",
+    "example": "바람이 북쪽에서 불어요."
+  },
+  {
+    "id": "v-036",
+    "word": "주택",
+    "ipa": "ju taek",
+    "type": "Noun",
+    "meaning": "nhà riêng",
+    "example": "조용한 주택에서 살고 싶어요."
+  },
+  {
+    "id": "v-037",
+    "word": "아파트",
+    "ipa": "a pa teu",
+    "type": "Noun",
+    "meaning": "nhà chung cư",
+    "example": "이 아파트는 아주 높아요."
+  },
+  {
+    "id": "v-038",
+    "word": "안방",
+    "ipa": "an bang",
+    "type": "Noun",
+    "meaning": "phòng trong",
+    "example": "부모님은 안방에 계세요."
+  },
+  {
+    "id": "v-039",
+    "word": "공부방",
+    "ipa": "gong bu bang",
+    "type": "Noun",
+    "meaning": "phòng học",
+    "example": "동생이 공부방에서 책을 읽어요."
+  },
+  {
+    "id": "v-040",
+    "word": "거실",
+    "ipa": "geo sil",
+    "type": "Noun",
+    "meaning": "phòng khách",
+    "example": "가족들이 거실에 모여 있어요."
+  },
+  {
+    "id": "v-041",
+    "word": "부엌",
+    "ipa": "bu eok",
+    "type": "Noun",
+    "meaning": "bếp",
+    "example": "어머니가 부엌에서 요리를 하세요."
+  },
+  {
+    "id": "v-042",
+    "word": "화장실",
+    "ipa": "hwa jang sil",
+    "type": "Noun",
+    "meaning": "nhà vệ sinh",
+    "example": "화장실은 저기에 있어요."
+  },
+  {
+    "id": "v-043",
+    "word": "현관",
+    "ipa": "hyeon gwan",
+    "type": "Noun",
+    "meaning": "lối vào, cổng vào",
+    "example": "현관에서 신발을 벗으세요."
+  },
+  {
+    "id": "v-044",
+    "word": "베란다",
+    "ipa": "be ran da",
+    "type": "Noun",
+    "meaning": "ban công",
+    "example": "베란다에서 커피를 마셔요."
+  },
+  {
+    "id": "v-045",
+    "word": "오피스텔",
+    "ipa": "o pi seu tel",
+    "type": "Noun",
+    "meaning": "nhà văn phòng",
+    "example": "회사 근처 오피스텔로 이사했어요."
+  },
+  {
+    "id": "v-046",
+    "word": "세탁실",
+    "ipa": "se tak sil",
+    "type": "Noun",
+    "meaning": "phòng giặt đồ",
+    "example": "세탁실에 세탁기가 있어요."
+  },
+  {
+    "id": "v-047",
+    "word": "침실",
+    "ipa": "chim sil",
+    "type": "Noun",
+    "meaning": "phòng ngủ",
+    "example": "침실이 아주 따뜻해요."
+  },
+  {
+    "id": "v-048",
+    "word": "침대",
+    "ipa": "chim dae",
+    "type": "Noun",
+    "meaning": "giường",
+    "example": "새 침대를 샀어요."
+  },
+  {
+    "id": "v-049",
+    "word": "책장",
+    "ipa": "chaek jang",
+    "type": "Noun",
+    "meaning": "tủ sách",
+    "example": "책장에 책이 너무 많아요."
+  },
+  {
+    "id": "v-050",
+    "word": "옷장",
+    "ipa": "ot jang",
+    "type": "Noun",
+    "meaning": "tủ quần áo",
+    "example": "옷장에 코트를 넣었어요."
+  },
+  {
+    "id": "v-051",
+    "word": "소파",
+    "ipa": "so pa",
+    "type": "Noun",
+    "meaning": "sa-lông, ghế sofa",
+    "example": "이 소파는 정말 푹신해요."
+  },
+  {
+    "id": "v-052",
+    "word": "탁자",
+    "ipa": "tak ja",
+    "type": "Noun",
+    "meaning": "bàn",
+    "example": "탁자 위에 예쁜 꽃이 있어요."
+  },
+  {
+    "id": "v-053",
+    "word": "식탁",
+    "ipa": "sik tak",
+    "type": "Noun",
+    "meaning": "bàn ăn",
+    "example": "가족들이 식탁에 둘러앉았어요."
+  },
+  {
+    "id": "v-054",
+    "word": "화장대",
+    "ipa": "hwa jang dae",
+    "type": "Noun",
+    "meaning": "bàn trang điểm",
+    "example": "화장대 앞에서 화장을 해요."
+  },
+  {
+    "id": "v-055",
+    "word": "신발장",
+    "ipa": "sin bal jang",
+    "type": "Noun",
+    "meaning": "tủ giày",
+    "example": "신발장에 신발을 정리해요."
+  },
+  {
+    "id": "v-056",
+    "word": "경찰서",
+    "ipa": "gyeong chal seo",
+    "type": "Noun",
+    "meaning": "sở cảnh sát",
+    "example": "지갑을 잃어버려서 경찰서에 갔어요."
+  },
+  {
+    "id": "v-057",
+    "word": "세탁소",
+    "ipa": "se tak so",
+    "type": "Noun",
+    "meaning": "tiệm giặt ủi",
+    "example": "세탁소에 정장을 맡겼어요."
+  },
+  {
+    "id": "v-058",
+    "word": "박물관",
+    "ipa": "bak mul gwan",
+    "type": "Noun",
+    "meaning": "viện bảo tàng",
+    "example": "주말에 역사 박물관을 구경했어요."
+  },
+  {
+    "id": "v-059",
+    "word": "슈퍼마켓",
+    "ipa": "syu peo ma ket",
+    "type": "Noun",
+    "meaning": "siêu thị",
+    "example": "슈퍼마켓에서 과일을 샀어요."
+  },
+  {
+    "id": "v-060",
+    "word": "지하철역",
+    "ipa": "ji ha cheol yeok",
+    "type": "Noun",
+    "meaning": "ga tàu điện ngầm",
+    "example": "집에서 지하철역까지 5분 걸려요."
+  },
+  {
+    "id": "v-061",
+    "word": "버스 정류장",
+    "ipa": "beo seu jeong ryu jang",
+    "type": "Noun",
+    "meaning": "trạm xe buýt",
+    "example": "버스 정류장에 사람이 많아요."
+  },
+  {
+    "id": "v-062",
+    "word": "빵집",
+    "ipa": "ppang jip",
+    "type": "Noun",
+    "meaning": "tiệm bánh",
+    "example": "이 빵집의 케이크가 맛있어요."
+  },
+  {
+    "id": "v-063",
+    "word": "꽃집",
+    "ipa": "kkot jip",
+    "type": "Noun",
+    "meaning": "tiệm bán hoa",
+    "example": "어머니 생신이라서 꽃집에 갔어요."
+  },
+  {
+    "id": "v-064",
+    "word": "미용실",
+    "ipa": "mi yong sil",
+    "type": "Noun",
+    "meaning": "tiệm làm tóc nữ",
+    "example": "미용실에서 머리를 잘랐어요."
+  }
+]

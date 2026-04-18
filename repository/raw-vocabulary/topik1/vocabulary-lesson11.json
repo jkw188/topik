@@ -1,0 +1,434 @@
+[
+  {
+    "id": "v-001",
+    "word": "가장",
+    "ipa": "ga jang",
+    "type": "Adverb",
+    "meaning": "nhất",
+    "example": "이 사과가 가장 맛있어요."
+  },
+  {
+    "id": "v-002",
+    "word": "반바지",
+    "ipa": "ban ba ji",
+    "type": "Noun",
+    "meaning": "quần soóc",
+    "example": "여름에는 반바지를 입어요."
+  },
+  {
+    "id": "v-003",
+    "word": "입다",
+    "ipa": "ip da",
+    "type": "Verb",
+    "meaning": "mặc",
+    "example": "새 옷을 입습니다."
+  },
+  {
+    "id": "v-004",
+    "word": "곱다",
+    "ipa": "gop da",
+    "type": "Adjective",
+    "meaning": "đẹp, xinh xắn",
+    "example": "마음이 참 고와요."
+  },
+  {
+    "id": "v-005",
+    "word": "반팔 옷",
+    "ipa": "ban pal ot",
+    "type": "Noun",
+    "meaning": "áo cộc tay",
+    "example": "날씨가 더워서 반팔 옷을 샀어요."
+  },
+  {
+    "id": "v-006",
+    "word": "장갑",
+    "ipa": "jang gap",
+    "type": "Noun",
+    "meaning": "găng tay, bao tay",
+    "example": "겨울에 따뜻한 장갑을 껴요."
+  },
+  {
+    "id": "v-007",
+    "word": "긴팔 옷",
+    "ipa": "gin pal ot",
+    "type": "Noun",
+    "meaning": "áo dài tay",
+    "example": "가을에는 긴팔 옷을 입어요."
+  },
+  {
+    "id": "v-008",
+    "word": "부츠",
+    "ipa": "bu cheu",
+    "type": "Noun",
+    "meaning": "giày bốt, giày ủng",
+    "example": "비가 와서 부츠를 신었어요."
+  },
+  {
+    "id": "v-009",
+    "word": "좁다",
+    "ipa": "jop da",
+    "type": "Adjective",
+    "meaning": "hẹp",
+    "example": "이 방은 너무 좁아요."
+  },
+  {
+    "id": "v-010",
+    "word": "깨끗하다",
+    "ipa": "kkae kkeut ha da",
+    "type": "Adjective",
+    "meaning": "sạch sẽ",
+    "example": "청소를 해서 방이 깨끗해요."
+  },
+  {
+    "id": "v-011",
+    "word": "비슷하다",
+    "ipa": "bi seut ha da",
+    "type": "Adjective",
+    "meaning": "tương tự, giống",
+    "example": "두 사람의 얼굴이 비슷해요."
+  },
+  {
+    "id": "v-012",
+    "word": "추억",
+    "ipa": "chu eok",
+    "type": "Noun",
+    "meaning": "kỷ niệm, ký ức",
+    "example": "친구들과 좋은 추억을 만들었어요."
+  },
+  {
+    "id": "v-013",
+    "word": "노란색",
+    "ipa": "no ran saek",
+    "type": "Noun",
+    "meaning": "màu vàng",
+    "example": "저는 노란색을 좋아해요."
+  },
+  {
+    "id": "v-014",
+    "word": "스노보드",
+    "ipa": "seu no bo deu",
+    "type": "Noun",
+    "meaning": "ván trượt tuyết",
+    "example": "겨울에 스노보드를 타고 싶어요."
+  },
+  {
+    "id": "v-015",
+    "word": "필요하다",
+    "ipa": "pil yo ha da",
+    "type": "Adjective",
+    "meaning": "cần thiết",
+    "example": "지금 도움이 필요해요."
+  },
+  {
+    "id": "v-016",
+    "word": "단풍",
+    "ipa": "dan pung",
+    "type": "Noun",
+    "meaning": "lá phong, lá mùa thu",
+    "example": "가을 산의 단풍이 아름다워요."
+  },
+  {
+    "id": "v-017",
+    "word": "스키",
+    "ipa": "seu ki",
+    "type": "Noun",
+    "meaning": "trượt tuyết",
+    "example": "이번 겨울에 스키를 배울 거예요."
+  },
+  {
+    "id": "v-018",
+    "word": "하늘",
+    "ipa": "ha neul",
+    "type": "Noun",
+    "meaning": "trời, bầu trời",
+    "example": "오늘 하늘이 아주 맑아요."
+  },
+  {
+    "id": "v-019",
+    "word": "답장",
+    "ipa": "dap jang",
+    "type": "Noun",
+    "meaning": "thư hồi âm",
+    "example": "빨리 답장을 보내주세요."
+  },
+  {
+    "id": "v-020",
+    "word": "스키장",
+    "ipa": "seu ki jang",
+    "type": "Noun",
+    "meaning": "sân trượt tuyết, khu trượt tuyết",
+    "example": "주말에 친구들과 스키장에 가요."
+  },
+  {
+    "id": "v-021",
+    "word": "하얀 눈",
+    "ipa": "ha yan nun",
+    "type": "Noun",
+    "meaning": "tuyết trắng",
+    "example": "창밖으로 하얀 눈이 내리고 있어요."
+  },
+  {
+    "id": "v-022",
+    "word": "도와주다",
+    "ipa": "do wa ju da",
+    "type": "Verb",
+    "meaning": "giúp đỡ cho",
+    "example": "숙제를 좀 도와주세요."
+  },
+  {
+    "id": "v-023",
+    "word": "시끄럽다",
+    "ipa": "si kkeu reop da",
+    "type": "Adjective",
+    "meaning": "ồn ào, ầm ĩ",
+    "example": "밖이 너무 시끄러워요."
+  },
+  {
+    "id": "v-024",
+    "word": "호수",
+    "ipa": "ho su",
+    "type": "Noun",
+    "meaning": "hồ",
+    "example": "호수 주변을 산책했습니다."
+  },
+  {
+    "id": "v-025",
+    "word": "돕다",
+    "ipa": "dop da",
+    "type": "Verb",
+    "meaning": "giúp đỡ",
+    "example": "어려운 사람을 돕고 싶어요."
+  },
+  {
+    "id": "v-026",
+    "word": "아름답다",
+    "ipa": "a reum dap da",
+    "type": "Adjective",
+    "meaning": "đẹp",
+    "example": "풍경이 정말 아름답네요."
+  },
+  {
+    "id": "v-027",
+    "word": "목도리",
+    "ipa": "mok do ri",
+    "type": "Noun",
+    "meaning": "khăn quàng cổ",
+    "example": "날씨가 추워서 목도리를 했어요."
+  },
+  {
+    "id": "v-028",
+    "word": "우산",
+    "ipa": "u san",
+    "type": "Noun",
+    "meaning": "ô/dù che mưa",
+    "example": "비가 오니까 우산을 가져가세요."
+  },
+  {
+    "id": "v-029",
+    "word": "계절",
+    "ipa": "gye jeol",
+    "type": "Noun",
+    "meaning": "Mùa",
+    "example": "한국에는 네 개의 계절이 있습니다."
+  },
+  {
+    "id": "v-030",
+    "word": "날씨",
+    "ipa": "nal ssi",
+    "type": "Noun",
+    "meaning": "Thời tiết",
+    "example": "오늘 날씨가 정말 좋습니다."
+  },
+  {
+    "id": "v-031",
+    "word": "봄",
+    "ipa": "bom",
+    "type": "Noun",
+    "meaning": "mùa xuân",
+    "example": "봄에는 예쁜 꽃이 많이 핍니다."
+  },
+  {
+    "id": "v-032",
+    "word": "여름",
+    "ipa": "yeo reum",
+    "type": "Noun",
+    "meaning": "mùa hè",
+    "example": "여름은 너무 덥고 비가 자주 옵니다."
+  },
+  {
+    "id": "v-033",
+    "word": "가을",
+    "ipa": "ga eul",
+    "type": "Noun",
+    "meaning": "mùa thu",
+    "example": "가을에는 날씨가 시원합니다."
+  },
+  {
+    "id": "v-034",
+    "word": "겨울",
+    "ipa": "gyeo ul",
+    "type": "Noun",
+    "meaning": "mùa đông",
+    "example": "겨울에는 눈이 내리고 춥습니다."
+  },
+  {
+    "id": "v-035",
+    "word": "따뜻하다",
+    "ipa": "tta tteut ha da",
+    "type": "Adjective",
+    "meaning": "ấm áp",
+    "example": "봄이 되어서 날씨가 따뜻해요."
+  },
+  {
+    "id": "v-036",
+    "word": "덥다",
+    "ipa": "deop da",
+    "type": "Adjective",
+    "meaning": "nóng",
+    "example": "오늘 날씨가 너무 더워요."
+  },
+  {
+    "id": "v-037",
+    "word": "쌀쌀하다",
+    "ipa": "ssal ssal ha da",
+    "type": "Adjective",
+    "meaning": "se se lạnh",
+    "example": "가을 저녁에는 조금 쌀쌀해요."
+  },
+  {
+    "id": "v-038",
+    "word": "춥다",
+    "ipa": "chup da",
+    "type": "Adjective",
+    "meaning": "lạnh",
+    "example": "겨울에는 날씨가 많이 추워요."
+  },
+  {
+    "id": "v-039",
+    "word": "비가 오다 / 내리다",
+    "ipa": "bi ga o da / nae ri da",
+    "type": "Phrase",
+    "meaning": "trời mưa",
+    "example": "내일 오후에 비가 올 거예요."
+  },
+  {
+    "id": "v-040",
+    "word": "비가 그치다",
+    "ipa": "bi ga geu chi da",
+    "type": "Phrase",
+    "meaning": "mưa tạnh",
+    "example": "비가 그치고 하늘이 맑아졌어요."
+  },
+  {
+    "id": "v-041",
+    "word": "눈이 오다 / 내리다",
+    "ipa": "nun i o da / nae ri da",
+    "type": "Phrase",
+    "meaning": "tuyết rơi",
+    "example": "크리스마스에 눈이 내렸으면 좋겠어요."
+  },
+  {
+    "id": "v-042",
+    "word": "눈이 그치다",
+    "ipa": "nun i geu chi da",
+    "type": "Phrase",
+    "meaning": "tuyết ngừng rơi",
+    "example": "아침이 되니 눈이 그쳤어요."
+  },
+  {
+    "id": "v-043",
+    "word": "맑다",
+    "ipa": "mak da",
+    "type": "Adjective",
+    "meaning": "trong",
+    "example": "오늘은 날씨가 맑고 좋습니다."
+  },
+  {
+    "id": "v-044",
+    "word": "흐리다",
+    "ipa": "heu ri da",
+    "type": "Adjective",
+    "meaning": "âm u",
+    "example": "비가 올 것 같이 하늘이 흐려요."
+  },
+  {
+    "id": "v-045",
+    "word": "바람이 불다",
+    "ipa": "ba ram i bul da",
+    "type": "Phrase",
+    "meaning": "gió thổi",
+    "example": "오늘은 바람이 많이 부네요."
+  },
+  {
+    "id": "v-046",
+    "word": "구름이 끼다",
+    "ipa": "gu reum i kki da",
+    "type": "Phrase",
+    "meaning": "nhiều mây",
+    "example": "하늘에 구름이 많이 끼었어요."
+  },
+  {
+    "id": "v-047",
+    "word": "해(태양)",
+    "ipa": "hae (tae yang)",
+    "type": "Noun",
+    "meaning": "mặt trời",
+    "example": "아침 일찍 해가 뜹니다."
+  },
+  {
+    "id": "v-048",
+    "word": "비",
+    "ipa": "bi",
+    "type": "Noun",
+    "meaning": "mưa",
+    "example": "어젯밤에 비가 많이 왔어요."
+  },
+  {
+    "id": "v-049",
+    "word": "눈",
+    "ipa": "nun",
+    "type": "Noun",
+    "meaning": "tuyết",
+    "example": "밖에 눈이 하얗게 쌓였어요."
+  },
+  {
+    "id": "v-050",
+    "word": "구름",
+    "ipa": "gu reum",
+    "type": "Noun",
+    "meaning": "mây",
+    "example": "저 구름은 강아지 모양이에요."
+  },
+  {
+    "id": "v-051",
+    "word": "기온",
+    "ipa": "gi on",
+    "type": "Noun",
+    "meaning": "nhiệt độ không khí",
+    "example": "오늘 기온이 꽤 높습니다."
+  },
+  {
+    "id": "v-052",
+    "word": "영상",
+    "ipa": "yeong sang",
+    "type": "Noun",
+    "meaning": "trên không (độ), độ dương",
+    "example": "오늘 낮은 영상 5도입니다."
+  },
+  {
+    "id": "v-053",
+    "word": "영하",
+    "ipa": "yeong ha",
+    "type": "Noun",
+    "meaning": "dưới không (độ), độ âm",
+    "example": "내일은 영하로 떨어질 거예요."
+  },
+  {
+    "id": "v-054",
+    "word": "도",
+    "ipa": "do",
+    "type": "Noun",
+    "meaning": "độ",
+    "example": "지금 바깥 온도는 10도입니다."
+  }
+]
