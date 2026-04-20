@@ -29,7 +29,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "o jeon",
       type: "Noun",
       meaning: "buổi sáng",
-      example: "오전 9시에 회의가 있습니다.",
+      example: "오전 9시에 회의가 있습니다. (Có cuộc họp vào lúc 9 giờ sáng.)",
     },
     {
       id: "v-002",
@@ -37,7 +37,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "o hu",
       type: "Noun",
       meaning: "buổi chiều",
-      example: "오후에 친구를 만나요.",
+      example: "오후에 친구를 만나요. (Buổi chiều tôi gặp gỡ bạn bè.)",
     },
     {
       id: "v-003",
@@ -45,7 +45,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "nat",
       type: "Noun",
       meaning: "ban ngày",
-      example: "여름에는 낮이 길어요.",
+      example: "여름에는 낮이 길어요. (Vào mùa hè thì ban ngày dài.)",
     },
     {
       id: "v-004",
@@ -53,7 +53,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "bam",
       type: "Noun",
       meaning: "ban đêm",
-      example: "밤에 잠을 잘 자요.",
+      example: "밤에 잠을 잘 자요. (Tôi ngủ ngon vào ban đêm.)",
     },
     {
       id: "v-005",
@@ -61,7 +61,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "a chim",
       type: "Noun",
       meaning: "sáng",
-      example: "아침을 항상 먹어요.",
+      example: "아침을 항상 먹어요. (Tôi luôn luôn ăn sáng.)",
     },
     {
       id: "v-006",
@@ -69,7 +69,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "jeom sim",
       type: "Noun",
       meaning: "trưa",
-      example: "점심 시간이 언제예요?",
+      example: "점심 시간이 언제예요? (Khi nào là thời gian ăn trưa?)",
     },
     {
       id: "v-007",
@@ -77,7 +77,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "jeo nyeok",
       type: "Noun",
       meaning: "tối",
-      example: "오늘 저녁에 영화를 봐요.",
+      example: "오늘 저녁에 영화를 봐요. (Tối nay tôi đi xem phim.)",
     },
     {
       id: "v-008",
@@ -85,7 +85,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "sae byeok",
       type: "Noun",
       meaning: "sáng sớm",
-      example: "아버지는 새벽에 일어나요.",
+      example: "아버지는 새벽에 일어나요. (Bố tôi thức dậy vào sáng sớm.)",
     },
     {
       id: "v-009",
@@ -93,7 +93,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "si",
       type: "Noun",
       meaning: "giờ",
-      example: "지금 몇 시예요?",
+      example: "지금 몇 시예요? (Bây giờ là mấy giờ?)",
     },
     {
       id: "v-010",
@@ -101,7 +101,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "bun",
       type: "Noun",
       meaning: "phút",
-      example: "3시 10분입니다.",
+      example: "3시 10분입니다. (Là 3 giờ 10 phút.)",
     },
     {
       id: "v-011",
@@ -109,7 +109,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "cho",
       type: "Noun",
       meaning: "giây",
-      example: "1분은 60초입니다.",
+      example: "1분은 60초입니다. (1 phút là 60 giây.)",
     },
     {
       id: "v-012",
@@ -117,7 +117,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "il eo na da",
       type: "Verb",
       meaning: "thức dậy",
-      example: "아침 7시에 일어나요.",
+      example: "아침 7시에 일어나요. (Tôi thức dậy vào 7 giờ sáng.)",
     },
     {
       id: "v-013",
@@ -125,7 +125,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "i reul dak da",
       type: "Verb",
       meaning: "đánh răng",
-      example: "밥을 먹고 이를 닦아요.",
+      example: "밥을 먹고 이를 닦아요. (Ăn cơm xong rồi tôi đánh răng.)",
     },
     {
       id: "v-014",
@@ -133,7 +133,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "se su ha da",
       type: "Verb",
       meaning: "rửa mặt",
-      example: "아침에 일어나서 세수해요.",
+      example: "아침에 일어나서 세수해요. (Sáng dậy xong tôi rửa mặt.)",
     },
     {
       id: "v-015",
@@ -141,7 +141,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "ik da",
       type: "Verb",
       meaning: "đọc",
-      example: "도서관에서 책을 읽어요.",
+      example: "도서관에서 책을 읽어요. (Tôi đọc sách ở thư viện.)",
     },
     {
       id: "v-016",
@@ -149,15 +149,15 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "bo da",
       type: "Verb",
       meaning: "xem",
-      example: "집에서 텔레비전을 봐요.",
+      example: "집에서 텔레비전을 봐요. (Tôi xem tivi ở nhà.)",
     },
     {
       id: "v-017",
       word: "다니다",
       ipa: "da ni da",
       type: "Verb",
-      meaning: "đi lại(có tính thường xuyên)",
-      example: "저는 대학교에 다녀요.",
+      meaning: "đi lại (thường xuyên)",
+      example: "저는 대학교에 다녀요. (Tôi đang đi học đại học.)",
     },
     {
       id: "v-018",
@@ -165,7 +165,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "bae u da",
       type: "Verb",
       meaning: "học",
-      example: "학교에서 한국어를 배워요.",
+      example: "학교에서 한국어를 배워요. (Tôi học tiếng Hàn ở trường.)",
     },
     {
       id: "v-019",
@@ -173,7 +173,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "suk je ha da",
       type: "Verb",
       meaning: "làm bài tập",
-      example: "방에서 숙제해요.",
+      example: "방에서 숙제해요. (Tôi làm bài tập trong phòng.)",
     },
     {
       id: "v-020",
@@ -181,7 +181,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "cheong so ha da",
       type: "Verb",
       meaning: "dọn vệ sinh",
-      example: "주말에 집을 청소해요.",
+      example: "주말에 집을 청소해요. (Tôi dọn dẹp nhà cửa vào cuối tuần.)",
     },
     {
       id: "v-021",
@@ -189,7 +189,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "mo gyok ha da",
       type: "Verb",
       meaning: "tắm",
-      example: "자기 전에 목욕해요.",
+      example: "자기 전에 목욕해요. (Tôi tắm trước khi đi ngủ.)",
     },
     {
       id: "v-022",
@@ -197,7 +197,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "chul geun ha da",
       type: "Verb",
       meaning: "đi làm",
-      example: "아침 9시에 출근해요.",
+      example: "아침 9시에 출근해요. (Tôi đi làm vào 9 giờ sáng.)",
     },
     {
       id: "v-023",
@@ -205,7 +205,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "toe geun ha da",
       type: "Verb",
       meaning: "tan làm",
-      example: "오후 6시에 퇴근해요.",
+      example: "오후 6시에 퇴근해요. (Tôi tan làm vào 6 giờ chiều.)",
     },
     {
       id: "v-024",
@@ -213,7 +213,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "si jak ha da",
       type: "Verb",
       meaning: "bắt đầu",
-      example: "수업을 시작해요.",
+      example: "수업을 시작해요. (Tiết học bắt đầu.)",
     },
     {
       id: "v-025",
@@ -221,7 +221,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "kkeut na da",
       type: "Verb",
       meaning: "xong, kết thúc",
-      example: "시험이 언제 끝나요?",
+      example: "시험이 언제 끝나요? (Khi nào thì kỳ thi kết thúc?)",
     },
     {
       id: "v-026",
@@ -229,7 +229,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "ja da",
       type: "Verb",
       meaning: "ngủ",
-      example: "침대에서 자요.",
+      example: "침대에서 자요. (Tôi ngủ trên giường.)",
     },
     {
       id: "v-027",
@@ -237,7 +237,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "gyeo ul",
       type: "Noun",
       meaning: "mùa đông",
-      example: "한국의 겨울은 아주 추워요.",
+      example: "한국의 겨울은 아주 추워요. (Mùa đông ở Hàn Quốc rất lạnh.)",
     },
     {
       id: "v-028",
@@ -245,7 +245,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "go hyang",
       type: "Noun",
       meaning: "quê hương",
-      example: "제 고향은 하노이입니다.",
+      example: "제 고향은 하노이입니다. (Quê hương của tôi là Hà Nội.)",
     },
     {
       id: "v-029",
@@ -253,7 +253,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "gong hang",
       type: "Noun",
       meaning: "sân bay",
-      example: "비행기를 타러 공항에 가요.",
+      example: "비행기를 타러 공항에 가요. (Tôi đến sân bay để đi máy bay.)",
     },
     {
       id: "v-030",
@@ -261,7 +261,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "nal",
       type: "Noun",
       meaning: "ngày",
-      example: "오늘은 날이 참 좋습니다.",
+      example: "오늘은 날이 참 좋습니다. (Hôm nay thời tiết thật là đẹp.)",
     },
     {
       id: "v-031",
@@ -269,7 +269,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "nam ja",
       type: "Noun",
       meaning: "nam giới",
-      example: "그 남자는 제 친구예요.",
+      example: "그 남자는 제 친구예요. (Người đàn ông đó là bạn của tôi.)",
     },
     {
       id: "v-032",
@@ -277,7 +277,8 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "no rae bang",
       type: "Noun",
       meaning: "quán karaoke",
-      example: "친구들과 노래방에서 노래를 불러요.",
+      example:
+        "친구들과 노래방에서 노래를 불러요. (Tôi hát ở quán karaoke cùng các bạn.)",
     },
     {
       id: "v-033",
@@ -285,7 +286,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "bat da",
       type: "Verb",
       meaning: "nhận",
-      example: "생일 선물을 받았어요.",
+      example: "생일 선물을 받았어요. (Tôi đã nhận được quà sinh nhật.)",
     },
     {
       id: "v-034",
@@ -293,7 +294,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "bap",
       type: "Noun",
       meaning: "cơm",
-      example: "식당에서 밥을 먹어요.",
+      example: "식당에서 밥을 먹어요. (Tôi ăn cơm ở nhà hàng.)",
     },
     {
       id: "v-035",
@@ -301,7 +302,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "bu mo nim",
       type: "Noun",
       meaning: "bố mẹ",
-      example: "부모님께 편지를 씁니다.",
+      example: "부모님께 편지를 씁니다. (Tôi viết thư cho bố mẹ.)",
     },
     {
       id: "v-036",
@@ -309,7 +310,8 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "su eop",
       type: "Noun",
       meaning: "giờ học, buổi học",
-      example: "오후에 한국어 수업이 있어요.",
+      example:
+        "오후에 한국어 수업이 있어요. (Buổi chiều có tiết học tiếng Hàn.)",
     },
     {
       id: "v-037",
@@ -317,7 +319,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "su yeong",
       type: "Noun",
       meaning: "bơi lội",
-      example: "수영장에서 수영을 해요.",
+      example: "수영장에서 수영을 해요. (Tôi bơi ở hồ bơi.)",
     },
     {
       id: "v-038",
@@ -325,7 +327,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "si heom eul bo da",
       type: "Verb",
       meaning: "thi",
-      example: "내일 학교에서 시험을 봐요.",
+      example: "내일 학교에서 시험을 봐요. (Ngày mai tôi thi ở trường.)",
     },
     {
       id: "v-039",
@@ -333,7 +335,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "yeo ja",
       type: "Noun",
       meaning: "phụ nữ",
-      example: "이 여자는 누구입니까?",
+      example: "이 여자는 누구입니까? (Người phụ nữ này là ai vậy?)",
     },
     {
       id: "v-040",
@@ -341,7 +343,8 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "yeong mun gwa",
       type: "Noun",
       meaning: "khoa Ngữ văn Anh",
-      example: "제 동생은 영문과 학생입니다.",
+      example:
+        "제 동생은 영문과 학생입니다. (Em tôi là sinh viên khoa Ngữ văn Anh.)",
     },
     {
       id: "v-041",
@@ -349,7 +352,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "yeong eo",
       type: "Noun",
       meaning: "tiếng Anh",
-      example: "저는 영어를 잘 못해요.",
+      example: "저는 영어를 잘 못해요. (Tôi không giỏi tiếng Anh lắm.)",
     },
     {
       id: "v-042",
@@ -357,7 +360,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "un jeon ha da",
       type: "Verb",
       meaning: "lái xe",
-      example: "아버지가 차를 운전해요.",
+      example: "아버지가 차를 운전해요. (Bố tôi lái xe ô tô.)",
     },
     {
       id: "v-043",
@@ -365,7 +368,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "in teo net",
       type: "Noun",
       meaning: "internet",
-      example: "인터넷으로 물건을 사요.",
+      example: "인터넷으로 물건을 사요. (Tôi mua đồ qua mạng.)",
     },
     {
       id: "v-044",
@@ -373,7 +376,8 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "il gi",
       type: "Noun",
       meaning: "nhật kí",
-      example: "밤에 한국어로 일기를 써요.",
+      example:
+        "밤에 한국어로 일기를 써요. (Buổi tối tôi viết nhật ký bằng tiếng Hàn.)",
     },
     {
       id: "v-045",
@@ -381,7 +385,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "jip",
       type: "Noun",
       meaning: "nhà",
-      example: "우리 집은 서울에 있습니다.",
+      example: "우리 집은 서울에 있습니다. (Nhà của chúng tôi ở Seoul.)",
     },
     {
       id: "v-046",
@@ -389,7 +393,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "chul geun",
       type: "Noun",
       meaning: "đi làm",
-      example: "내일은 첫 출근 날입니다.",
+      example: "내일은 첫 출근 날입니다. (Ngày mai là ngày đầu tiên đi làm.)",
     },
     {
       id: "v-047",
@@ -397,7 +401,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "chul bal ha da",
       type: "Verb",
       meaning: "xuất phát",
-      example: "버스가 곧 출발해요.",
+      example: "버스가 곧 출발해요. (Xe buýt sắp xuất phát rồi.)",
     },
     {
       id: "v-048",
@@ -405,7 +409,8 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "hu",
       type: "Noun",
       meaning: "sau, sau khi",
-      example: "밥을 먹은 후에 커피를 마셔요.",
+      example:
+        "밥을 먹은 후에 커피를 마셔요. (Sau khi ăn cơm xong tôi uống cà phê.)",
     },
     {
       id: "v-049",
@@ -413,7 +418,7 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "hoe sa",
       type: "Noun",
       meaning: "công ty",
-      example: "어느 회사에 다닙니까?",
+      example: "어느 회사에 다닙니까? (Bạn đang làm việc ở công ty nào?)",
     },
     {
       id: "v-050",
@@ -421,15 +426,16 @@ Tôi **tan làm** vào lúc **sáu** **giờ**. Thế nhưng tôi **không** **v
       ipa: "hoe ui",
       type: "Noun",
       meaning: "họp, hội thảo",
-      example: "오후 2시에 회의가 있습니다.",
+      example: "오후 2시에 회의가 있습니다. (Có cuộc họp vào lúc 2 giờ chiều.)",
     },
     {
       id: "v-051",
       word: "PC방",
       ipa: "pi si bang",
       type: "Noun",
-      meaning: "dịch vụ vi tính, quán internet",
-      example: "주말에 PC방에서 게임을 했어요.",
+      meaning: "quán internet",
+      example:
+        "주말에 PC방에서 게임을 했어요. (Cuối tuần tôi đã chơi game ở quán net.)",
     },
   ],
   grammars: [

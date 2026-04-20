@@ -33,7 +33,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "il-yo-il",
       type: "Danh từ",
       meaning: "Chủ nhật",
-      example: "일요일에 쉽니다.",
+      example: "일요일에 쉽니다. (Tôi nghỉ ngơi vào Chủ nhật.)",
     },
     {
       id: "v4-2",
@@ -41,7 +41,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "wol-yo-il",
       type: "Danh từ",
       meaning: "Thứ hai",
-      example: "월요일에 학교에 갑니다.",
+      example: "월요일에 학교에 갑니다. (Tôi đi học vào thứ Hai.)",
     },
     {
       id: "v4-3",
@@ -49,7 +49,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "hwa-yo-il",
       type: "Danh từ",
       meaning: "Thứ ba",
-      example: "화요일에 친구를 만납니다.",
+      example: "화요일에 친구를 만납니다. (Tôi gặp bạn vào thứ Ba.)",
     },
     {
       id: "v4-4",
@@ -57,7 +57,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "su-yo-il",
       type: "Danh từ",
       meaning: "Thứ tư",
-      example: "수요일에 시험이 있습니다.",
+      example: "수요일에 시험이 있습니다. (Có kỳ thi vào thứ Tư.)",
     },
     {
       id: "v4-5",
@@ -65,7 +65,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "mok-yo-il",
       type: "Danh từ",
       meaning: "Thứ năm",
-      example: "목요일에 운동합니다.",
+      example: "목요일에 운동합니다. (Tôi tập thể dục vào thứ Năm.)",
     },
     {
       id: "v4-6",
@@ -73,7 +73,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "geum-yo-il",
       type: "Danh từ",
       meaning: "Thứ sáu",
-      example: "금요일에 영화를 봅니다.",
+      example: "금요일에 영화를 봅니다. (Tôi xem phim vào thứ Sáu.)",
     },
     {
       id: "v4-7",
@@ -81,7 +81,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "to-yo-il",
       type: "Danh từ",
       meaning: "Thứ bảy",
-      example: "토요일에 쇼핑합니다.",
+      example: "토요일에 쇼핑합니다. (Tôi đi mua sắm vào thứ Bảy.)",
     },
     {
       id: "v4-8",
@@ -89,7 +89,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "il-wol",
       type: "Danh từ",
       meaning: "Tháng một (giêng)",
-      example: "1월 1일은 설날입니다.",
+      example: "1월 1일은 설날입니다. (Ngày 1 tháng 1 là ngày Tết.)",
     },
     {
       id: "v4-9",
@@ -97,7 +97,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "i-wol",
       type: "Danh từ",
       meaning: "Tháng hai",
-      example: "2월에 졸업합니다.",
+      example: "2월에 졸업합니다. (Tôi tốt nghiệp vào tháng Hai.)",
     },
     {
       id: "v4-10",
@@ -105,7 +105,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "sam-wol",
       type: "Danh từ",
       meaning: "Tháng ba",
-      example: "3월에 학교가 시작합니다.",
+      example: "3월에 학교가 시작합니다. (Trường học bắt đầu vào tháng Ba.)",
     },
     {
       id: "v4-11",
@@ -113,7 +113,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "sa-wol",
       type: "Danh từ",
       meaning: "Tháng tư",
-      example: "4월은 봄입니다.",
+      example: "4월은 봄입니다. (Tháng Tư là mùa xuân.)",
     },
     {
       id: "v4-12",
@@ -121,7 +121,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "o-wol",
       type: "Danh từ",
       meaning: "Tháng năm",
-      example: "5월에 여행을 갑니다.",
+      example: "5월에 여행을 갑니다. (Tôi đi du lịch vào tháng Năm.)",
     },
     {
       id: "v4-13",
@@ -129,7 +129,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "yu-wol",
       type: "Danh từ",
       meaning: "Tháng sáu",
-      example: "6월은 덥습니다.",
+      example: "6월은 덥습니다. (Tháng Sáu thì nóng.)",
     },
     {
       id: "v4-14",
@@ -137,7 +137,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "chil-wol",
       type: "Danh từ",
       meaning: "Tháng bảy",
-      example: "7월에 방학입니다.",
+      example: "7월에 방학입니다. (Kỳ nghỉ hè vào tháng Bảy.)",
     },
     {
       id: "v4-15",
@@ -145,7 +145,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "pal-wol",
       type: "Danh từ",
       meaning: "Tháng tám",
-      example: "8월에 휴가를 갑니다.",
+      example: "8월에 휴가를 갑니다. (Tôi đi nghỉ dưỡng vào tháng Tám.)",
     },
     {
       id: "v4-16",
@@ -153,7 +153,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "gu-wol",
       type: "Danh từ",
       meaning: "Tháng chín",
-      example: "9월은 가을입니다.",
+      example: "9월은 가을입니다. (Tháng Chín là mùa thu.)",
     },
     {
       id: "v4-17",
@@ -161,7 +161,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "si-wol",
       type: "Danh từ",
       meaning: "Tháng mười",
-      example: "10월에 시험을 봅니다.",
+      example: "10월에 시험을 봅니다. (Tôi thi vào tháng Mười.)",
     },
     {
       id: "v4-18",
@@ -169,7 +169,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "sib-il-wol",
       type: "Danh từ",
       meaning: "Tháng mười một",
-      example: "11월은 쌀쌀합니다.",
+      example: "11월은 쌀쌀합니다. (Tháng Mười một trời se lạnh.)",
     },
     {
       id: "v4-19",
@@ -177,7 +177,8 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "sib-i-wol",
       type: "Danh từ",
       meaning: "Tháng mười hai",
-      example: "12월에 크리스마스가 있습니다.",
+      example:
+        "12월에 크리스마스가 있습니다. (Có lễ Giáng sinh vào tháng Mười hai.)",
     },
     {
       id: "v4-20",
@@ -185,7 +186,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "nyeon",
       type: "Danh từ",
       meaning: "Năm",
-      example: "2024년입니다.",
+      example: "2024년입니다. (Là năm 2024.)",
     },
     {
       id: "v4-21",
@@ -193,7 +194,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "wol",
       type: "Danh từ",
       meaning: "Tháng",
-      example: "몇 월입니까?",
+      example: "몇 월입니까? (Là tháng mấy?)",
     },
     {
       id: "v4-22",
@@ -201,7 +202,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "il",
       type: "Danh từ",
       meaning: "Ngày",
-      example: "며칠입니까?",
+      example: "며칠입니까? (Là ngày mấy?)",
     },
     {
       id: "v4-23",
@@ -209,7 +210,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "si",
       type: "Danh từ",
       meaning: "Giờ",
-      example: "몇 시입니까?",
+      example: "몇 시입니까? (Là mấy giờ?)",
     },
     {
       id: "v4-24",
@@ -217,7 +218,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "geu-jeo-kke",
       type: "Danh từ",
       meaning: "Hôm kia",
-      example: "그저께 친구를 만났습니다.",
+      example: "그저께 친구를 만났습니다. (Tôi đã gặp bạn vào hôm kia.)",
     },
     {
       id: "v4-25",
@@ -225,7 +226,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "eo-je",
       type: "Danh từ",
       meaning: "Hôm qua",
-      example: "어제 학교에 안 갔습니다.",
+      example: "어제 학교에 안 갔습니다. (Hôm qua tôi đã không đến trường.)",
     },
     {
       id: "v4-26",
@@ -233,7 +234,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "o-neul",
       type: "Danh từ",
       meaning: "Hôm nay",
-      example: "오늘 날씨가 좋습니다.",
+      example: "오늘 날씨가 좋습니다. (Hôm nay thời tiết đẹp.)",
     },
     {
       id: "v4-27",
@@ -241,7 +242,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "nae-il",
       type: "Danh từ",
       meaning: "Ngày mai",
-      example: "내일 만납시다.",
+      example: "내일 만납시다. (Ngày mai chúng ta hãy gặp nhau nhé.)",
     },
     {
       id: "v4-28",
@@ -249,7 +250,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "mo-re",
       type: "Danh từ",
       meaning: "Ngày kia",
-      example: "모레 시험이 있습니다.",
+      example: "모레 시험이 있습니다. (Ngày kia có kỳ thi.)",
     },
     {
       id: "v4-29",
@@ -257,7 +258,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "ji-nan-hae",
       type: "Danh từ",
       meaning: "Năm ngoái",
-      example: "지난해에 한국에 갔습니다.",
+      example: "지난해에 한국에 갔습니다. (Năm ngoái tôi đã đi Hàn Quốc.)",
     },
     {
       id: "v4-30",
@@ -265,7 +266,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "ol-hae",
       type: "Danh từ",
       meaning: "Năm nay",
-      example: "올해 졸업합니다.",
+      example: "올해 졸업합니다. (Năm nay tôi tốt nghiệp.)",
     },
     {
       id: "v4-31",
@@ -273,7 +274,8 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "da-eum hae",
       type: "Danh từ",
       meaning: "Năm sau",
-      example: "내년에 대학생이 됩니다.",
+      example:
+        "내년에 대학생이 됩니다. (Năm sau tôi sẽ trở thành sinh viên đại học.)",
     },
     {
       id: "v4-32",
@@ -281,7 +283,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "ji-nan-dal",
       type: "Danh từ",
       meaning: "Tháng trước",
-      example: "지난달에 바빴습니다.",
+      example: "지난달에 바빴습니다. (Tháng trước tôi đã rất bận.)",
     },
     {
       id: "v4-33",
@@ -289,7 +291,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "i-beon dal",
       type: "Danh từ",
       meaning: "Tháng này",
-      example: "이번 달은 1월입니다.",
+      example: "이번 달은 1월입니다. (Tháng này là tháng Một.)",
     },
     {
       id: "v4-34",
@@ -297,7 +299,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "da-eum dal",
       type: "Danh từ",
       meaning: "Tháng sau",
-      example: "다음 달에 여행 갑니다.",
+      example: "다음 달에 여행 갑니다. (Tháng sau tôi đi du lịch.)",
     },
     {
       id: "v4-35",
@@ -305,7 +307,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "ji-nan-ju",
       type: "Danh từ",
       meaning: "Tuần trước",
-      example: "지난주에 아팠습니다.",
+      example: "지난주에 아팠습니다. (Tuần trước tôi đã bị ốm.)",
     },
     {
       id: "v4-36",
@@ -313,7 +315,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "i-beon ju",
       type: "Danh từ",
       meaning: "Tuần này",
-      example: "이번 주말에 쉽니다.",
+      example: "이번 주말에 쉽니다. (Cuối tuần này tôi nghỉ ngơi.)",
     },
     {
       id: "v4-37",
@@ -321,7 +323,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "da-eum ju",
       type: "Danh từ",
       meaning: "Tuần sau",
-      example: "다음 주에 시험입니다.",
+      example: "다음 주에 시험입니다. (Tuần sau là kỳ thi.)",
     },
     {
       id: "v4-38",
@@ -329,7 +331,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "pyeong-il",
       type: "Danh từ",
       meaning: "Ngày thường",
-      example: "평일에 일합니다.",
+      example: "평일에 일합니다. (Tôi làm việc vào ngày thường.)",
     },
     {
       id: "v4-39",
@@ -337,7 +339,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "ju-mal",
       type: "Danh từ",
       meaning: "Cuối tuần",
-      example: "주말에 등산합니다.",
+      example: "주말에 등산합니다. (Tôi đi leo núi vào cuối tuần.)",
     },
     {
       id: "v4-40",
@@ -345,7 +347,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "yeong/gong",
       type: "Số từ",
       meaning: "Số 0",
-      example: "공일공 (010)",
+      example: "공일공 (010). (Không một không - đầu số điện thoại.)",
     },
     {
       id: "v4-41",
@@ -353,7 +355,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "il",
       type: "Số từ",
       meaning: "Số 1",
-      example: "일 층 (Tầng 1)",
+      example: "일 층 (Tầng 1). (Tầng một.)",
     },
     {
       id: "v4-42",
@@ -361,7 +363,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "i",
       type: "Số từ",
       meaning: "Số 2",
-      example: "이 학년 (Năm 2)",
+      example: "이 학년 (Năm 2). (Năm học thứ hai.)",
     },
     {
       id: "v4-43",
@@ -369,7 +371,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "sam",
       type: "Số từ",
       meaning: "Số 3",
-      example: "삼 월 (Tháng 3)",
+      example: "삼 월 (Tháng 3). (Tháng ba.)",
     },
     {
       id: "v4-44",
@@ -377,7 +379,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "sa",
       type: "Số từ",
       meaning: "Số 4",
-      example: "사 호선 (Tàu điện số 4)",
+      example: "사 호선 (Tàu điện số 4). (Tuyến tàu điện số 4.)",
     },
     {
       id: "v4-45",
@@ -385,7 +387,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "o",
       type: "Số từ",
       meaning: "Số 5",
-      example: "오 층 (Tầng 5)",
+      example: "오 층 (Tầng 5). (Tầng năm.)",
     },
     {
       id: "v4-46",
@@ -393,7 +395,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "yuk",
       type: "Số từ",
       meaning: "Số 6",
-      example: "육 개월 (6 tháng)",
+      example: "육 개월 (6 tháng). (Sáu tháng.)",
     },
     {
       id: "v4-47",
@@ -401,7 +403,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "chil",
       type: "Số từ",
       meaning: "Số 7",
-      example: "칠 월 (Tháng 7)",
+      example: "칠 월 (Tháng 7). (Tháng bảy.)",
     },
     {
       id: "v4-48",
@@ -409,7 +411,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "pal",
       type: "Số từ",
       meaning: "Số 8",
-      example: "팔 층 (Tầng 8)",
+      example: "팔 층 (Tầng 8). (Tầng tám.)",
     },
     {
       id: "v4-49",
@@ -417,7 +419,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "gu",
       type: "Số từ",
       meaning: "Số 9",
-      example: "구 월 (Tháng 9)",
+      example: "구 월 (Tháng 9). (Tháng chín.)",
     },
     {
       id: "v4-50",
@@ -425,7 +427,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "sip",
       type: "Số từ",
       meaning: "Số 10",
-      example: "십 분 (10 phút)",
+      example: "십 분 (10 phút). (Mười phút.)",
     },
     {
       id: "v4-51",
@@ -433,7 +435,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "baek",
       type: "Số từ",
       meaning: "100",
-      example: "백 원 (100 won)",
+      example: "백 원 (100 won). (Một trăm Won.)",
     },
     {
       id: "v4-52",
@@ -441,7 +443,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "cheon",
       type: "Số từ",
       meaning: "1,000",
-      example: "천 원 (1000 won)",
+      example: "천 원 (1,000 won). (Một nghìn Won.)",
     },
     {
       id: "v4-53",
@@ -449,7 +451,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "man",
       type: "Số từ",
       meaning: "10,000",
-      example: "만 원 (10,000 won)",
+      example: "만 원 (10,000 won). (Mười nghìn Won.)",
     },
     {
       id: "v4-54",
@@ -457,7 +459,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "sim-man",
       type: "Số từ",
       meaning: "100,000",
-      example: "십만 원",
+      example: "십만 원. (Một trăm nghìn Won.)",
     },
     {
       id: "v4-55",
@@ -465,7 +467,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "baeng-man",
       type: "Số từ",
       meaning: "1,000,000",
-      example: "백만 원",
+      example: "백만 원. (Một triệu Won.)",
     },
     {
       id: "v4-56",
@@ -473,7 +475,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "gang-sa",
       type: "Danh từ",
       meaning: "Giảng viên",
-      example: "강사님이 설명합니다.",
+      example: "강사님이 설명합니다. (Giảng viên đang giải thích.)",
     },
     {
       id: "v4-57",
@@ -481,7 +483,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "gye-hoek-pyo",
       type: "Danh từ",
       meaning: "Bảng kế hoạch",
-      example: "계획표를 만듭니다.",
+      example: "계획표를 만듭니다. (Tôi lập bảng kế hoạch.)",
     },
     {
       id: "v4-58",
@@ -489,7 +491,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "gu-gyeong-ha-da",
       type: "Động từ",
       meaning: "Ngắm, xem",
-      example: "시내를 구경합니다.",
+      example: "시내를 구경합니다. (Tôi đi ngắm cảnh trong thành phố.)",
     },
     {
       id: "v4-59",
@@ -497,7 +499,8 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "geu-ri-go",
       type: "Liên từ",
       meaning: "Và",
-      example: "밥을 먹습니다. 그리고 차를 마십니다.",
+      example:
+        "밥을 먹습니다. 그리고 차를 마십니다. (Tôi ăn cơm. Và sau đó uống trà.)",
     },
     {
       id: "v4-60",
@@ -505,7 +508,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "deung-san",
       type: "Danh từ",
       meaning: "Việc leo núi",
-      example: "주말에 등산을 갑니다.",
+      example: "주말에 등산을 갑니다. (Tôi đi leo núi vào cuối tuần.)",
     },
     {
       id: "v4-61",
@@ -513,7 +516,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "myeong-jeol",
       type: "Danh từ",
       meaning: "Ngày lễ",
-      example: "설날은 명절입니다.",
+      example: "설날은 명절입니다. (Tết là một ngày lễ truyền thống.)",
     },
     {
       id: "v4-62",
@@ -521,7 +524,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "bang-hak",
       type: "Danh từ",
       meaning: "Kỳ nghỉ (học sinh)",
-      example: "여름 방학입니다.",
+      example: "여름 방학입니다. (Đang là kỳ nghỉ hè.)",
     },
     {
       id: "v4-63",
@@ -529,7 +532,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "san",
       type: "Danh từ",
       meaning: "Núi",
-      example: "산이 높습니다.",
+      example: "산이 높습니다. (Núi cao.)",
     },
     {
       id: "v4-64",
@@ -537,7 +540,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "seol-lal",
       type: "Danh từ",
       meaning: "Ngày Tết",
-      example: "설날에 떡국을 먹습니다.",
+      example: "설날에 떡국을 먹습니다. (Ăn canh bánh gạo vào ngày Tết.)",
     },
     {
       id: "v4-65",
@@ -545,7 +548,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "suk-je",
       type: "Danh từ",
       meaning: "Bài tập",
-      example: "숙제가 어렵습니다.",
+      example: "숙제가 어렵습니다. (Bài tập về nhà khó.)",
     },
     {
       id: "v4-66",
@@ -553,7 +556,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "si-heom",
       type: "Danh từ",
       meaning: "Kỳ thi",
-      example: "시험을 봅니다.",
+      example: "시험을 봅니다. (Tôi thực hiện bài thi.)",
     },
     {
       id: "v4-67",
@@ -561,7 +564,8 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "a-reu-ba-i-teu",
       type: "Danh từ",
       meaning: "Việc làm thêm",
-      example: "편의점에서 아르바이트를 합니다.",
+      example:
+        "편의점에서 아르바이트를 합니다. (Tôi làm thêm tại cửa hàng tiện lợi.)",
     },
     {
       id: "v4-68",
@@ -569,7 +573,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "a-reum-dap-da",
       type: "Tính từ",
       meaning: "Đẹp",
-      example: "꽃이 아름답습니다.",
+      example: "꽃이 아름답습니다. (Hoa rất đẹp.)",
     },
     {
       id: "v4-69",
@@ -577,7 +581,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "an-nae",
       type: "Danh từ",
       meaning: "Sự hướng dẫn",
-      example: "안내를 받습니다.",
+      example: "안내를 받습니다. (Tôi nhận được sự hướng dẫn.)",
     },
     {
       id: "v4-70",
@@ -585,7 +589,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "jeon-hwa-beon-ho",
       type: "Danh từ",
       meaning: "Số điện thoại",
-      example: "전화번호가 몇 번입니까?",
+      example: "전화번호가 몇 번입니까? (Số điện thoại của bạn là số mấy?)",
     },
     {
       id: "v4-71",
@@ -593,7 +597,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "jol-eop-ha-da",
       type: "Động từ",
       meaning: "Tốt nghiệp",
-      example: "대학교를 졸업합니다.",
+      example: "대학교를 졸업합니다. (Tôi tốt nghiệp đại học.)",
     },
     {
       id: "v4-72",
@@ -601,7 +605,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "keo-pi-syop",
       type: "Danh từ",
       meaning: "Quán cà phê",
-      example: "커피숍에서 만납니다.",
+      example: "커피숍에서 만납니다. (Gặp nhau ở quán cà phê.)",
     },
     {
       id: "v4-73",
@@ -609,7 +613,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "keu-ri-seu-ma-seu",
       type: "Danh từ",
       meaning: "Giáng sinh",
-      example: "크리스마스 선물입니다.",
+      example: "크리스마스 선물입니다. (Đây là quà Giáng sinh.)",
     },
     {
       id: "v4-74",
@@ -617,7 +621,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "pa-ti-reul ha-da",
       type: "Động từ",
       meaning: "Tổ chức tiệc",
-      example: "생일 파티를 합니다.",
+      example: "생일 파티를 합니다. (Tôi tổ chức tiệc sinh nhật.)",
     },
     {
       id: "v4-75",
@@ -625,7 +629,8 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "han-geul-lal",
       type: "Danh từ",
       meaning: "Ngày chữ Hangeul",
-      example: "10월 9일은 한글날입니다.",
+      example:
+        "10월 9일은 한글날입니다. (Ngày 9 tháng 10 là ngày kỷ niệm chữ Hangeul.)",
     },
     {
       id: "v4-76",
@@ -633,7 +638,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "ho",
       type: "Danh từ",
       meaning: "Số (phòng)",
-      example: "302호입니다.",
+      example: "302호입니다. (Là phòng số 302.)",
     },
     {
       id: "v4-77",
@@ -641,7 +646,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "hoe-ui-ha-da",
       type: "Động từ",
       meaning: "Họp",
-      example: "지금 회의합니다.",
+      example: "지금 회의합니다. (Bây giờ chúng tôi đang họp.)",
     },
     {
       id: "v4-78",
@@ -649,7 +654,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "hyu-ga",
       type: "Danh từ",
       meaning: "Kỳ nghỉ",
-      example: "여름 휴가를 갑니다.",
+      example: "여름 휴가를 갑니다. (Tôi đi nghỉ hè.)",
     },
     {
       id: "v4-79",
@@ -657,7 +662,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "saeng-il pa-ti",
       type: "Danh từ",
       meaning: "Tiệc sinh nhật",
-      example: "생일 파티에 갑니다.",
+      example: "생일 파티에 갑니다. (Tôi đi đến bữa tiệc sinh nhật.)",
     },
     {
       id: "v4-80",
@@ -665,7 +670,7 @@ Số điện thoại của tôi là 010-852-3979. Hãy nhận sự hướng dẫ
       ipa: "cheung",
       type: "Danh từ",
       meaning: "Tầng",
-      example: "2층에 있습니다.",
+      example: "2층에 있습니다. (Nó nằm ở tầng 2.)",
     },
   ],
   grammars: [
